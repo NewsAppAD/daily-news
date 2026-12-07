@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily News</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1d2340">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daily News">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1d2340; --soft:#5b6280; --paper:#fffaf2; --card:#fff; --line:#ece4d6;
+    --sun:#ffc93c; --coral:#ff6b5b; --sea:#2bb3c0; --leaf:#3dbb7a; --grape:#8a6cf0; --sky:#4f8ff7;
+    --r:18px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0}
+  body{font-family:"Nunito",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55}
+  h1,h2,h3{font-family:"Baloo 2",sans-serif;line-height:1.15;margin:0}
+  button{font:inherit;cursor:pointer;color:inherit}
+  a{color:var(--sky)}
+  .wrap{max-width:820px;margin:0 auto;padding:0 18px}
+
+  header.mast{background:var(--ink);color:#fff;padding:calc(20px + env(safe-area-inset-top)) 0 16px;position:relative;overflow:hidden}
+  header.mast:after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:var(--sun)}
+  header.mast:before{content:"";position:absolute;right:120px;bottom:-70px;width:120px;height:120px;border-radius:50%;background:var(--coral)}
+  .mast .wrap{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .mast h1{font-size:clamp(34px,6vw,52px);font-weight:800}
+  .mast h1 span{color:var(--sun)}
+  .edition{font-weight:700;opacity:.85;font-size:15px}
+  .stars{background:#fff;color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:800;display:flex;gap:8px;align-items:center;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+  .stars b{font-size:20px}
+
+  nav.tabs{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:2px solid var(--line);padding-top:env(safe-area-inset-top,0)}
+  nav.tabs .wrap{display:flex;gap:8px;overflow-x:auto;padding:12px 18px;scrollbar-width:none}
+  nav.tabs .wrap::-webkit-scrollbar{display:none}
+  .tab{flex:none;border:2px solid var(--line);background:#fff;border-radius:16px;padding:6px 14px;font-weight:800;font-size:15px;white-space:nowrap;text-align:center;line-height:1.2}
+  .tab small{display:block;font-size:12px;font-weight:700;color:var(--soft)}
+  .tab.today{border-color:var(--coral)}
+  .tab[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .tab[aria-pressed="true"] small{color:#cfd3e6}
+  .tab.future{opacity:.55}
+
+  main{padding:20px 0 60px}
+  .dayhead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+  .dayhead h2{font-size:clamp(26px,5vw,34px)}
+  .dots{display:flex;gap:6px}
+  .dot{width:26px;height:26px;border-radius:8px;border:2px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800}
+  .dot.on{background:var(--leaf);border-color:var(--leaf);color:#fff}
+  .intro{color:var(--soft);font-weight:600;margin:4px 0 16px}
+  .grid{display:flex;flex-direction:column;gap:14px}
+  .card{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:0;text-align:left;display:flex;overflow:hidden;transition:transform .15s, box-shadow .15s;width:100%}
+  .card:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--line)}
+  .card .art{flex:none;width:104px;display:flex;align-items:center;justify-content:center;font-size:44px;position:relative}
+  .card .num{position:absolute;top:8px;left:8px;background:#fff;border-radius:999px;width:24px;height:24px;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .card .body{padding:14px 16px;display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+  .card h3{font-size:20px}
+  .card p{margin:0;color:var(--soft);font-size:15px}
+  .card.done{border-color:var(--leaf)}
+  .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+  .chip{font-size:12px;font-weight:800;border-radius:999px;padding:3px 9px;background:#f3efe7}
+  .chip.ok{background:#dcf7e8;color:#1f7a4d}
+  .chip.len{background:#fff3c4}
+  @media (max-width:480px){.card .art{width:80px;font-size:36px}.card h3{font-size:18px}}
+
+  .story{display:none}.story.show{display:block}
+  .back{border:none;background:none;font-weight:800;color:var(--sky);padding:0;margin-bottom:12px;font-size:16px}
+  .hero{border-radius:var(--r);padding:22px;display:flex;gap:16px;align-items:center;margin-bottom:18px}
+  .hero .emo{font-size:58px;line-height:1}
+  .hero h2{font-size:clamp(24px,4.5vw,34px)}
+  .read{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:22px 24px;font-size:19px;line-height:1.7}
+  .read p{margin:0 0 14px}
+  .tip{font-size:14px;color:var(--soft);font-weight:700;margin-bottom:10px}
+  .word{border:none;background:#fff3c4;border-bottom:3px solid var(--sun);border-radius:6px;padding:0 4px;font:inherit;font-weight:800}
+  .src{font-size:14px;color:var(--soft);border-top:2px dashed var(--line);padding-top:12px;margin-top:6px}
+  .endtitle{font-family:"Baloo 2";font-size:22px;text-align:center;margin:18px 0 10px;color:var(--soft)}
+  .panel{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:18px 20px;margin-bottom:16px}
+  .panel h3{font-size:22px;margin-bottom:6px;display:flex;gap:8px;align-items:center}
+  .panel h4{font-family:"Baloo 2";font-size:18px;margin:14px 0 6px}
+  .note{font-size:14px;color:var(--soft);font-weight:700}
+  .badge{display:inline-block;background:#dcf7e8;color:#1f7a4d;border-radius:999px;padding:3px 10px;font-weight:800;font-size:14px}
+
+  /* quiz */
+  .q{margin-bottom:14px}
+  .q p{margin:2px 0 6px;font-weight:800}
+  .kind{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:2px 9px;background:#f3efe7}
+  .k-tf{background:#dcf7e8;color:#1f7a4d}.k-logic{background:#e3f4ff;color:#1f5fb8}.k-why{background:#ffe9d6;color:#a8510d}.k-next{background:#ece6ff;color:#5a3fc0}.k-evidence{background:#fde4f0;color:#a1286a}.k-word{background:#fff3c4;color:#7a5a00}
+  .opt{display:block;width:100%;text-align:left;border:2px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px;margin:6px 0;font-weight:700}
+  .opt.right{background:#dcf7e8;border-color:var(--leaf)}
+  .opt.wrong{background:#ffe3df;border-color:var(--coral)}
+  .opt:disabled{cursor:default}
+  .fb{margin-top:2px}
+  .score{font-weight:800;font-size:17px;margin-top:6px}
+
+  /* drag & tap tiles */
+  .tray{display:flex;flex-wrap:wrap;gap:8px;padding:10px;border:2px dashed var(--line);border-radius:14px;min-height:56px;background:#fffdf8;position:sticky;top:72px;z-index:3}
+  .tile{touch-action:none;user-select:none;-webkit-user-select:none;border:2px solid var(--sun);background:#fff3c4;border-radius:12px;padding:8px 12px;font-weight:800;font-size:16px}
+  .tile.sel{outline:3px solid var(--sky);outline-offset:2px}
+  .tile.ghost{position:fixed;pointer-events:none;z-index:50;box-shadow:0 8px 20px rgba(0,0,0,.25);transform:rotate(-3deg)}
+  .tile.used{visibility:hidden}
+  .slot{display:flex;gap:10px;align-items:center;border:2px solid var(--line);border-radius:14px;padding:10px 12px;margin:8px 0;background:#fff;min-height:54px}
+  .slot .hole{flex:none;min-width:130px;min-height:38px;border:2px dashed #cfc6b4;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--soft);font-size:14px;padding:4px 8px}
+  .slot.hover .hole,.drop.hover{border-color:var(--sky);background:#eef4ff}
+  .slot.ok{border-color:var(--leaf);background:#f1fbf5}
+  .slot.ok .hole{border-style:solid;border-color:var(--leaf);background:#dcf7e8;color:#1f7a4d}
+  .slot .def{flex:1;font-weight:700}
+  .shake{animation:shake .35s}
+  @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+
+  /* think */
+  .ideas{display:flex;flex-direction:column;gap:8px}
+  .idea{touch-action:none;user-select:none;-webkit-user-select:none;text-align:left;border:2px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px;font-weight:700}
+  .idea.picked{border-color:var(--grape);background:#ece6ff}
+  .top5{border:2px dashed var(--grape);border-radius:14px;padding:10px;min-height:64px;background:#faf8ff;margin:8px 0}
+  .top5 .idea{margin:4px 0;width:100%}
+  .match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .match .col{display:flex;flex-direction:column;gap:8px}
+  .mi{touch-action:none;user-select:none;-webkit-user-select:none;border:2px solid var(--line);border-radius:12px;padding:9px 12px;background:#fff;font-weight:700;text-align:left;min-height:54px}
+  .mi.idea-side{border-color:var(--grape)}
+  .mi.because{background:#fff3c4;border-color:var(--sun)}
+  .mi.sel{outline:3px solid var(--sky);outline-offset:2px}
+  .mi.ok{background:#dcf7e8;border-color:var(--leaf)}
+  .mi.gone{visibility:hidden}
+  @media (max-width:560px){.match{grid-template-columns:1fr}}
+  .mine{background:#f1fbf5;border:2px solid var(--leaf);border-radius:14px;padding:12px 14px}
+  .mine li{margin:4px 0}
+
+  .btn{border:none;border-radius:999px;padding:10px 18px;font-weight:800;background:var(--ink);color:#fff}
+  .btn.alt{background:#f3efe7;color:var(--ink)}
+  .nextbtn{display:block;width:100%;border:2px solid var(--line);background:#fff;border-radius:var(--r);padding:14px 18px;text-align:left;font-weight:800}
+  .nextbtn small{display:block;color:var(--soft);font-weight:700}
+
+  /* progress */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:10px 0}
+  .stat{background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 12px}
+  .stat b{display:block;font-family:"Baloo 2";font-size:28px;line-height:1.1}
+  .chart{display:flex;flex-direction:column;gap:8px}
+  .crow{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px 12px}
+  .crow .lbl{width:96px;font-weight:800;line-height:1.15}
+  .crow .lbl small{display:block;color:var(--soft);font-weight:700;font-size:12px}
+  .crow .boxes{display:flex;gap:6px;flex:1;flex-wrap:wrap}
+  .crow .bx{width:40px;height:40px;border-radius:10px;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:20px;background:#fff}
+  .crow .bx.on{background:var(--leaf);border-color:var(--leaf)}
+  .crow .bx.half{background:#fff3c4;border-color:var(--sun)}
+  .crow .res{font-weight:800;min-width:56px;text-align:right}
+  .crow.today{border-color:var(--coral)}
+
+  .pop{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(160%);width:min(520px,calc(100% - 28px));background:var(--ink);color:#fff;border-radius:20px;padding:18px 20px;z-index:40;transition:transform .25s;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+  .pop.show{transform:translateX(-50%) translateY(0)}
+  .pop h4{font-family:"Baloo 2";font-size:26px;margin:0 0 4px;color:var(--sun)}
+  .pop p{margin:0}
+  .pop .x{position:absolute;top:10px;right:14px;background:none;border:none;color:#fff;font-size:24px;font-weight:800}
+  footer{color:var(--soft);font-size:14px;padding:0 0 calc(40px + env(safe-area-inset-bottom))}
+  .wb{width:100%;border-collapse:collapse}.wb td{border-top:1px solid var(--line);padding:8px 6px;vertical-align:top}.wb td.ww{font-weight:800;width:34%;font-family:"Baloo 2";font-size:18px}
+  .tipbtn{border:2px dashed var(--sun);background:#fffbe8;border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px;margin-top:6px}
+  .tipback{display:block;border:none;background:var(--sun);color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:800;margin-bottom:10px}
+  .tipfloat{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));z-index:30;border:none;border-radius:999px;padding:14px 22px;font-weight:800;font-size:17px;background:var(--sun);color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.25)}
+  .read p.hint{background:#fff3c4;border-radius:10px;box-shadow:0 0 0 6px #fff3c4;animation:glow 1.2s ease 2}
+  @keyframes glow{50%{box-shadow:0 0 0 10px #ffe48a;background:#ffe48a}}
+  textarea{width:100%;border:2px solid var(--line);border-radius:12px;padding:10px;font:inherit;font-size:13px}
+  .row{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header class="mast"><div class="wrap">
+  <div><h1>Daily <span>News</span></h1><div class="edition" id="edition"></div></div>
+  <div class="stars">⭐ <b id="starCount">0</b> stars</div>
+</div></header>
+
+<nav class="tabs" aria-label="Days"><div class="wrap" id="tabs"></div></nav>
+
+<main class="wrap">
+  <section id="home"></section>
+  <section class="story" id="story"></section>
+</main>
+
+<footer class="wrap" id="foot"></footer>
+
+<div class="pop" id="pop" role="dialog" aria-live="polite">
+  <button class="x" id="popX" aria-label="Close">×</button>
+  <h4 id="popW"></h4><p id="popD"></p>
+</div>
+
+<script src="stories.js"></script>
+<script>
+const EDITION = window.EDITION;
+const BY = Object.fromEntries(EDITION.stories.map(s=>[s.id,s]));
+const DAYS = Object.keys(EDITION.plan).sort();
+const FLAGS = {NZ:"🇳🇿 NZ", Australia:"🇦🇺 Australia", Asia:"🌏 Asia", World:"🌍 World"};
+const KINDS = {fact:"📌 Fact check", tf:"✅ True or false", logic:"🧩 Brain teaser", why:"🤔 Why?", next:"🔮 What next?", evidence:"🔍 Best evidence", word:"📖 Word meaning"};
+const DN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const MN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+
+/* ---------- storage ---------- */
+const KEY = "adelyn-news-v1";
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e) { saved = {}; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e){} }
+// stories changed size (long/medium/short): reset answers that no longer fit
+EDITION.stories.forEach(s=>{ const r=saved[s.id]; const f=s.size+(s.fv||""); if(!r || r.fmt===f) return;
+  if (s.size!=="long"){ r.answers={}; r.think={picked:[],matched:[]}; }
+  r.words=(r.words||[]).filter(w=>w in s.words); r.fmt=f; });
+save();
+function rec(id){ const r = saved[id] || (saved[id] = {}); r.answers = r.answers || {}; r.words = r.words || []; r.think = r.think || {picked:[], matched:[]}; r.fmt = BY[id] ? BY[id].size+(BY[id].fv||"") : r.fmt; return r; }
+
+/* ---------- helpers ---------- */
+function esc(s){ return String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function shuffle(a, seed){ a=a.slice(); let x = seed||1; for(let i=a.length-1;i>0;i--){ x=(x*9301+49297)%233280; const j=Math.floor(x/233280*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function seedOf(str){ let h=7; for(const c of str) h=(h*31+c.charCodeAt(0))%100000; return h+1; }
+function localISO(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function parseISO(s){ const [y,m,d]=s.split("-").map(Number); return new Date(y,m-1,d); }
+function shortDay(s){ const d=parseISO(s); return DN[d.getDay()].slice(0,3)+" "+d.getDate()+"/"+(d.getMonth()+1); }
+function longDay(s){ const d=parseISO(s); return DN[d.getDay()]+" "+d.getDate()+" "+MN[d.getMonth()]; }
+function todayISO(){ return localISO(new Date()); }
+function lenOf(s){ const w=s.body.join(" ").split(/\s+/).length, m=Math.max(1,Math.round(w/110)); return s.size==="short"?`📗 Short · ${m} min`:s.size==="medium"?`📘 Medium · ${m} min`:`📙 Long · ${m} min`; }
+function needOf(s){ return s.size==="long"||!s.size ? 5 : 3; }
+function allQ(s){ return [...s.quiz, ...(s.hard||[])]; }
+
+/* ---------- progress logic ---------- */
+function wordsDone(s){ const r=saved[s.id]; return !!(r && r.words && r.words.length===Object.keys(s.words).length); }
+function quizDone(s){ const r=saved[s.id]; return !!(r && r.answers && Object.keys(r.answers).length===allQ(s).length); }
+function thinkDone(s){ const r=saved[s.id]; return !!(r && r.think && r.think.matched && r.think.matched.length===needOf(s)); }
+function isDone(s){ return wordsDone(s) && quizDone(s) && thinkDone(s); }
+function isRead(s){ return !!(saved[s.id] && saved[s.id].read); }
+function quizRight(s){ const r=saved[s.id]; if(!r||!r.answers) return 0; return allQ(s).filter((q,i)=>r.answers[i]===q.c).length; }
+function starsFor(s){ if(!saved[s.id]) return 0; return (isRead(s)?1:0) + quizRight(s) + (wordsDone(s)?1:0) + (thinkDone(s)?1:0); }
+function refreshStars(){ document.getElementById("starCount").textContent = EDITION.stories.reduce((t,s)=>t+starsFor(s),0); }
+function dayDone(d){ return EDITION.plan[d].filter(id=>isDone(BY[id])).length; }
+
+/* ---------- which day to show by default ---------- */
+function defaultDay(){
+  const t = todayISO();
+  if (EDITION.plan[t]) return t;
+  if (t < DAYS[0]) return DAYS[0];
+  const firstUnfinished = DAYS.find(d=>dayDone(d)<5);
+  return firstUnfinished || DAYS[DAYS.length-1];
+}
+
+/* ---------- tabs ---------- */
+let current = defaultDay();
+function renderTabs(){
+  const t = todayISO();
+  const html = DAYS.map(d=>{
+    const n = dayDone(d), lab = d===t ? "Today" : shortDay(d).split(" ")[0];
+    return `<button class="tab${d===t?" today":""}${d>t?" future":""}" data-v="${d}" aria-pressed="${current===d}">${shortDay(d)}<small>${d===t?"⭐ Today · ":""}${n}/5 ${n===5?"✅":""}</small></button>`;
+  }).join("") +
+  `<button class="tab" data-v="progress" aria-pressed="${current==="progress"}">📈 My Progress<small>daily chart</small></button>` +
+  `<button class="tab" data-v="bank" aria-pressed="${current==="bank"}">📚 Word Bank<small>all ${ALLWORDS.length} words</small></button>` +
+  `<button class="tab" data-v="test" aria-pressed="${current==="test"}">📝 Word Test<small>${saved._test&&saved._test.best!=null?"best "+saved._test.best+"/"+TESTN:"end of week"}</small></button>`;
+  const el = document.getElementById("tabs"); el.innerHTML = html;
+  el.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{ current=b.dataset.v; showHome(); });
+  const sel = el.querySelector('[aria-pressed="true"]'); if (sel) sel.scrollIntoView({inline:"center",block:"nearest"});
+}
+
+/* ---------- home views ---------- */
+function showHome(){
+  document.querySelectorAll(".tipfloat").forEach(x=>x.remove());
+  document.getElementById("story").classList.remove("show");
+  document.getElementById("home").style.display="";
+  if (location.hash) history.replaceState(null,"",location.pathname+location.search);
+  renderTabs(); refreshStars();
+  if (current==="progress") return showProgress();
+  if (current==="bank") return showBank();
+  if (current==="test") return showTest();
+  showDay(current);
+  window.scrollTo({top:0});
+}
+
+function showDay(d){
+  const ids = EDITION.plan[d], t = todayISO(), n = dayDone(d);
+  const msg = d>t ? "These stories are for later — but you can peek early!" :
+              n===5 ? "🎉 Amazing! You finished all 5 stories for this day!" :
+              d===t ? `Good morning! Here are today's 5 stories. You've finished <b>${n} of 5</b>.` :
+              `You finished <b>${n} of 5</b> stories for this day.`;
+  document.getElementById("home").innerHTML = `
+    <div class="dayhead"><h2>${d===t?"Today · ":""}${longDay(d)}</h2>
+      <div class="dots">${ids.map(id=>`<span class="dot${isDone(BY[id])?" on":""}">${isDone(BY[id])?"✓":""}</span>`).join("")}</div></div>
+    <p class="intro">${msg}</p>
+    <div class="grid">${ids.map((id,i)=>{
+      const s=BY[id], done=isDone(s), st=starsFor(s);
+      return `<button class="card${done?" done":""}" data-id="${id}">
+        <div class="art" style="background:${s.color}22"><span class="num">${i+1}</span>${s.emoji}</div>
+        <div class="body"><h3>${esc(s.title)}</h3><p>${esc(s.teaser)}</p>
+          <div class="meta"><span class="chip">${FLAGS[s.region]||s.region}</span><span class="chip len">${lenOf(s)}</span>${done?`<span class="chip ok">✅ Done · ⭐ ${st}</span>`:isRead(s)?`<span class="chip">👀 Started · ⭐ ${st}</span>`:""}</div>
+        </div></button>`;
+    }).join("")}</div>`;
+  document.querySelectorAll(".card").forEach(c=>c.onclick=()=>openStory(c.dataset.id));
+}
+
+function showProgress(){
+  const t = todayISO();
+  const all = EDITION.stories;
+  const done = all.filter(isDone).length, read = all.filter(isRead).length;
+  const stars = all.reduce((a,s)=>a+starsFor(s),0);
+  const quizzes = all.filter(quizDone).length, words = all.filter(wordsDone).length, thinks = all.filter(thinkDone).length;
+  const fullDays = DAYS.filter(d=>dayDone(d)===5).length;
+  document.getElementById("home").innerHTML = `
+    <div class="dayhead"><h2>📈 My Progress</h2></div>
+    <p class="intro">Each day has 5 boxes. A box turns green ✅ when you finish a story — reading, words, quiz and "What do you think?". Yellow 👀 means started.</p>
+    <div class="panel"><h3>🗓️ Daily chart</h3>
+      <div class="chart">${DAYS.map(d=>{
+        const ids = EDITION.plan[d], n = dayDone(d);
+        return `<div class="crow${d===t?" today":""}"><div class="lbl">${shortDay(d)}<small>${d===t?"Today":DN[parseISO(d).getDay()]}</small></div>
+          <div class="boxes">${ids.map(id=>{ const s=BY[id]; const cls=isDone(s)?"on":isRead(s)?"half":""; return `<button class="bx ${cls}" data-id="${id}" title="${esc(s.title)}">${isDone(s)?"✅":s.emoji}</button>`; }).join("")}</div>
+          <div class="res">${n}/5${n===5?" 🌟":""}</div></div>`;
+      }).join("")}</div>
+    </div>
+    <div class="panel"><h3>🏆 This week so far</h3>
+      <div class="stats">
+        <div class="stat"><b>${done}</b>stories finished</div>
+        <div class="stat"><b>${all.length-done}</b>stories left</div>
+        <div class="stat"><b>${fullDays}/${DAYS.length}</b>perfect days</div>
+        <div class="stat"><b>⭐ ${stars}</b>stars</div>
+        <div class="stat"><b>${quizzes}</b>quizzes done</div>
+        <div class="stat"><b>${words}</b>word workouts</div>
+        <div class="stat"><b>${thinks}</b>"What do you think?"</div>
+        <div class="stat"><b>${read}</b>stories opened</div>
+      </div>
+    </div>`;
+  document.querySelectorAll(".bx").forEach(b=>b.onclick=()=>openStory(b.dataset.id));
+}
+
+/* ---------- word bank: every highlighted word, grouped by day ---------- */
+const ALLWORDS = (()=>{ const seen=new Set(), out=[];
+  Object.keys(EDITION.plan).sort().forEach(d=>EDITION.plan[d].forEach(id=>{ const s=BY[id];
+    Object.entries(s.words).forEach(([w,def])=>{ const k=w.toLowerCase(); if(seen.has(k)) return; seen.add(k); out.push({w,d:def,s,day:d}); }); }));
+  return out; })();
+const TESTN = 60;
+
+function showBank(){
+  const byDay = DAYS.map(d=>({d, items:ALLWORDS.filter(x=>x.day===d).sort((a,b)=>a.w.localeCompare(b.w))}));
+  document.getElementById("home").innerHTML = `
+    <div class="dayhead"><h2>📚 My Word Bank</h2></div>
+    <p class="intro">All <b>${ALLWORDS.length} tricky words</b> from this week's news, with their meanings. Read through them before the 📝 Word Test! A ✅ means you've matched it in a Word workout.</p>
+    ${byDay.map(g=>`<div class="panel"><h3>${shortDay(g.d)} · ${DN[parseISO(g.d).getDay()]}</h3>
+      <table class="wb">${g.items.map(x=>`<tr><td class="ww">${esc(x.w)} ${(saved[x.s.id]&&(saved[x.s.id].words||[]).includes(x.w))?"✅":""}</td><td>${esc(x.d)}<div class="note">${x.s.emoji} ${esc(x.s.title)}</div></td></tr>`).join("")}</table></div>`).join("")}`;
+}
+
+/* ---------- word test: multiple choice, both directions ---------- */
+function newTest(){
+  const seed = Date.now() % 100000 + 1;
+  const pool = shuffle(ALLWORDS.map((_,i)=>i), seed).slice(0, TESTN);
+  const qs = pool.map((i,n)=>{
+    const dir = n%2 ? "word" : "meaning";            // half: pick the meaning, half: pick the word
+    const others = shuffle(ALLWORDS.map((_,j)=>j).filter(j=>j!==i), seed+n).slice(0,3);
+    const opts = shuffle([i,...others], seed*7+n);
+    return {i, dir, opts, c: opts.indexOf(i)};
+  });
+  saved._test = Object.assign(saved._test||{}, {qs, answers:{}, finished:false});
+  save();
+}
+function showTest(){
+  const T = saved._test;
+  const fin = EDITION.stories.filter(isDone).length;
+  const head = `<div class="dayhead"><h2>📝 Word Test</h2></div>
+    <p class="intro">${TESTN} questions on this week's tricky words. Sometimes you choose the <b>meaning</b>, sometimes you choose the <b>word</b>.
+    <br><span class="note">Stories finished: ${fin} of ${EDITION.stories.length}${fin<EDITION.stories.length?" — best to sit the test after all the stories are done.":" — you're ready! 🎉"}</span>
+    ${T&&T.best!=null?`<br><span class="badge">🏆 Best score: ${T.best}/${TESTN}</span>`:""}</p>`;
+  if (!T || !T.qs){
+    document.getElementById("home").innerHTML = head + `<div class="panel"><p style="margin-top:0">Take your time. Read every choice before you tap. Good luck! 🍀</p><button class="btn" id="startTest">Start the test</button></div>`;
+    document.getElementById("startTest").onclick=()=>{ newTest(); showTest(); };
+    return;
+  }
+  const done = Object.keys(T.answers).length, right = T.qs.filter((q,n)=>T.answers[n]===q.c).length;
+  document.getElementById("home").innerHTML = head + `
+    <div class="panel" style="position:sticky;top:72px;z-index:3;padding:10px 16px"><b>Question progress: ${done}/${TESTN}</b> · ✅ ${right} correct</div>
+    ${T.qs.map((q,n)=>{ const W=ALLWORDS[q.i], pick=T.answers[n];
+      const prompt = q.dir==="meaning" ? `What does <b class="word" style="cursor:default">${esc(W.w)}</b> mean?` : `Which word means: <i>“${esc(W.d)}”</i>`;
+      return `<div class="panel q" style="margin-bottom:12px"><span class="kind ${q.dir==="meaning"?"k-word":"k-next"}">${q.dir==="meaning"?"📖 Choose the meaning":"🔤 Choose the word"}</span>
+        <p>${n+1}. ${prompt}</p>
+        ${q.opts.map((o,k)=>{ const cls = pick==null?"":(k===q.c?" right":(k===pick?" wrong":""));
+          return `<button class="opt${cls}" data-n="${n}" data-k="${k}" ${pick!=null?"disabled":""}>${esc(q.dir==="meaning"?ALLWORDS[o].d:ALLWORDS[o].w)}</button>`; }).join("")}
+        ${pick==null ? `<button class="tipbtn" data-n="${n}">💡 Tips — find it in the story</button>`:""}
+        ${pick!=null && pick!==q.c ? `<div class="note">The answer is <b>${esc(W.w)}</b> — ${esc(W.d)}</div>`:""}</div>`; }).join("")}
+    ${done===TESTN ? `<div class="panel" style="text-align:center"><h3 style="justify-content:center">You scored ${right} out of ${TESTN}!</h3>
+        <p>${right===TESTN?"🏆 Perfect score! Word champion!":right>=TESTN*0.85?"🌟 Excellent work!":right>=TESTN*0.65?"👏 Great job!":"💪 Read the Word Bank and try again!"}</p>
+        <button class="btn" id="againTest">Try a new test</button> <button class="btn alt" id="toBank">📚 Go to Word Bank</button></div>`
+      : `<div class="row"><button class="btn alt" id="againTest">Start over with new questions</button></div>`}`;
+  document.querySelectorAll("#home .opt").forEach(b=>b.onclick=()=>{
+    const n=+b.dataset.n; if(T.answers[n]!=null) return; T.answers[n]=+b.dataset.k;
+    if (Object.keys(T.answers).length===TESTN && !T.finished){ T.finished=true; const sc=T.qs.filter((q,m)=>T.answers[m]===q.c).length; T.best=Math.max(T.best||0,sc); (T.history=T.history||[]).push({at:Date.now(),score:sc}); }
+    save(); const y=scrollY; showTest(); renderTabs(); window.scrollTo({top:y});
+  });
+  document.querySelectorAll("#home .tipbtn").forEach(b=>b.onclick=()=>{
+    const W=ALLWORDS[T.qs[+b.dataset.n].i]; T.tipY=scrollY; save(); openStory(W.s.id, {tip:W.w});
+  });
+  const a=document.getElementById("againTest"); if(a) a.onclick=()=>{ newTest(); showTest(); window.scrollTo({top:0}); };
+  const tb=document.getElementById("toBank"); if(tb) tb.onclick=()=>{ current="bank"; showHome(); };
+}
+
+/* ---------- story ---------- */
+function dayOf(id){ return DAYS.find(d=>EDITION.plan[d].includes(id)); }
+function linkWords(text, words){
+  return esc(text).replace(/\[\[(.+?)\]\]/g, (m,w)=>{
+    const key = Object.keys(words).find(k=>k.toLowerCase()===w.toLowerCase()) || w;
+    return `<button class="word" data-w="${esc(key)}">${w}</button>`;
+  });
+}
+
+function openStory(id, opt){
+  opt = opt||{};
+  document.querySelectorAll(".tipfloat").forEach(x=>x.remove());
+  const s = BY[id]; if(!s) return showHome();
+  const r = rec(id); r.read = true; r.at = Date.now(); save();
+  const d = dayOf(id); if (d) current = d;
+  const el = document.getElementById("story");
+  const ids = EDITION.plan[d] || [], i = ids.indexOf(id), nextId = ids[i+1];
+  el.innerHTML = `
+    ${opt.tip?`<button class="tipback" id="tipBack">← Back to my Word Test</button>`:""}<button class="back" id="back">← Back to ${d?longDay(d):"stories"}</button>
+    <div class="hero" style="background:${s.color}22"><div class="emo">${s.emoji}</div>
+      <div><h2>${esc(s.title)}</h2>
+        <div class="meta"><span class="chip">${FLAGS[s.region]||s.region}</span><span class="chip">📅 ${esc(s.date)}</span><span class="chip len">${lenOf(s)}</span><span class="chip">Story ${i+1} of 5</span></div></div></div>
+    <article class="read">
+      <div class="tip">💡 Tap a yellow word to see what it means.</div>
+      ${s.body.map(p=>`<p>${linkWords(p,s.words)}</p>`).join("")}
+      <div class="src">Rewritten for kids from <a href="${s.source.url}" target="_blank" rel="noopener">${esc(s.source.name)}</a>.</div>
+    </article>
+    <p class="endtitle">✨ Finished reading? Now try these ✨</p>
+    <div class="panel" id="wwPanel"><h3>✏️ Word workout <span id="wwBadge"></span></h3>
+      <p class="note" style="margin:0 0 8px">Drag each word onto its meaning — or tap a word, then tap the meaning.</p>
+      <div id="ww"></div></div>
+    <div class="panel"><h3>🧠 Quiz <span id="qBadge"></span></h3><div id="quiz"></div></div>
+    <div class="panel" id="thPanel"><h3>💭 What do you think? <span id="thBadge"></span></h3>
+      <p style="margin:0 0 8px;font-weight:800;font-size:18px">${esc(s.think.q)}</p><div id="think"></div></div>
+    ${nextId?`<button class="nextbtn" id="nextBtn"><small>Next story →</small>${BY[nextId].emoji} ${esc(BY[nextId].title)}</button>`:
+      `<button class="nextbtn" id="nextBtn"><small>That was story 5 of 5</small>📈 See my daily chart</button>`}`;
+  document.getElementById("home").style.display="none";
+  el.classList.add("show"); window.scrollTo({top:0});
+  history.replaceState(null,"","#"+id);
+  document.getElementById("back").onclick = showHome;
+  if (opt.tip){
+    const backToTest = ()=>{ current="test"; showHome(); const y=(saved._test||{}).tipY||0; setTimeout(()=>window.scrollTo({top:y}),30); };
+    document.getElementById("tipBack").onclick = backToTest;
+    const bar=document.createElement("button"); bar.className="tipfloat"; bar.textContent="← Back to my Word Test"; bar.onclick=()=>{bar.remove();backToTest();};
+    document.body.appendChild(bar);
+    const clear=()=>{ bar.remove(); window.removeEventListener("hashchange",clear); };
+    document.getElementById("back").addEventListener("click",clear);
+    // find the paragraph with the word and light it up (the paragraph, not the word, so it's a hint not the answer)
+    const btn=[...el.querySelectorAll(".word")].find(b=>b.dataset.w===opt.tip);
+    const para=btn && btn.closest("p");
+    if (para){ setTimeout(()=>{ para.scrollIntoView({block:"center"}); para.classList.add("hint"); },80); }
+  }
+  document.getElementById("nextBtn").onclick = ()=>{ if(nextId) openStory(nextId); else { current="progress"; showHome(); } };
+  el.querySelectorAll(".word").forEach(b=>b.onclick=()=>showWord(b.dataset.w, s.words[b.dataset.w]));
+  renderWW(s); renderQuiz(s); renderThink(s);
+  renderTabs(); refreshStars();
+}
+function updateBadges(s){
+  const b=(id,ok,txt)=>{ const e=document.getElementById(id); if(e) e.innerHTML = ok?`<span class="badge">${txt}</span>`:""; };
+  b("wwBadge", wordsDone(s), "✅ done");
+  b("qBadge", quizDone(s), `✅ ${quizRight(s)}/${allQ(s).length}`);
+  b("thBadge", thinkDone(s), "✅ done");
+  refreshStars();
+  if (isDone(s) && !s._cheered){ s._cheered = true; toast("🎉 Story finished! ⭐"); }
+}
+
+/* ---------- drag + tap engine (works with finger, pen or mouse) ---------- */
+let selected = null;
+function setSel(el){ if(selected) selected.classList.remove("sel"); selected = el; if(el) el.classList.add("sel"); }
+function draggable(el, dropSelector, onDrop){
+  el.addEventListener("pointerdown", e=>{
+    if (el.classList.contains("used")||el.classList.contains("gone")||el.classList.contains("ok")) return;
+    e.preventDefault();
+    const sx=e.clientX, sy=e.clientY; let ghost=null, over=null;
+    const move = ev=>{
+      if (!ghost && Math.hypot(ev.clientX-sx, ev.clientY-sy) > 8){
+        ghost = el.cloneNode(true); ghost.classList.add("ghost"); ghost.classList.remove("sel");
+        ghost.style.width = el.offsetWidth+"px"; document.body.appendChild(ghost);
+      }
+      if (ghost){
+        ghost.style.left=(ev.clientX-ghost.offsetWidth/2)+"px"; ghost.style.top=(ev.clientY-ghost.offsetHeight/2)+"px";
+        const t = document.elementFromPoint(ev.clientX, ev.clientY);
+        const tgt = t && t.closest(dropSelector);
+        if (over && over!==tgt) over.classList.remove("hover");
+        over = tgt; if (over) over.classList.add("hover");
+        if (ev.clientY < 60) window.scrollBy(0,-12); else if (ev.clientY > innerHeight-60) window.scrollBy(0,12);
+      }
+    };
+    const up = ev=>{
+      document.removeEventListener("pointermove", move); document.removeEventListener("pointerup", up); document.removeEventListener("pointercancel", up);
+      if (over) over.classList.remove("hover");
+      if (ghost){ ghost.remove(); if (over) onDrop(el, over); }
+      else { setSel(selected===el?null:el); } // tap = select
+    };
+    document.addEventListener("pointermove", move); document.addEventListener("pointerup", up); document.addEventListener("pointercancel", up);
+  });
+}
+function nope(el){ el.classList.remove("shake"); void el.offsetWidth; el.classList.add("shake"); }
+
+/* ---------- 1. word workout ---------- */
+function renderWW(s){
+  const r = rec(s.id), box = document.getElementById("ww");
+  const keys = Object.keys(s.words);
+  const tiles = shuffle(keys, seedOf(s.id));
+  const defs = shuffle(keys, seedOf(s.id+"d"));
+  box.innerHTML = `<div class="tray" id="wwTray">${tiles.map(w=>`<span class="tile${r.words.includes(w)?" used":""}" data-w="${esc(w)}">${esc(w)}</span>`).join("")}</div>
+    ${defs.map(w=>`<div class="slot${r.words.includes(w)?" ok":""}" data-w="${esc(w)}"><span class="hole">${r.words.includes(w)?esc(w):"drop here"}</span><span class="def">${esc(s.words[w])}</span></div>`).join("")}
+    <div class="row"><button class="btn alt" id="wwReset">Start again</button></div>`;
+  const attempt = (tile, slot)=>{
+    if (slot.classList.contains("ok")) return;
+    if (tile.dataset.w === slot.dataset.w){
+      slot.classList.add("ok"); slot.querySelector(".hole").textContent = tile.dataset.w;
+      tile.classList.add("used"); setSel(null);
+      if (!r.words.includes(tile.dataset.w)) r.words.push(tile.dataset.w);
+      save(); updateBadges(s);
+      if (wordsDone(s)) toast("✏️ All words matched! ⭐ +1");
+    } else { nope(slot); nope(tile); }
+  };
+  box.querySelectorAll(".tile").forEach(t=>draggable(t, ".slot", attempt));
+  box.querySelectorAll(".slot").forEach(sl=>sl.addEventListener("click", ()=>{ if(selected && selected.classList.contains("tile")) attempt(selected, sl); }));
+  document.getElementById("wwReset").onclick = ()=>{ r.words=[]; save(); renderWW(s); updateBadges(s); };
+  updateBadges(s);
+}
+
+/* ---------- 2. quiz (5 warm-up + 5 thinking harder) ---------- */
+function renderQuiz(s){
+  const r = rec(s.id), box = document.getElementById("quiz"), qs = allQ(s);
+  const block = (from,to,title,sub)=>`<h4>${title}</h4><p class="note" style="margin:0 0 6px">${sub}</p>` +
+    qs.slice(from,to).map((q,j)=>{ const i=from+j; return `<div class="q"><span class="kind k-${q.k}">${KINDS[q.k]||q.k}</span><p>${i+1}. ${esc(q.q)}</p>
+      ${q.a.map((a,k)=>`<button class="opt" data-q="${i}" data-a="${k}">${esc(a)}</button>`).join("")}<div class="note fb" data-q="${i}"></div></div>`; }).join("");
+  const ne = s.quiz.length;
+  box.innerHTML = block(0,ne,"⭐ Warm-up","Quick questions about the story.") +
+                  (qs.length>ne ? block(ne,qs.length,"🚀 Thinking harder","Read carefully — the answer might not be written word for word!") : "") +
+                  `<div class="score" id="score"></div><div class="row"><button class="btn alt" id="retry" style="display:none">Try the quiz again</button></div>`;
+  function paint(){
+    qs.forEach((q,i)=>{
+      const pick = r.answers[i];
+      box.querySelectorAll(`.opt[data-q="${i}"]`).forEach(b=>{
+        const k=+b.dataset.a; b.disabled = pick!=null;
+        b.classList.toggle("right", pick!=null && k===q.c);
+        b.classList.toggle("wrong", pick!=null && k===pick && pick!==q.c);
+      });
+      const fb = box.querySelector(`.fb[data-q="${i}"]`);
+      fb.textContent = pick==null ? "" : (pick===q.c?"✅ Correct! ":"❌ Not quite. ") + (q.why||"");
+    });
+    if (quizDone(s)){
+      const n = quizRight(s);
+      document.getElementById("score").textContent = `You got ${n} out of ${qs.length}! ` + (n===qs.length?"🎉 Perfect!":n>=qs.length*0.8?"👏 Brilliant!":n>=qs.length*0.6?"👍 Good thinking!":"💪 Have another go!");
+      document.getElementById("retry").style.display="";
+    }
+    updateBadges(s);
+  }
+  box.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{ const i=+b.dataset.q; if(r.answers[i]!=null) return; r.answers[i]=+b.dataset.a; save(); paint(); });
+  document.getElementById("retry").onclick=()=>{ r.answers={}; save(); renderQuiz(s); };
+  paint();
+}
+
+/* ---------- 3. what do you think: pick top 5, then match the "because" ---------- */
+function renderThink(s){
+  const r = rec(s.id), box = document.getElementById("think"), ideas = s.think.ideas, N = needOf(s);
+  const th = r.think;
+  th.picked = th.picked.filter(i=>i<ideas.length); th.matched = th.matched.filter(i=>th.picked.includes(i));
+  if (th.picked.length < N){
+    // STEP 1 — choose top 5
+    box.innerHTML = `<p class="note" style="margin:0 0 6px"><b>Step 1:</b> Pick the <b>${N} ideas you agree with most</b> (out of ${ideas.length}). Drag them into the box, or just tap them. (There are no wrong answers!)</p>
+      <div class="top5 drop" id="top5"><div class="note" id="t5n">My top ${N} (${th.picked.length}/${N})</div>${th.picked.map(i=>`<button class="idea picked" data-i="${i}">✓ ${esc(ideas[i][0])}</button>`).join("")}</div>
+      <div class="ideas">${ideas.map((x,i)=>th.picked.includes(i)?"":`<button class="idea" data-i="${i}">${esc(x[0])}</button>`).join("")}</div>`;
+    const pick = i=>{ if(th.picked.includes(i)||th.picked.length>=N) return; th.picked.push(i); save(); renderThink(s); };
+    box.querySelectorAll(".ideas .idea").forEach(b=>{
+      draggable(b, "#top5", (el)=>pick(+el.dataset.i));
+      b.addEventListener("click", ()=>{ setSel(null); pick(+b.dataset.i); });
+    });
+    box.querySelectorAll("#top5 .idea").forEach(b=>b.onclick=()=>{ th.picked = th.picked.filter(i=>i!==+b.dataset.i); save(); renderThink(s); });
+    return;
+  }
+  if (th.matched.length < N){
+    // STEP 2 — match each chosen idea with its "because"
+    const becauseOrder = shuffle(th.picked, seedOf(s.id+"b"));
+    box.innerHTML = `<p class="note" style="margin:0 0 6px"><b>Step 2:</b> Why? Drag each <b>yellow "because…"</b> onto the idea it explains — or tap a "because", then tap the idea.</p>
+      <div class="match">
+        <div class="col">${th.picked.map(i=>`<div class="mi idea-side drop${th.matched.includes(i)?" ok":""}" data-i="${i}">${esc(ideas[i][0])}${th.matched.includes(i)?`<div style="font-weight:600;margin-top:4px">…${esc(ideas[i][1])}</div>`:""}</div>`).join("")}</div>
+        <div class="col">${becauseOrder.map(i=>`<div class="mi because${th.matched.includes(i)?" gone":""}" data-i="${i}">${esc(ideas[i][1])}</div>`).join("")}</div>
+      </div>
+      <div class="row"><button class="btn alt" id="thBack">← Change my top ${N}</button></div>`;
+    const attempt = (bc, target)=>{
+      if (target.classList.contains("ok")) return;
+      if (bc.dataset.i === target.dataset.i){
+        th.matched.push(+bc.dataset.i); save(); setSel(null);
+        if (th.matched.length===N) toast("💭 Great thinking! ⭐ +1");
+        renderThink(s);
+      } else { nope(target); nope(bc); }
+    };
+    box.querySelectorAll(".because").forEach(b=>draggable(b, ".idea-side", attempt));
+    box.querySelectorAll(".idea-side").forEach(t=>t.addEventListener("click", ()=>{ if(selected && selected.classList.contains("because")) attempt(selected, t); }));
+    document.getElementById("thBack").onclick = ()=>{ th.picked=[]; th.matched=[]; save(); renderThink(s); };
+    updateBadges(s); return;
+  }
+  // DONE — show her opinion as sentences
+  box.innerHTML = `<div class="mine"><b>Here's what I think:</b><ul style="margin:6px 0 0;padding-left:20px">${th.picked.map(i=>`<li>${esc(ideas[i][0])} ${esc(ideas[i][1])}</li>`).join("")}</ul></div>
+    <div class="row"><button class="btn alt" id="thAgain">Choose again</button></div>`;
+  document.getElementById("thAgain").onclick = ()=>{ th.picked=[]; th.matched=[]; save(); renderThink(s); };
+  updateBadges(s);
+}
+
+/* ---------- popups ---------- */
+const pop = document.getElementById("pop");
+function showWord(w,d){ document.getElementById("popW").textContent=w; document.getElementById("popD").textContent=d||""; pop.classList.add("show"); }
+document.getElementById("popX").onclick = ()=>pop.classList.remove("show");
+document.addEventListener("keydown", e=>{ if(e.key==="Escape") pop.classList.remove("show"); });
+let toastT=null;
+function toast(msg){ showWord(msg,""); clearTimeout(toastT); toastT=setTimeout(()=>pop.classList.remove("show"),1800); }
+
+/* ---------- footer: move progress ---------- */
+function progScore(r){ if(!r) return -1; return (r.read?1:0)+Object.keys(r.answers||{}).length+(r.words||[]).length+((r.think&&r.think.matched)||[]).length; }
+document.getElementById("edition").textContent = "This week · " + EDITION.date;
+document.getElementById("foot").innerHTML = `
+  <p style="margin:0">Stories are rewritten in simple words from NZ Herald, Stuff and ABC News (Australia). Tap the link under each story to see the original. Stars and answers are saved on this device.</p>`;
+/* ---------- start ---------- */
+function route(){ const id=location.hash.slice(1); if(id && BY[id]) openStory(id); else showHome(); }
+window.addEventListener("hashchange", route);
+route();
+
+/* ---------- new stories check when the app wakes up ---------- */
+async function checkForNews(){
+  try{
+    const txt = await (await fetch("stories.js", {cache:"no-store"})).text();
+    const m = txt.match(/"date":\s*"([^"]+)"/);
+    if (m && m[1] !== EDITION.date && !document.getElementById("newsBar")){
+      const bar = document.createElement("button"); bar.id="newsBar"; bar.textContent="📰 New stories are here! Tap to load";
+      bar.style.cssText="position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));z-index:30;border:none;border-radius:999px;padding:14px 22px;font:inherit;font-weight:800;font-size:17px;background:#ffc93c;color:#1d2340;box-shadow:0 6px 20px rgba(0,0,0,.25)";
+      bar.onclick=()=>location.reload(); document.body.appendChild(bar);
+    }
+  }catch(e){}
+  // a new day may have started while the app was open
+  if (!location.hash && DAYS.includes(todayISO()) && current!==todayISO() && current!=="progress" && current!=="bank" && current!=="test"){ current=todayISO(); showHome(); }
+}
+document.addEventListener("visibilitychange", ()=>{ if(document.visibilityState==="visible") checkForNews(); });
+window.addEventListener("focus", checkForNews);
+setTimeout(checkForNews, 3000);
+if ("serviceWorker" in navigator && location.protocol==="https:" && !/claude/.test(location.hostname)) {
+  window.addEventListener("load", ()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+}
+</script>
+</body>
+</html>
