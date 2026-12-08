@@ -225,6 +225,13 @@ window.EDITION = {
       "because dogs can harm native birds."
      ]
     ]
+   },
+   "summary": {
+    "who": "Who opened the new walkway, and who helped build it?",
+    "what": "What is new in Waipoua Forest?",
+    "why": "Why is it a boardwalk and not a dirt path?",
+    "start": "A new boardwalk has opened in Waipoua Forest…",
+    "model": "A new $8 million boardwalk called Rākau Rangatira has opened in Waipoua Forest in Northland. It lets visitors see giant kauri like Te Matua Ngahere and the Four Sisters, which were closed for years. Te Roroa and the Department of Conservation built it together. It is raised off the ground to protect the kauri's shallow roots from damage and from kauri dieback, which spreads through soil."
    }
   },
   {
@@ -536,6 +543,13 @@ window.EDITION = {
       "because I'd see how stars begin."
      ]
     ]
+   },
+   "summary": {
+    "who": "Who made the map, and with which telescope?",
+    "what": "What did they release this week?",
+    "why": "Why does the map matter to scientists?",
+    "start": "Scientists have released the biggest ever map of…",
+    "model": "The European Space Agency has released a huge new batch of data from its Gaia space telescope. It maps about 2.8 billion stars and other objects in the Milky Way, using more than a trillion observations. The data includes thousands of possible new planets and 23 quiet black holes. Scientists say it will change astronomy, because it shows where objects are and how they move."
    }
   },
   {
@@ -806,50 +820,56 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "What is the sea lion's name?",
+     "q": "Where exactly did Tui have her nap?",
      "a": [
-      "Tui",
-      "Kiri",
-      "Moana"
+      "Inside the Starfish Cafe at St Clair Beach",
+      "In the playground sandpit across the road",
+      "On the steps of a Dunedin library",
+      "Beside the cafe's outdoor tables"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "Which city is the cafe in?",
+     "q": "Who owns the cafe?",
      "a": [
-      "Dunedin",
-      "Napier",
-      "Nelson"
-     ],
-     "c": 0
-    },
-    {
-     "k": "fact",
-     "q": "Where had Tui been resting before?",
-     "a": [
-      "In a playground sandpit",
-      "On a bus",
-      "In a library"
+      "Sarah and Riki Flutey",
+      "Two Department of Conservation rangers",
+      "A family from St Kilda",
+      "The Dunedin City Council"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: New Zealand sea lions are a protected species.",
+     "q": "True or false: Staff managed to close the door before Tui got inside.",
      "a": [
       "True",
       "False"
      ],
-     "c": 0
+     "c": 1,
+     "why": "She got in so quickly that staff couldn't close it."
     },
     {
      "k": "fact",
-     "q": "Who guided Tui back to the beach?",
+     "q": "What is the Māori name for the New Zealand sea lion?",
      "a": [
-      "A Department of Conservation worker",
-      "A police dog",
-      "The cafe chef"
+      "Rāpoka",
+      "Kekeno",
+      "Kororā",
+      "Tohorā"
+     ],
+     "c": 0,
+     "why": "Kekeno is a fur seal, kororā a little penguin, tohorā a whale."
+    },
+    {
+     "k": "fact",
+     "q": "What safe distance does the story suggest?",
+     "a": [
+      "At least 20 metres",
+      "At least 5 metres",
+      "At least 2 metres",
+      "At least 200 metres"
      ],
      "c": 0
     }
@@ -857,50 +877,56 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why did Tui probably come inside the cafe?",
+     "q": "Why were the cafe owners NOT completely surprised?",
      "a": [
-      "To find somewhere cool on a warm day",
-      "To buy food",
-      "To meet friends"
+      "Tui had been hanging around St Clair for weeks",
+      "They had seen sea lions inside before",
+      "DOC had warned them she was coming",
+      "Sea lions often visit cafes in summer"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows Tui got in very quickly?",
+     "q": "Which detail BEST suggests Tui was looking for somewhere cooler?",
      "a": [
-      "Staff couldn't close the door and a customer climbed out a window",
+      "It was a warm weekend",
       "She is pregnant",
-      "She lives in St Clair"
+      "She fell asleep in the middle of the cafe",
+      "A customer climbed out a window"
      ],
      "c": 0
     },
     {
+     "k": "word",
      "q": "Sea lions may bite if they feel PROVOKED. This means they feel…",
      "a": [
       "Annoyed or disturbed enough to react",
-      "Hungry",
-      "Sleepy"
+      "Hungry after a long swim",
+      "Too tired to move away",
+      "Curious about people"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "A safe distance is about 20 m. If one car is about 5 m long, how many cars is that?",
+     "q": "Why does the story say 'never get between a sea lion and the sea'?",
      "a": [
-      "4",
-      "2",
-      "10"
+      "It could feel trapped and charge at you",
+      "The sand is softer there",
+      "Sea lions can't see the water otherwise",
+      "It's the best spot for photos"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "You find a sea lion sleeping on a footpath. What should you do?",
+     "q": "If Tui gives birth near St Clair, what will DOC most likely ask people to do?",
      "a": [
-      "Keep away and call DOC if it's in danger",
-      "Pat it to wake it up",
-      "Give it a sandwich"
+      "Keep well back and keep dogs on leads",
+      "Move the pup somewhere quieter",
+      "Feed the mother fish",
+      "Close the beach for the whole summer"
      ],
      "c": 0
     }
@@ -950,7 +976,14 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5,
+   "summary": {
+    "who": "Who was the unexpected visitor?",
+    "what": "What did she do, and how did it end?",
+    "why": "Why do people need to keep their distance from sea lions?",
+    "start": "A pregnant sea lion named Tui surprised customers when…",
+    "model": "A pregnant sea lion called Tui wandered into the Starfish Cafe at St Clair Beach in Dunedin and fell asleep. She had been visiting the area for weeks and was probably looking for somewhere cool on a warm day. A DOC worker guided her back to the beach. New Zealand sea lions are vulnerable, so people should keep at least 20 metres away and never feed or touch them."
+   }
   },
   {
    "id": "nzelection",
@@ -981,73 +1014,81 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "When was the election held?",
+     "q": "About how many special votes had to be counted?",
      "a": [
-      "7 November",
-      "25 December",
-      "1 January"
+      "About 400,000",
+      "About 40,000",
+      "About 4,000",
+      "About 4 million"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "How many seats are in Parliament this time?",
+     "q": "Which party won the most seats?",
      "a": [
-      "130",
-      "100",
-      "66"
+      "National",
+      "Labour",
+      "The Greens",
+      "NZ First"
      ],
      "c": 0
     },
     {
-     "k": "tf",
-     "q": "True or false: National, ACT and NZ First together have a majority.",
+     "k": "fact",
+     "q": "How many seats does Opportunity have?",
      "a": [
-      "True",
-      "False"
+      "7",
+      "5",
+      "12",
+      "13"
      ],
-     "c": 1,
-     "why": "They have 65 — one short of 66."
+     "c": 0
     }
    ],
    "hard": [
     {
      "k": "why",
-     "q": "Why is the Prime Minister talking with Opportunity?",
+     "q": "Why can't the current coalition simply carry on governing?",
      "a": [
-      "Their 7 seats would help make a majority",
-      "They won the most seats",
-      "They want a new flag"
+      "It has 65 seats — one short of a majority of 66",
+      "It lost the most seats",
+      "Its leader resigned",
+      "MMP doesn't allow coalitions"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "National 40 + ACT 13 + NZ First 12 = ?",
+     "q": "If Opportunity joins National, ACT and NZ First, how many seats would they have?",
      "a": [
+      "72",
+      "70",
       "65",
-      "62",
-      "70"
+      "77"
      ],
-     "c": 0
+     "c": 0,
+     "why": "65 + 7 = 72."
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST explains why the results took three weeks?",
+     "q": "Which detail BEST shows Opportunity isn't agreeing automatically?",
      "a": [
-      "About 400,000 special votes had to be counted",
-      "There are 130 seats",
-      "MMP was used"
+      "It has set some preconditions",
+      "It won 7 seats",
+      "Its leader is Qiulae Wong",
+      "Special votes were counted"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If the parties can't reach a deal, what could happen?",
+     "q": "If the negotiations fail and no group reaches 66 seats, what could happen?",
      "a": [
       "Another election",
-      "Parliament closes forever",
-      "Nothing changes"
+      "The party with most seats rules alone",
+      "Parliament shrinks to 65 seats",
+      "The Electoral Commission picks a government"
      ],
      "c": 0
     }
@@ -1085,7 +1126,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "escooter",
@@ -1118,51 +1159,54 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "How many claims did 10- to 19-year-olds make from January to September?",
+     "q": "Which organisation's figures does the story use?",
      "a": [
-      "1,478",
-      "324",
-      "48"
+      "ACC",
+      "Headway",
+      "The NZ Transport Agency",
+      "The police"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "How many claims did the same age group make in 2021?",
+     "q": "Which age group do the figures cover?",
      "a": [
-      "324",
-      "1,478",
-      "3,000"
+      "10 to 19",
+      "5 to 15",
+      "13 to 18",
+      "18 to 25"
+     ],
+     "c": 0
+    },
+    {
+     "k": "fact",
+     "q": "Over which months were the 1,478 claims made?",
+     "a": [
+      "January to September",
+      "All of last year",
+      "Only the summer holidays",
+      "October to December"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: Helmets are currently required by law for e-scooters in NZ.",
+     "q": "True or false: A coroner has recommended compulsory e-scooter helmets in the past.",
      "a": [
       "True",
       "False"
-     ],
-     "c": 1,
-     "why": "They are strongly recommended, but not required."
-    },
-    {
-     "k": "fact",
-     "q": "Which charity asked for a review of e-scooter safety?",
-     "a": [
-      "Headway",
-      "Plunket",
-      "SPCA"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "Which of these is an injury mentioned?",
+     "q": "Which of these is NOT listed as an injury in the story?",
      "a": [
+      "Sprained wrists",
       "Concussion",
-      "Sunburn",
-      "Hiccups"
+      "Damaged teeth",
+      "Broken bones"
      ],
      "c": 0
     }
@@ -1170,51 +1214,57 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why are head injuries especially serious?",
+     "q": "Why might a head injury affect a student even after it heals on the outside?",
      "a": [
-      "The brain controls moving, talking, learning and remembering",
-      "Heads heal faster",
-      "They only hurt for a minute"
+      "It can affect learning and memory",
+      "It changes your height",
+      "It stops you riding forever",
+      "It makes helmets illegal"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "324 claims four times over would be about how many?",
+     "q": "324 claims in 2021 became 1,478. Roughly how many times bigger is that?",
      "a": [
-      "About 1,300",
-      "About 650",
-      "About 3,000"
+      "About 4½ times",
+      "About 2 times",
+      "About 10 times",
+      "About 14 times"
      ],
      "c": 0,
-     "why": "324 × 4 = 1,296 — and the real number (1,478) is even more."
+     "why": "1,478 ÷ 324 ≈ 4.6."
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST supports making helmets compulsory?",
+     "q": "Which detail BEST shows people other than ACC are worried?",
      "a": [
-      "A coroner has recommended it in the past",
-      "E-scooters are fun",
-      "ACC pays for injuries"
+      "Headway asked the government to review e-scooter safety",
+      "Injuries include cuts",
+      "Helmets are recommended",
+      "E-scooters are quick"
      ],
      "c": 0
     },
     {
+     "k": "word",
      "q": "A helmet DISSIPATES the force of a fall. This means it…",
      "a": [
       "Spreads it out and weakens it",
-      "Doubles it",
-      "Paints it"
+      "Bounces it straight back",
+      "Stores it for later",
+      "Makes it louder"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If helmets become compulsory, what might riders without one face?",
+     "q": "What would safety officials most likely need to do BEFORE making helmets compulsory?",
      "a": [
-      "A fine or penalty",
-      "A free scooter",
-      "Nothing at all"
+      "Investigate and consult on a new rule",
+      "Ban all e-scooters straight away",
+      "Hand out free scooters",
+      "Close the cycle lanes"
      ],
      "c": 0
     }
@@ -1264,7 +1314,14 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5,
+   "summary": {
+    "who": "Which age group is getting hurt?",
+    "what": "What has changed, and what is being suggested?",
+    "why": "Why do helmets matter?",
+    "start": "E-scooter injuries among young people have…",
+    "model": "ACC figures show e-scooter injuries among 10- to 19-year-olds have more than quadrupled since 2021, with 1,478 claims this year. Injuries include concussion and broken bones. Helmets are not required by law in New Zealand, but safety officials now want to investigate making them compulsory. Helmets matter because they protect the brain from serious injury."
+   }
   },
   {
    "id": "grinch",
@@ -1295,27 +1352,30 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "What kind of dog is Grinch?",
+     "q": "In which small town did Grinch recover?",
      "a": [
-      "Alaskan Malamute",
-      "Poodle",
-      "Kelpie"
+      "Kulin",
+      "Perth",
+      "Dubai",
+      "Wheatbelt"
      ],
-     "c": 0
+     "c": 0,
+     "why": "The Wheatbelt is the region; Kulin is the town."
     },
     {
      "k": "fact",
-     "q": "Which country is Grinch's family in?",
+     "q": "Which city did Grinch fly through on the way to Rome?",
      "a": [
-      "Italy",
-      "Japan",
-      "Canada"
+      "Dubai",
+      "Singapore",
+      "London",
+      "Sydney"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: The sergeant cared for Grinch for about a month.",
+     "q": "True or false: Grinch's owner was a tourist from Italy.",
      "a": [
       "True",
       "False"
@@ -1326,41 +1386,46 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why did the sergeant drive Grinch to Perth?",
+     "q": "Why did Grinch need rehabilitation?",
      "a": [
-      "For a final vet check before flying",
-      "To go shopping",
-      "To enter a dog show"
+      "He was badly hurt in a car crash",
+      "He was too old to walk",
+      "He had been lost for months",
+      "He was scared of planes"
      ],
      "c": 0
+    },
+    {
+     "k": "logic",
+     "q": "Grinch travelled Kulin → Perth → Dubai → Rome. How many flights did he take?",
+     "a": [
+      "2",
+      "3",
+      "1",
+      "4"
+     ],
+     "c": 0,
+     "why": "Kulin to Perth was by car."
     },
     {
      "k": "evidence",
-     "q": "Which quote BEST shows the sergeant didn't want praise?",
+     "q": "Which quote BEST shows people felt mixed emotions at the goodbye?",
      "a": [
-      "'It's all about him and it's not about me.'",
-      "'Warm and fuzzy'",
-      "'Alaskan Malamute'"
-     ],
-     "c": 0
-    },
-    {
-     "k": "word",
-     "q": "A CONNECTING flight is one that…",
-     "a": [
-      "Joins one trip to the next",
-      "Goes nowhere",
-      "Is for dogs only"
+      "'Sad, but a nice kind of warm and fuzzy sad'",
+      "'It's all about him'",
+      "'An Alaskan Malamute'",
+      "'A connecting flight to Rome'"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "When Grinch lands in Rome, what will most likely happen?",
+     "q": "What will Grinch's family in Italy most likely need to do first?",
      "a": [
-      "His family will welcome him home",
-      "He'll fly straight back",
-      "He'll stay at the airport"
+      "Help him settle in after the long journey",
+      "Send him back to Australia",
+      "Enter him in a race",
+      "Teach him English"
      ],
      "c": 0
     }
@@ -1398,7 +1463,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "heatwave",
@@ -1426,17 +1491,18 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "How hot could Birdsville get?",
+     "q": "Which place could reach 46°C?",
      "a": [
-      "46°C",
-      "26°C",
-      "66°C"
+      "Birdsville",
+      "Sydney",
+      "Mildura",
+      "Brisbane"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: Every mainland state is expected to reach 40°C.",
+     "q": "True or false: Some outback nights may stay above 30°C.",
      "a": [
       "True",
       "False"
@@ -1447,31 +1513,34 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why are hot nights a problem?",
+     "q": "Why are hot nights especially dangerous?",
      "a": [
-      "Our bodies need cool nights to recover",
-      "They make it too dark",
-      "They stop the Sun rising"
+      "Bodies can't recuperate from the daytime heat",
+      "They stop people sleeping outside",
+      "They cause thunderstorms",
+      "They make the days shorter"
      ],
      "c": 0
     },
     {
-     "k": "word",
-     "q": "A HEATWAVE lasts at least…",
+     "k": "logic",
+     "q": "A heatwave means at least three hot days in a row. Which pattern counts?",
      "a": [
-      "Three days",
-      "One hour",
-      "One year"
+      "41°C, 42°C, 40°C",
+      "41°C, 25°C, 42°C",
+      "40°C, 22°C, 23°C",
+      "Only one day at 46°C"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If the heatwave continues, what should families most likely do?",
+     "q": "Who should neighbours check on most during the heatwave?",
      "a": [
-      "Drink water and stay cool in the shade",
-      "Run a marathon at midday",
-      "Turn on the heater"
+      "Older people living alone",
+      "Teenagers at school",
+      "Lifeguards at the beach",
+      "Shop workers"
      ],
      "c": 0
     }
@@ -1501,7 +1570,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "frog",
@@ -1534,37 +1603,40 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "Which frog is this story about?",
+     "q": "What was the long dry period called?",
      "a": [
-      "The southern bell frog",
-      "The green tree frog",
-      "The cane toad"
+      "The Millennium Drought",
+      "The Great Dry",
+      "The Murray Drought",
+      "The El Niño Drought"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "About how many frogs were released?",
+     "q": "Where were the frogs collected from?",
      "a": [
-      "40",
-      "4,000",
-      "4"
+      "New South Wales",
+      "South Australia",
+      "Victoria",
+      "Queensland"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "What disease were the frogs treated for?",
+     "q": "How was the fungus removed?",
      "a": [
-      "Chytrid fungus",
-      "Flu",
-      "Measles"
+      "A gentle, low-temperature heat treatment",
+      "A special medicine bath",
+      "Freezing the frogs",
+      "Washing them in salt water"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: Students helped restore the wetland.",
+     "q": "True or false: Students at the site grow about 10,000 trees a year.",
      "a": [
       "True",
       "False"
@@ -1573,11 +1645,12 @@ window.EDITION = {
     },
     {
      "k": "fact",
-     "q": "What does the FrogID app record?",
+     "q": "About what share of Australia's frog species are threatened?",
      "a": [
-      "Frog calls",
-      "Bird songs",
-      "Weather"
+      "One in five",
+      "One in two",
+      "One in ten",
+      "One in fifty"
      ],
      "c": 0
     }
@@ -1585,50 +1658,56 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why did the frogs disappear from the Lower Murray?",
+     "q": "Why were the frogs treated BEFORE being released?",
      "a": [
-      "A long drought dried out their home",
-      "People ate them",
-      "They moved to the city"
+      "To stop chytrid fungus spreading to the wild",
+      "To make them grow bigger",
+      "To help them swim faster",
+      "So scientists could track them"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows the release is going well so far?",
+     "q": "Which detail BEST shows the project is a team effort?",
      "a": [
-      "Early checks show the frogs are healthy and moving around",
-      "40 frogs were released",
-      "FrogID has many recordings"
+      "Conservationists, Indigenous leaders and students restored the site",
+      "About 40 frogs were released",
+      "The drought lasted years",
+      "FrogID records calls"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "If one in five frog species is threatened, how many out of 100 species is that?",
+     "q": "The frogs vanished in the early 2000s and returned in 2026. Roughly how long were they gone?",
      "a": [
-      "20",
-      "5",
-      "50"
+      "More than 20 years",
+      "About 10 years",
+      "About 5 years",
+      "Over 50 years"
      ],
      "c": 0
     },
     {
+     "k": "word",
      "q": "To REHABILITATE a wetland means to…",
      "a": [
       "Bring it back to a healthy condition",
-      "Build a shop on it",
-      "Drain all the water"
+      "Drain it for farming",
+      "Fence it off forever",
+      "Fill it with new frogs only"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If the frogs breed successfully, what will you probably hear at the wetland?",
+     "q": "How will scientists most likely know if the frogs are breeding?",
      "a": [
-      "Lots of frog calls",
-      "Silence",
-      "Traffic"
+      "They'll hear more frog calls and find tadpoles",
+      "The frogs will fly away",
+      "The trees will grow faster",
+      "The wetland will dry up"
      ],
      "c": 0
     }
@@ -1678,7 +1757,14 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5,
+   "summary": {
+    "who": "Which animal, and who helped bring it back?",
+    "what": "What happened at Currency Creek?",
+    "why": "Why did the frogs need treatment and a restored wetland?",
+    "start": "A threatened frog has returned to South Australia's Lower Murray…",
+    "model": "About 40 southern bell frogs have been released in South Australia's Lower Murray, more than 20 years after the species vanished in a long drought. Before release, the frogs were treated to remove a deadly fungus. Conservationists, Indigenous leaders and students restored the wetland together. Early checks show the frogs are healthy, and more releases are planned."
+   }
   },
   {
    "id": "bougainville",
@@ -1709,73 +1795,80 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "Which country does Bougainville belong to?",
+     "q": "When did Bougainville's civil war end?",
      "a": [
-      "Papua New Guinea",
-      "Australia",
-      "Fiji"
+      "1998",
+      "2001",
+      "2019",
+      "1989"
      ],
-     "c": 0
+     "c": 0,
+     "why": "1989 is when the mine closed; 2001 the peace agreement; 2019 the referendum."
     },
     {
      "k": "fact",
-     "q": "About what percentage voted for independence in 2019?",
+     "q": "What share of PNG's MPs needed to agree?",
      "a": [
-      "98%",
+      "75%",
       "50%",
+      "98%",
       "25%"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: PNG's parliament approved independence.",
+     "q": "True or false: The 2019 referendum was non-binding.",
      "a": [
       "True",
       "False"
      ],
-     "c": 1,
-     "why": "The vote was 25 for and 81 against."
+     "c": 0
     }
    ],
    "hard": [
     {
      "k": "why",
-     "q": "Why did the bid fail even though 98% of Bougainville voted yes?",
+     "q": "Why did some PNG MPs vote against independence?",
      "a": [
-      "PNG's parliament needed 75% of MPs to agree, and they didn't",
-      "Nobody counted the votes",
-      "It rained"
+      "They worried other provinces might want to leave too",
+      "They had never heard of Bougainville",
+      "The referendum was lost",
+      "Australia told them to"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "25 MPs voted yes and 81 voted no. How many voted altogether?",
+     "q": "25 MPs voted yes out of 106. Roughly what percentage is that?",
      "a": [
-      "106",
-      "56",
-      "81"
+      "About 24%",
+      "About 75%",
+      "About 50%",
+      "About 10%"
      ],
-     "c": 0
+     "c": 0,
+     "why": "25 ÷ 106 ≈ 0.24 — far below 75%."
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows Bougainville's leaders haven't given up?",
+     "q": "Which detail BEST shows Bougainville's people strongly want independence?",
      "a": [
-      "They say they still plan to become independent",
+      "Nearly 98% voted for it in 2019",
       "The war ended in 1998",
-      "PNG has a prime minister"
+      "PNG has a prime minister",
+      "Parliament held a vote"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "What has PNG's Prime Minister suggested happens next?",
+     "q": "What do Bougainville's leaders say they will keep doing?",
      "a": [
-      "15 years of self-government, then another decision",
-      "Bougainville becomes independent tomorrow",
-      "Bougainville moves to Australia"
+      "Working towards independence",
+      "Asking to join Australia",
+      "Giving up on the idea",
+      "Moving the island's people to PNG"
      ],
      "c": 0
     }
@@ -1813,7 +1906,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "additives",
@@ -1846,51 +1939,54 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "What do artificial sweeteners do?",
+     "q": "Which additive did one expert link to a higher risk of type 2 diabetes?",
      "a": [
-      "Make food taste sweet without sugar",
-      "Make food salty",
-      "Make food cold"
+      "Artificial sweeteners",
+      "Nitrates",
+      "Emulsifiers",
+      "Food colouring"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "Where are nitrates found?",
+     "q": "Which food is most likely to contain nitrates?",
      "a": [
-      "Processed meats like ham and bacon",
-      "Apples",
-      "Water"
+      "Salami",
+      "Yoghurt",
+      "Bread",
+      "Apple juice"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "What do emulsifiers help do?",
+     "q": "What job does an emulsifier do?",
      "a": [
-      "Mix oil and water",
-      "Freeze food",
-      "Add vitamins"
+      "Helps oil and water mix",
+      "Makes food last longer",
+      "Adds sweetness",
+      "Adds colour"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: The experts say you can never eat a treat.",
+     "q": "True or false: Emulsifiers are found in almost every ultra-processed food.",
      "a": [
       "True",
       "False"
      ],
-     "c": 1,
-     "why": "The advice is moderation — treats sometimes."
+     "c": 0
     },
     {
      "k": "fact",
-     "q": "Which is a whole food?",
+     "q": "Where do the 'good bacteria' mentioned in the story live?",
      "a": [
-      "Fruit",
-      "Lollies",
-      "Fizzy drink"
+      "In your gut",
+      "On your skin",
+      "In your lungs",
+      "In your teeth"
      ],
      "c": 0
     }
@@ -1898,51 +1994,56 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why might sweeteners make you hungrier?",
+     "q": "According to the expert, why might sweeteners make you hungrier?",
      "a": [
-      "Your body expects sugar that doesn't arrive",
-      "They are full of fat",
-      "They are too salty"
+      "Your body expects sugar that never arrives",
+      "They contain extra salt",
+      "They slow down chewing",
+      "They replace water"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows the experts aren't saying 'ban all snacks'?",
+     "q": "Which detail BEST shows the experts don't want people to panic?",
      "a": [
-      "A doctor still has a corn chip now and then",
+      "A doctor still eats a corn chip now and then",
       "Emulsifiers are in many foods",
-      "Nitrates are in ham"
-     ],
-     "c": 0
-    },
-    {
-     "k": "word",
-     "q": "Eating treats in MODERATION means…",
-     "a": [
-      "In small, sensible amounts",
-      "Never",
-      "All day long"
+      "Nitrates are in ham",
+      "Sweeteners taste sweet"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "Which lunchbox has the most whole foods?",
+     "q": "Which breakfast has the FEWEST additives?",
      "a": [
-      "An apple, a boiled egg and carrot sticks",
-      "Chips, lollies and a fizzy drink",
-      "A packet of biscuits"
+      "Porridge with banana",
+      "Coloured cereal and flavoured milk",
+      "A packaged muffin and fizzy drink",
+      "Ham and cheese toastie with processed ham"
+     ],
+     "c": 0
+    },
+    {
+     "k": "word",
+     "q": "A DISCERNING shopper is one who…",
+     "a": [
+      "Uses good judgement when choosing",
+      "Buys the cheapest item",
+      "Shops very quickly",
+      "Only buys snacks"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "After learning this, what's a smart thing to do at the supermarket?",
+     "q": "If a family wanted fewer additives, what would be the BEST first step?",
      "a": [
-      "Read the ingredients label",
-      "Buy whatever is brightest",
-      "Only buy lollies"
+      "Cook more meals from fresh ingredients",
+      "Buy bigger packets",
+      "Switch to diet drinks",
+      "Stop eating fruit"
      ],
      "c": 0
     }
@@ -1992,7 +2093,14 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5,
+   "summary": {
+    "who": "Who is giving the advice?",
+    "what": "Which three additives are explained?",
+    "why": "What is the experts' main message for families?",
+    "start": "Nutrition experts have explained three food additives…",
+    "model": "Australian nutrition experts have explained three additives found in ultra-processed foods: artificial sweeteners, nitrates and emulsifiers. Research has linked them to health risks such as type 2 diabetes, bowel cancer and harm to gut bacteria. The experts are not banning treats, but they advise eating mostly whole foods and having packaged foods in moderation."
+   }
   },
   {
    "id": "mfat",
@@ -2023,73 +2131,78 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "What does MFAT look after?",
+     "q": "What was MFAT doing when it found the breach?",
      "a": [
-      "NZ's relationships with other countries",
-      "Schools",
-      "Hospitals"
+      "Testing an upgraded system",
+      "Paying its staff",
+      "Holding an election",
+      "Building a new website"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "When did MFAT discover the attack?",
+     "q": "What kind of projects does the hacked system help with?",
      "a": [
-      "22 November",
-      "1 January",
-      "Last year"
+      "Overseas aid projects",
+      "School lunches",
+      "Hospital bookings",
+      "Road repairs"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: MFAT says its other computers were affected.",
+     "q": "True or false: The system is run by an outside company.",
      "a": [
       "True",
       "False"
      ],
-     "c": 1,
-     "why": "It says the attack didn't affect its other systems."
+     "c": 0
     }
    ],
    "hard": [
     {
      "k": "why",
-     "q": "Why did MFAT contact some of its partners?",
+     "q": "Why does MFAT call it an 'isolated' incident?",
      "a": [
-      "Their contract and bank details may have been seen",
-      "To invite them to a party",
-      "To sell them computers"
-     ],
-     "c": 0
-    },
-    {
-     "k": "word",
-     "q": "UNAUTHORISED access means getting in…",
-     "a": [
-      "Without permission",
-      "With a ticket",
-      "By invitation"
+      "It says the attack didn't reach its other computers",
+      "It happened on an island",
+      "Only one hacker was involved",
+      "It happened at night"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows MFAT acted quickly?",
+     "q": "Which information may have been seen by the hackers?",
      "a": [
-      "It stopped further access straight away",
-      "The system is run by another company",
-      "It works on aid projects"
+      "Partners' contract information and bank details",
+      "Every New Zealander's password",
+      "Secret military plans",
+      "Students' school reports"
+     ],
+     "c": 0
+    },
+    {
+     "k": "word",
+     "q": "A message that looks DUBIOUS is…",
+     "a": [
+      "Possibly not honest or safe",
+      "Very important",
+      "Funny",
+      "Written in another language"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "After an attack like this, what will MFAT most likely do?",
+     "q": "What should you do if a message asks for your password and looks dubious?",
      "a": [
-      "Check and strengthen its security",
-      "Turn off the internet forever",
-      "Publish everyone's passwords"
+      "Don't reply and tell a grown-up",
+      "Reply quickly so it stops",
+      "Send the password but change it later",
+      "Forward it to your friends"
      ],
      "c": 0
     }
@@ -2127,7 +2240,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "xmaspark",
@@ -2155,54 +2268,58 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "Where was the Christchurch concert held?",
+     "q": "How many years has Christmas in the Park run in Christchurch?",
      "a": [
-      "North Hagley Park",
-      "Eden Park",
-      "Sky Tower"
+      "32",
+      "10",
+      "50",
+      "20"
      ],
      "c": 0
     },
     {
-     "k": "fact",
-     "q": "How much does it cost to go?",
+     "k": "tf",
+     "q": "True or false: Tickets cost $20 each.",
      "a": [
-      "It's free",
-      "$100",
-      "$20"
+      "True",
+      "False"
      ],
-     "c": 0
+     "c": 1,
+     "why": "It's free."
     }
    ],
    "hard": [
     {
      "k": "logic",
-     "q": "The concert began in 1994 and 2026 was its 32nd year. What year was its 10th?",
+     "q": "The first concert was in 1994. If it runs every year, which number will 2030 be?",
      "a": [
-      "2003",
-      "2004",
-      "2010"
+      "37th",
+      "36th",
+      "40th",
+      "30th"
      ],
      "c": 0,
-     "why": "1994 was the 1st, so the 10th was 1994 + 9 = 2003."
+     "why": "2030 − 1994 + 1 = 37."
     },
     {
      "k": "why",
-     "q": "Why do so many families go?",
+     "q": "Why might a free event attract more people than a paid concert?",
      "a": [
-      "It's free, with music, food and fireworks",
-      "It's compulsory",
-      "It's indoors"
+      "Families can go without paying for tickets",
+      "It's always sunny",
+      "Nobody has to travel",
+      "It's shorter"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "What Christmas in the Park event is coming up next?",
+     "q": "Where is the next Christmas in the Park?",
      "a": [
-      "Auckland's on 12 December",
-      "Another in Christchurch tomorrow",
-      "None until 2030"
+      "Auckland Domain on 12 December",
+      "Hagley Park next week",
+      "Eden Park on Christmas Day",
+      "Wellington on New Year's Eve"
      ],
      "c": 0
     }
@@ -2232,7 +2349,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "naplan",
@@ -2265,51 +2382,55 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "Which year levels sit NAPLAN?",
+     "q": "About how many students sit NAPLAN?",
      "a": [
-      "Years 3, 5, 7 and 9",
-      "Only Year 1",
-      "Years 11 and 12"
+      "About 1.3 million",
+      "About 130,000",
+      "About 13 million",
+      "About 10,000"
+     ],
+     "c": 0,
+     "why": "10,000 is the number of schools."
+    },
+    {
+     "k": "fact",
+     "q": "What is the name of the website that shows school results?",
+     "a": [
+      "My School",
+      "NAPLAN Online",
+      "School Finder",
+      "ACARA Results"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "Where is Campsie Public School?",
+     "q": "In how many of the five Year 3 areas did Campsie beat similar schools?",
      "a": [
-      "Western Sydney",
-      "Melbourne",
-      "Perth"
-     ],
-     "c": 0
-    },
-    {
-     "k": "fact",
-     "q": "About what share of Campsie students speak another language at home?",
-     "a": [
-      "98%",
-      "10%",
-      "50%"
+      "Four",
+      "Five",
+      "Three",
+      "Two"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: Campsie spends more money per student than Geelong Grammar.",
+     "q": "True or false: Geelong Grammar's Year 5 results were close to similar schools.",
      "a": [
       "True",
       "False"
      ],
-     "c": 1,
-     "why": "Geelong Grammar spends more than twice as much."
+     "c": 0
     },
     {
      "k": "fact",
-     "q": "What does explicit teaching mean?",
+     "q": "Which of these does Campsie NOT do, according to the story?",
      "a": [
-      "Explaining clearly, step by step",
-      "Only using computers",
-      "No teachers at all"
+      "Give every student a free laptop",
+      "Run a breakfast club",
+      "Set individual learning goals",
+      "Give extra help to struggling students"
      ],
      "c": 0
     }
@@ -2317,51 +2438,56 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why is Campsie's result impressive?",
+     "q": "Why do experts prefer comparing schools with 'similar students' instead of rankings?",
      "a": [
-      "Many of its students face extra challenges, yet they scored well",
-      "It has the most money",
-      "It is the biggest school"
+      "Schools start with very different students, so rankings can be unfair",
+      "Rankings take too long to print",
+      "Similar schools are always better",
+      "Parents don't like numbers"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows Campsie supports the whole child, not just tests?",
+     "q": "Which detail BEST suggests money alone doesn't decide results?",
      "a": [
-      "It runs a breakfast club and works with parents",
-      "It sits NAPLAN",
-      "It is in Sydney"
+      "Geelong spent over twice as much but its Year 3 results were lower",
+      "Campsie is in Sydney",
+      "1.3 million students sat the test",
+      "Results were put online"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "Experts don't like simple RANKINGS. Rankings are…",
+     "q": "A community that is INVESTED in its students is…",
      "a": [
-      "Lists from best to worst",
-      "Lunch menus",
-      "School uniforms"
+      "Deeply involved and caring about how they do",
+      "Paid money by the school",
+      "Living far away",
+      "Only interested in sport"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "If a school with 500 students has 60% from families with less money, how many is that?",
+     "q": "Campsie spent $23,515 per student and Geelong $51,682. Roughly how much more did Geelong spend?",
      "a": [
-      "300",
-      "60",
-      "200"
+      "About $28,000",
+      "About $5,000",
+      "About $75,000",
+      "About $15,000"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "After seeing Campsie's results, what might other schools do?",
+     "q": "What might other schools with disadvantaged students do after reading about Campsie?",
      "a": [
-      "Learn from its teaching methods",
-      "Close down",
-      "Stop teaching reading"
+      "Try explicit teaching and individual goals",
+      "Stop sitting NAPLAN",
+      "Raise their fees",
+      "Close their breakfast clubs"
      ],
      "c": 0
     }
@@ -2411,7 +2537,14 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5,
+   "summary": {
+    "who": "Which school is the story about?",
+    "what": "What did the NAPLAN results show?",
+    "why": "What does the school do to help its students succeed?",
+    "start": "A public school in western Sydney has…",
+    "model": "New NAPLAN results show that Campsie Public School in western Sydney did better than similar schools in four of five Year 3 areas, even though many students come from disadvantaged backgrounds. A far richer private school scored lower in the same areas. Campsie uses clear, step-by-step teaching, individual goals, extra help and a breakfast club, and works closely with families."
+   }
   },
   {
    "id": "kawhia",
@@ -2442,72 +2575,78 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "Which region is Kāwhia in?",
+     "q": "When were the poles put up?",
      "a": [
-      "Waikato",
-      "Otago",
-      "Northland"
+      "Over Labour Weekend",
+      "On Christmas Day",
+      "Last February",
+      "During Matariki"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "What was put across the beach?",
+     "q": "Which group put up the poles?",
      "a": [
-      "Wooden poles",
-      "A fence of rocks",
-      "A big gate"
+      "The Onepū Charitable Trust",
+      "The local council",
+      "The Department of Conservation",
+      "A surf club"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: People can still walk on the beach.",
+     "q": "True or false: The trust agreed to the mayor's idea of allowing quad bikes.",
      "a": [
       "True",
       "False"
      ],
-     "c": 0
+     "c": 1
     }
    ],
    "hard": [
     {
      "k": "why",
-     "q": "Why did the trust put up the poles?",
+     "q": "Why does the trust say the poles are working?",
      "a": [
-      "Cars were damaging shellfish beds, fish spawning grounds and bird nests",
-      "To build a carpark",
-      "To stop swimmers"
+      "The kaimoana has started to grow back",
+      "More cars visit now",
+      "The council agreed with them",
+      "The beach is cleaner"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST supports the trust's view that the poles help?",
+     "q": "Which detail BEST shows how much the shellfish had declined?",
      "a": [
-      "They say the kaimoana has started to grow back",
+      "They used to gather about a dozen sacks of pipi for the marae",
+      "People can still walk there",
       "The next meeting is in February",
-      "Some locals disagree"
+      "Some locals want access"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "The mayor suggested a COMPROMISE. This means…",
+     "q": "The council says the poles CONTRAVENE its rules. This means the poles…",
      "a": [
-      "Each side gives up a little",
-      "One side gets everything",
-      "Nobody talks"
+      "Go against its rules",
+      "Follow its rules exactly",
+      "Were paid for by the council",
+      "Help enforce its rules"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "What is likely to happen in February?",
+     "q": "If talks stay in deadlock after February, what might happen?",
      "a": [
-      "Another round of talks",
-      "The beach will close forever",
-      "The poles will turn into trees"
+      "The poles may stay up even longer",
+      "The pipi will vanish overnight",
+      "The beach will be sold",
+      "Everyone will stop visiting"
      ],
      "c": 0
     }
@@ -2545,7 +2684,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "meteorite",
@@ -2578,102 +2717,113 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "Near which town did the meteorite land?",
+     "q": "In which month was the fireball seen?",
      "a": [
-      "Masterton",
-      "Queenstown",
-      "Gisborne"
+      "July",
+      "November",
+      "January",
+      "March"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "How many pieces were found?",
+     "q": "What is the volunteer group called?",
      "a": [
-      "Seven",
-      "One",
-      "Seventy"
+      "Fireballs Aotearoa",
+      "Stargazers NZ",
+      "Meteor Hunters",
+      "Sky Watch Wairarapa"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "How heavy is the largest piece?",
+     "q": "Who found the largest piece?",
      "a": [
-      "39 grams",
-      "39 kilograms",
-      "3 tonnes"
+      "A university student",
+      "A farmer",
+      "A museum scientist",
+      "A schoolchild"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: The meteorite is about 4.5 billion years old.",
+     "q": "True or false: 'Ordinary chondrite' is a rare type of meteorite.",
      "a": [
       "True",
       "False"
      ],
-     "c": 0
+     "c": 1,
+     "why": "It's the most common type."
     },
     {
      "k": "fact",
-     "q": "Where does it come from?",
+     "q": "How many days did the searchers spend looking?",
      "a": [
-      "The asteroid belt between Mars and Jupiter",
-      "The Moon",
-      "The Sun"
+      "21",
+      "7",
+      "39",
+      "4"
      ],
-     "c": 0
+     "c": 0,
+     "why": "39 grams is the weight of the largest piece."
     }
    ],
    "hard": [
     {
      "k": "why",
-     "q": "Why is this meteorite so valuable to scientists?",
+     "q": "Why do the cameras need to know which stars are in view?",
      "a": [
-      "It holds particles from when the planets were forming",
-      "It's made of gold",
-      "It's very heavy"
+      "To work out the fireball's exact direction",
+      "To make the video prettier",
+      "To find new stars",
+      "To tell the time"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows the search took patience?",
+     "q": "Which detail BEST supports the idea that the rock is ancient?",
      "a": [
-      "They searched for 21 days",
-      "It came from space",
-      "It was donated"
+      "It's about as old as the Solar System",
+      "It weighs 39 grams",
+      "It landed near Masterton",
+      "It was seen from Auckland"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "The rock was DONATED to the museum. This means it was…",
+     "q": "To TRIANGULATE a location means to…",
      "a": [
-      "Given as a gift",
-      "Sold for money",
-      "Stolen"
+      "Work it out using measurements from different places",
+      "Draw a triangle around it",
+      "Guess it from one photo",
+      "Walk around it three times"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "How do the cameras work out where the fireball went?",
+     "q": "Why is a meteorite from the asteroid belt a clue about how Earth formed?",
      "a": [
-      "By comparing it with the known positions of the stars",
-      "By guessing",
-      "By asking the fireball"
+      "Asteroids are leftover pieces from when planets formed",
+      "It fell on Earth",
+      "It's shaped like Earth",
+      "It contains water"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "What will the museum most likely do with the meteorite?",
+     "q": "If another fireball is spotted next year, what will Fireballs Aotearoa most likely do?",
      "a": [
-      "Keep it safe and let scientists study it",
-      "Throw it away",
-      "Crush it into sand"
+      "Use its cameras to calculate where fragments fell",
+      "Wait for it to be reported on TV",
+      "Ask the museum to search",
+      "Ignore it"
      ],
      "c": 0
     }
@@ -2723,7 +2873,14 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5,
+   "summary": {
+    "who": "Who found the meteorite, and where is it now?",
+    "what": "What happened in July?",
+    "why": "Why is the rock so important to science?",
+    "start": "A 4.5-billion-year-old space rock has been…",
+    "model": "After a fireball streaked across New Zealand in July, volunteers from Fireballs Aotearoa used sky cameras to work out where pieces had landed near Masterton. After 21 days they found seven fragments. The largest, 39 grams, has been donated to Auckland Museum. The meteorite is about 4.5 billion years old, so it holds clues about how the planets formed."
+   }
   },
   {
    "id": "smartglasses",
@@ -2754,73 +2911,80 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "What can smart glasses do?",
-     "a": [
-      "Record video",
-      "Help you breathe underwater",
-      "Change colour"
-     ],
-     "c": 0
-    },
-    {
-     "k": "fact",
-     "q": "Which council was first to bring in a full ban?",
+     "q": "Which council was the first in Sydney to bring in a full ban?",
      "a": [
       "Canterbury-Bankstown",
       "Waverley",
+      "City of Sydney",
       "Randwick"
      ],
      "c": 0
     },
     {
+     "k": "fact",
+     "q": "Which famous beach does Waverley Council look after?",
+     "a": [
+      "Bondi",
+      "Coogee",
+      "Manly",
+      "Maroubra"
+     ],
+     "c": 0
+    },
+    {
      "k": "tf",
-     "q": "True or false: Many pool bans have exceptions for people with disabilities.",
+     "q": "True or false: The NSW Premier has already made a statewide ban.",
      "a": [
       "True",
       "False"
      ],
-     "c": 0
+     "c": 1,
+     "why": "He says he'll consider whether one is needed."
     }
    ],
    "hard": [
     {
      "k": "why",
-     "q": "Why are smart glasses harder to notice than a phone?",
+     "q": "Why are pools and change rooms a particular worry?",
      "a": [
-      "They look like ordinary sunglasses",
-      "They are invisible",
-      "They are very loud"
+      "People expect privacy there, and children are present",
+      "They are too dark for cameras",
+      "Glasses get wet",
+      "They are too noisy"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "60 per cent of 350 videos is about how many?",
+     "q": "60% of 350 videos showed possible harassment. How many did NOT?",
      "a": [
+      "140",
       "210",
       "60",
-      "300"
+      "290"
      ],
      "c": 0,
-     "why": "10% of 350 is 35, so 60% is 6 × 35 = 210."
+     "why": "350 − 210 = 140."
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows smart glasses can also be helpful?",
+     "q": "Which detail BEST shows councils are trying to be fair to everyone?",
      "a": [
-      "They can help people with vision difficulties",
-      "They look like sunglasses",
-      "Councils are banning them"
+      "Many bans have exceptions for people with disabilities",
+      "Bondi is a famous beach",
+      "Smart glasses look like sunglasses",
+      "A study looked at videos"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If more councils copy these rules, what might happen?",
+     "q": "What might happen if more councils make different rules?",
      "a": [
-      "A statewide rule could be made",
-      "All glasses will be banned",
-      "Beaches will close"
+      "The state may make one rule for everyone",
+      "Smart glasses will stop working",
+      "Beaches will close",
+      "Cameras will be banned everywhere"
      ],
      "c": 0
     }
@@ -2858,7 +3022,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "jordie",
@@ -2885,53 +3049,57 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "What award did Jordie win?",
+     "q": "How old is Jordie Barrett?",
      "a": [
-      "World Rugby Player of the Year",
-      "Best Swimmer",
-      "Top Singer"
+      "29",
+      "25",
+      "35",
+      "32"
      ],
      "c": 0
     },
     {
-     "k": "fact",
-     "q": "Which brother won the same award before?",
+     "k": "tf",
+     "q": "True or false: Jordie is the first All Black to receive this accolade.",
      "a": [
-      "Beauden",
-      "Scott",
-      "Kane"
+      "True",
+      "False"
      ],
-     "c": 0
+     "c": 1,
+     "why": "He's the seventh."
     }
    ],
    "hard": [
     {
      "k": "logic",
-     "q": "Beauden won in 2016 and 2017. Jordie won in 2026. How many years after Beauden's first win is that?",
+     "q": "Beauden last won in 2017 and Jordie won in 2026. How many years apart is that?",
      "a": [
+      "9",
       "10",
-      "6",
-      "20"
+      "11",
+      "8"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows Jordie is a leader?",
+     "q": "Which detail BEST shows 2026 was a big leadership year for Jordie?",
      "a": [
-      "He captained the All Blacks and the Hurricanes",
-      "He is 29",
-      "He has brothers"
+      "He captained the All Blacks and led the Hurricanes to the title",
+      "He played 12 tests",
+      "He's 29",
+      "He has a brother"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "After winning, what will Jordie most likely do next season?",
+     "q": "What might rugby fans watch for next season?",
      "a": [
-      "Keep training and playing for his teams",
-      "Retire immediately",
-      "Switch to swimming"
+      "Whether Jordie can keep his top form",
+      "Whether he switches to cricket",
+      "Whether Beauden returns the award",
+      "Whether the award is cancelled"
      ],
      "c": 0
     }
@@ -2961,7 +3129,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "helicopter",
@@ -2994,50 +3162,55 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "Where is Northern Rescue's base?",
+     "q": "Which organisation runs the Auckland and Northland rescue helicopters?",
      "a": [
-      "Ardmore, south Auckland",
-      "Queenstown",
-      "Hamilton"
+      "Northern Rescue",
+      "St John",
+      "Health NZ",
+      "The NZ Blood Service"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "When could the paramedics start giving transfusions?",
+     "q": "Before this change, who could start a transfusion on board?",
      "a": [
-      "1 December",
-      "1 January",
-      "Next year"
+      "Only doctors",
+      "Only pilots",
+      "Any passenger",
+      "Only nurses"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "How long can the blood be kept at the base?",
+     "q": "Where does the blood come from?",
      "a": [
-      "Up to 48 hours",
-      "Up to 48 days",
-      "Forever"
+      "The New Zealand Blood Service",
+      "Overseas hospitals",
+      "The paramedics themselves",
+      "A laboratory that makes it"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: This is a 12-month trial.",
+     "q": "True or false: Paramedics will use plasma only, not whole blood.",
      "a": [
       "True",
       "False"
      ],
-     "c": 0
+     "c": 1,
+     "why": "They use whole blood, which contains red cells, plasma and platelets."
     },
     {
      "k": "fact",
-     "q": "What do platelets do?",
+     "q": "Which base might get the service next if the trial works?",
      "a": [
-      "Help blood clot and stop bleeding",
-      "Carry music",
-      "Make bones"
+      "Whangārei",
+      "Wellington",
+      "Christchurch",
+      "Hamilton"
      ],
      "c": 0
     }
@@ -3045,19 +3218,21 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why is giving blood during the flight so helpful?",
+     "q": "Why does losing a lot of blood make someone so unwell?",
      "a": [
-      "Patients far from hospital get help sooner",
-      "It makes the helicopter faster",
-      "It's cheaper than hospitals"
+      "Their body may not get enough oxygen",
+      "Their bones become weaker",
+      "They get too hot",
+      "They can't hear properly"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows this is a big change?",
+     "q": "Which detail BEST shows this is a careful, tested change?",
      "a": [
-      "It's the first time paramedics can do it in NZ",
+      "It's a 12-month pilot",
+      "It started on 1 December",
       "The base is in Ardmore",
       "Blood has platelets"
      ],
@@ -3065,31 +3240,34 @@ window.EDITION = {
     },
     {
      "k": "word",
-     "q": "A PILOT programme is…",
+     "q": "Paramedics can now ADMINISTER a transfusion. This means they can…",
      "a": [
-      "A trial run",
-      "A flying lesson",
-      "A type of helicopter"
+      "Give the treatment to a patient",
+      "Order blood online",
+      "Store blood at home",
+      "Refuse to treat patients"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "48 hours is how many days?",
+     "q": "Blood can be kept at the base for up to 48 hours. If it arrives Monday at 9am, when must it be used by?",
      "a": [
-      "2",
-      "4",
-      "8"
+      "Wednesday at 9am",
+      "Tuesday at 9am",
+      "Thursday at 9am",
+      "Monday at 9pm"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If the trial works well, what will happen next?",
+     "q": "If paramedics can give blood in the air, what is the most likely benefit?",
      "a": [
-      "It may spread to Whangārei and other air ambulances",
-      "All helicopters will stop flying",
-      "Doctors will lose their jobs"
+      "More badly injured patients survive the trip to hospital",
+      "Helicopters fly faster",
+      "Hospitals need fewer beds",
+      "Fewer people need to donate blood"
      ],
      "c": 0
     }
@@ -3139,7 +3317,14 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5,
+   "summary": {
+    "who": "Who can now give blood in the air?",
+    "what": "What is the new trial?",
+    "why": "Why does giving blood early matter?",
+    "start": "For the first time in New Zealand, rescue helicopter paramedics…",
+    "model": "From 1 December, specially trained paramedics on the Auckland and Northland rescue helicopters can give blood transfusions in the air, a New Zealand first. Before, only doctors could do this. The 12-month trial uses whole blood from the NZ Blood Service. Getting blood to badly injured patients early can save lives, especially far from hospital."
+   }
   },
   {
    "id": "harbour",
@@ -3170,72 +3355,78 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "How long would the tunnel be?",
+     "q": "How long would a second bridge be?",
      "a": [
-      "5.7 km",
       "1.8 km",
-      "57 km"
+      "5.7 km",
+      "3.9 km",
+      "18 km"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "Which option would cost less?",
+     "q": "How many car lanes each way would the tunnel have?",
      "a": [
-      "The bridge",
-      "The tunnel",
-      "They cost the same"
+      "Three",
+      "Two",
+      "Four",
+      "One"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: The government has made its final choice.",
+     "q": "True or false: The plan would add a two-way busway to the old bridge.",
      "a": [
       "True",
       "False"
      ],
-     "c": 1
+     "c": 0
     }
    ],
    "hard": [
     {
      "k": "why",
-     "q": "Why does Auckland need a second crossing?",
+     "q": "Why could repairing the old bridge be so costly even without building anything new?",
      "a": [
-      "The old bridge needs big repairs that would close lanes",
-      "Nobody uses the old bridge",
-      "To build a theme park"
-     ],
-     "c": 0
-    },
-    {
-     "k": "logic",
-     "q": "How much longer is the tunnel than the bridge?",
-     "a": [
-      "3.9 km",
-      "2.9 km",
-      "7.5 km"
+      "Closing lanes could cause disruption costing millions a day",
+      "Paint is very expensive",
+      "The bridge would have to be moved",
+      "Ships would stop sailing"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows not everyone agrees with the plan?",
+     "q": "Which detail BEST shows the advisers didn't just pick the cheapest option?",
      "a": [
-      "Some groups criticised a car-only tunnel",
+      "They recommended the tunnel even though the bridge costs less",
       "The bridge is 1.8 km",
-      "It has three lanes each way"
+      "The tunnel has three lanes",
+      "The government hasn't decided"
+     ],
+     "c": 0
+    },
+    {
+     "k": "word",
+     "q": "A plan that needs SCRUTINY needs…",
+     "a": [
+      "Close, careful examination",
+      "Quick approval",
+      "More money",
+      "A new name"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "What needs to happen before building starts?",
+     "q": "What are critics of a car-only tunnel most likely to push for?",
      "a": [
-      "The government must make a final decision",
-      "Nothing — it's already built",
-      "Everyone must move house"
+      "Space for walking, cycling or public transport",
+      "More car lanes",
+      "Closing the old bridge to buses",
+      "A bigger carpark"
      ],
      "c": 0
     }
@@ -3273,7 +3464,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "beetles",
@@ -3306,51 +3497,55 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "About how long are Christmas beetles?",
+     "q": "What colours can Christmas beetle shells be?",
      "a": [
-      "2–3 cm",
-      "20–30 cm",
-      "2–3 mm"
+      "Brown, metallic green or gold",
+      "Red with black spots",
+      "Bright blue",
+      "Black and white stripes"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "About how many species are there?",
+     "q": "In which states are they mostly seen?",
      "a": [
-      "36",
-      "3",
-      "360"
+      "The eastern states",
+      "Western Australia only",
+      "The Northern Territory",
+      "Tasmania only"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "When are they mostly seen?",
+     "q": "What title did the gold Christmas beetle win?",
      "a": [
-      "October to February",
-      "June to August",
-      "Only on Christmas Day"
+      "2026 Australian Insect of the Year",
+      "Best Christmas Decoration",
+      "Rarest Beetle in the World",
+      "Queensland's State Insect"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: Christmas beetles are officially listed as threatened.",
+     "q": "True or false: Scientists know exactly why beetle numbers dropped.",
      "a": [
       "True",
       "False"
      ],
      "c": 1,
-     "why": "There isn't enough data yet to list them."
+     "why": "They aren't sure yet — climate change and habitat loss are possible reasons."
     },
     {
      "k": "fact",
-     "q": "Which website can you upload beetle photos to?",
+     "q": "What do researchers use to monitor beetles at night?",
      "a": [
-      "iNaturalist",
-      "YouTube",
-      "Google Maps"
+      "A light trap",
+      "A metal detector",
+      "A drone",
+      "A sticky fence"
      ],
      "c": 0
     }
@@ -3358,51 +3553,56 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why might a wet spring help the beetles?",
+     "q": "Why aren't Christmas beetles officially listed as threatened?",
      "a": [
-      "Soft soil makes it easier for adults to dig out",
-      "Beetles like to swim",
-      "Rain makes them shiny"
+      "There isn't enough data on how many there are",
+      "There are too many of them",
+      "They live only in cities",
+      "They are not native"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows they matter to other animals?",
+     "q": "Which detail BEST supports the idea that this year could be better for beetles?",
      "a": [
-      "Adults are food for birds, reptiles and mammals",
-      "They are shiny",
-      "They come out at Christmas"
+      "They've appeared about a month early in some places",
+      "There are 36 species",
+      "They're 2–3 cm long",
+      "Birds eat them"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "To MONITOR beetles means to…",
+     "q": "Christmas beetles are ENDEMIC to Australia. This means they…",
      "a": [
-      "Watch and check them over time",
-      "Squash them",
-      "Paint them"
+      "Are found naturally nowhere else",
+      "Are dying out",
+      "Arrive every December from overseas",
+      "Are pests"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "Why is an empty light trap still useful?",
+     "q": "If beetles are vanishing from an area, which other animals might struggle too?",
      "a": [
-      "It shows where beetles are missing",
-      "It catches nothing, so it's useless",
-      "It saves electricity"
+      "Birds and reptiles that eat them",
+      "Fish in the ocean",
+      "Kangaroos",
+      "Sharks"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If lots of people upload photos this summer, what can scientists do?",
+     "q": "If thousands of people upload beetle photos this summer, what can scientists most likely do?",
      "a": [
-      "Work out how many beetles there are and where",
-      "Stop studying beetles",
-      "Rename the beetles"
+      "Map where beetles are and aren't",
+      "Breed new beetle species",
+      "Ban Christmas",
+      "Stop needing light traps forever"
      ],
      "c": 0
     }
@@ -3452,7 +3652,14 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5,
+   "summary": {
+    "who": "Which insect, and who is studying it?",
+    "what": "What has been happening to their numbers?",
+    "why": "Why is there hope this year, and how can people help?",
+    "start": "Australia's shiny Christmas beetles may be…",
+    "model": "Australians have noticed fewer Christmas beetles in recent years, though scientists aren't sure why. This year there is hope, because a warm winter and wet spring may have helped young beetles survive and dig out of the soil, and some have appeared early. The beetles recycle nutrients and feed other animals. Scientists are asking the public to share photos and help monitor them."
+   }
   },
   {
    "id": "lowerhutt",
@@ -3483,72 +3690,78 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "How many libraries could have closed?",
+     "q": "How many outdoor pools could have closed?",
      "a": [
       "Three",
-      "Thirty",
-      "One"
+      "One",
+      "Six",
+      "Ten"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "How many people packed the meeting?",
+     "q": "How long did the council listen to speeches?",
      "a": [
-      "More than 100",
-      "Five",
-      "10,000"
+      "Two hours",
+      "Ten minutes",
+      "Two days",
+      "Half an hour"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: The council decided to close the pools.",
+     "q": "True or false: The draft budget includes a 7 per cent rates increase.",
      "a": [
       "True",
       "False"
      ],
-     "c": 1
+     "c": 0
     }
    ],
    "hard": [
     {
      "k": "why",
-     "q": "Why did the council change its mind?",
+     "q": "Why did the rates go up instead?",
      "a": [
-      "Lots of locals spoke up against the closures",
-      "The pools were too cold",
-      "It found buried treasure"
-     ],
-     "c": 0
-    },
-    {
-     "k": "word",
-     "q": "The mayor called it an expression of DEMOCRACY. Democracy means…",
-     "a": [
-      "People having a say in decisions",
-      "One person deciding everything",
-      "Closing libraries"
+      "The council still needed money but chose not to close facilities",
+      "Pools became more expensive to build",
+      "The mayor wanted a new office",
+      "Fewer people live there"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows people cared a lot?",
+     "q": "Which quote BEST shows the mayor approved of people speaking up?",
      "a": [
-      "They listened to two hours of speeches from locals",
-      "Rates went up 7%",
-      "It was on a Friday"
+      "'A wonderful expression of democracy'",
+      "'Close three libraries'",
+      "'A 7 per cent increase'",
+      "'Report back on 15 December'"
+     ],
+     "c": 0
+    },
+    {
+     "k": "word",
+     "q": "To ARTICULATE your views means to…",
+     "a": [
+      "Express them clearly",
+      "Keep them secret",
+      "Change them often",
+      "Shout them loudly"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "What will happen on 15 December?",
+     "q": "Which other ways of saving money might officials suggest on 15 December?",
      "a": [
-      "Officials will report back with new plans",
-      "The pools will close",
-      "Nothing"
+      "Changing fees or opening hours",
+      "Closing every park",
+      "Selling the council building",
+      "Cancelling rubbish collection"
      ],
      "c": 0
     }
@@ -3586,7 +3799,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "elnino",
@@ -3613,21 +3826,21 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "What could El Niño do to the North Island?",
+     "q": "Where did the two kiwi drown?",
      "a": [
-      "Dry it out",
-      "Cover it in snow",
-      "Make it colder"
+      "In water troughs",
+      "In the sea",
+      "In a river",
+      "In a swimming pool"
      ],
      "c": 0
     },
     {
-     "k": "fact",
-     "q": "What can people put in troughs to help kiwi?",
+     "k": "tf",
+     "q": "True or false: El Niño is expected to bring stormier weather to parts of the South Island.",
      "a": [
-      "Rocks or bricks",
-      "Ice cubes",
-      "Toys"
+      "True",
+      "False"
      ],
      "c": 0
     }
@@ -3635,31 +3848,34 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why are kiwi ending up in water troughs?",
+     "q": "Why are kiwi wandering into backyards?",
      "a": [
-      "The dry weather makes them search further for water",
-      "They like swimming",
-      "They are chasing fish"
+      "They're searching further for water",
+      "They're looking for people",
+      "They're migrating north",
+      "They're chasing insects into houses"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "A DROUGHT is…",
+     "q": "A PARCHED field is…",
      "a": [
-      "A long time with little or no rain",
-      "A big storm",
-      "A type of bird"
+      "Very dry",
+      "Flooded",
+      "Freshly planted",
+      "Covered in frost"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If the drought gets worse, what might farmers and towns need to do?",
+     "q": "What's the simplest thing a farmer can do to help kiwi this summer?",
      "a": [
-      "Save water",
-      "Water the roads",
-      "Fill swimming pools every day"
+      "Put rocks or bricks in troughs so kiwi can clamber out",
+      "Drain all the troughs",
+      "Paint the troughs",
+      "Move to the South Island"
      ],
      "c": 0
     }
@@ -3689,7 +3905,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "kimtrain",
@@ -3722,37 +3938,41 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "Which city did Kim Jong Un travel to?",
+     "q": "Who invited Kim Jong Un to Beijing?",
      "a": [
-      "Beijing",
-      "Tokyo",
-      "Moscow"
+      "President Xi Jinping",
+      "The US President",
+      "Russia's President",
+      "South Korea's President"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "What does 'Taeyang' mean?",
+     "q": "About how many carriages does the train usually have?",
      "a": [
-      "The sun",
-      "The moon",
-      "The dragon"
+      "10 to 15",
+      "2 to 3",
+      "50",
+      "100"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "About how fast does the train travel?",
+     "q": "How long did Kim's father's 2001 train trip to Moscow take?",
      "a": [
-      "60 km/h",
-      "300 km/h",
-      "6 km/h"
+      "10 days",
+      "66 hours",
+      "2 days",
+      "1 month"
      ],
-     "c": 0
+     "c": 0,
+     "why": "66 hours was Kim Jong Un's 2019 trip to Vietnam."
     },
     {
      "k": "tf",
-     "q": "True or false: Kim's father and grandfather also travelled by train.",
+     "q": "True or false: In China, a Chinese engine can pull Kim's train.",
      "a": [
       "True",
       "False"
@@ -3761,11 +3981,12 @@ window.EDITION = {
     },
     {
      "k": "fact",
-     "q": "How long did Kim's train trip to Vietnam take in 2019?",
+     "q": "What is the train often called?",
      "a": [
-      "Nearly 66 hours",
-      "6 minutes",
-      "6 months"
+      "A rolling fortress",
+      "The silver bullet",
+      "The night express",
+      "The golden arrow"
      ],
      "c": 0
     }
@@ -3773,51 +3994,56 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why is the train so slow?",
+     "q": "Why does the train's wheels need changing in Russia but not China?",
      "a": [
-      "Its heavy armour makes it very heavy",
-      "It runs on batteries",
-      "The driver is careful"
+      "Russia's tracks are a different width",
+      "Russia is colder",
+      "Russian engines are weaker",
+      "China's tracks are made of gold"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows security is very important on these trips?",
+     "q": "Which detail BEST shows this visit to China was unusual?",
      "a": [
-      "Several trains often travel together",
-      "It has dining areas",
-      "It is dark green"
+      "It was the first state visit by a North Korean leader in four decades",
+      "The train is green",
+      "It has bedrooms",
+      "It travels at 60 km/h"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "At 60 km/h, how far would the train travel in 5 hours?",
+     "q": "At about 60 km/h, roughly how long would a 1,200 km journey take?",
      "a": [
-      "300 km",
-      "65 km",
-      "3,000 km"
+      "20 hours",
+      "2 hours",
+      "12 hours",
+      "60 hours"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "Train travel is a family TRADITION. This means…",
+     "q": "Kim SELDOM travels overseas. This means he travels overseas…",
      "a": [
-      "It's been done the same way for many years",
-      "It's brand new",
-      "It's against the rules"
+      "Not often",
+      "Every week",
+      "Only by plane",
+      "Never"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If Kim travelled by train to Russia, what would have to happen?",
+     "q": "After this visit, what might observers around the world watch for?",
      "a": [
-      "The train's wheels would have to be changed",
-      "The train would fly",
-      "Nothing — the tracks are the same"
+      "Changes in diplomatic relations between China and North Korea",
+      "A new train timetable",
+      "North Korea joining the Olympics",
+      "Kim moving to Beijing"
      ],
      "c": 0
     }
@@ -3867,7 +4093,14 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5,
+   "summary": {
+    "who": "Who travelled, and who invited him?",
+    "what": "What is special about the train?",
+    "why": "Why do people around the world pay attention to trips like this?",
+    "start": "North Korea's leader, Kim Jong Un, has travelled to…",
+    "model": "North Korean leader Kim Jong Un travelled to Beijing on his armoured train after being invited by China's President Xi Jinping. The dark green train, called Taeyang, is bulletproof and has offices and bedrooms, but its heavy armour means it travels at only about 60 km/h. Train travel is a family tradition for North Korea's leaders, and visits like this can affect relations between countries."
+   }
   },
   {
    "id": "screentime",
@@ -3898,27 +4131,29 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "Which city is the ACT around?",
+     "q": "What kind of politician is Thomas Emerson?",
      "a": [
-      "Canberra",
-      "Sydney",
-      "Perth"
-     ],
-     "c": 0
-    },
-    {
-     "k": "fact",
-     "q": "Who put forward the motion?",
-     "a": [
-      "Thomas Emerson",
+      "An independent",
       "The Prime Minister",
+      "The Education Minister",
       "A school principal"
      ],
      "c": 0
     },
     {
+     "k": "fact",
+     "q": "By when must the government report back?",
+     "a": [
+      "June 2027",
+      "Next week",
+      "December 2030",
+      "Before Christmas"
+     ],
+     "c": 0
+    },
+    {
      "k": "tf",
-     "q": "True or false: The motion passed with everyone agreeing.",
+     "q": "True or false: The motion suggests banning primary students from using generative AI.",
      "a": [
       "True",
       "False"
@@ -3929,41 +4164,45 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why does Mr Emerson want fewer screens?",
+     "q": "Why does Mr Emerson think screens can harm young children?",
      "a": [
-      "Screens can replace face-to-face time children need",
-      "Screens are too expensive",
-      "Screens are too heavy"
+      "They can replace face-to-face time children need",
+      "They are too expensive",
+      "They break easily",
+      "They make classrooms too bright"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows the idea has wide support?",
+     "q": "Which detail BEST shows the idea is supported beyond Canberra?",
      "a": [
-      "It passed with every member agreeing",
-      "It's about Canberra",
-      "It mentions AI"
+      "Education ministers agreed to a national 'digital detox' taskforce",
+      "The motion passed unanimously",
+      "Mr Emerson is independent",
+      "The report is due in 2027"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "Finding the right BALANCE means…",
+     "q": "SEDENTARY screen time means time spent…",
      "a": [
-      "Having the right amount of different things",
-      "Standing on one leg",
-      "Using screens all day"
+      "Sitting still in front of a screen",
+      "Playing outdoor games",
+      "Learning to type",
+      "Walking with a phone"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "What will the government do next?",
+     "q": "If 'bring your own device' ends in primary schools, what might change for students?",
      "a": [
-      "Talk to experts and teachers, then report back by June 2027",
-      "Ban all computers tomorrow",
-      "Nothing"
+      "They'd use fewer personal tablets in class",
+      "They'd get free phones",
+      "They'd stop learning maths",
+      "They'd have longer lunches"
      ],
      "c": 0
     }
@@ -4001,7 +4240,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "barbara",
@@ -4034,50 +4273,55 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "How old is Barbara?",
+     "q": "Where does Barbara live?",
      "a": [
-      "85",
-      "58",
-      "105"
+      "Algies Bay, north of Auckland",
+      "Snells Beach, in Wellington",
+      "Hamilton",
+      "Christchurch"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "What did she use to cut the flag?",
+     "q": "What did Barbara cut?",
      "a": [
-      "Scissors",
-      "A knife",
-      "Her teeth"
+      "A flag advertising vapes",
+      "A shop's sign board",
+      "A poster at school",
+      "A billboard by the motorway"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "What job did Barbara used to do?",
+     "q": "In which month did she first notice the flag?",
      "a": [
-      "Nurse",
-      "Pilot",
-      "Chef"
+      "October",
+      "December",
+      "July",
+      "March"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: Vaping advertisements have been illegal since a 2025 law change.",
+     "q": "True or false: Barbara was fined by the police.",
      "a": [
       "True",
       "False"
      ],
-     "c": 0
+     "c": 1,
+     "why": "Police gave her a warning, and the complaint was later dropped."
     },
     {
      "k": "fact",
-     "q": "What did Barbara bring the shop owner?",
+     "q": "What chemical in vapes makes them so addictive?",
      "a": [
-      "Flowers",
-      "A cake",
-      "A letter"
+      "Nicotine",
+      "Caffeine",
+      "Sugar",
+      "Chlorine"
      ],
      "c": 0
     }
@@ -4085,51 +4329,56 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why are young people more easily hooked on nicotine?",
+     "q": "Why are vape advertisements a particular worry for young people?",
      "a": [
-      "Their brains are still developing",
-      "They are taller",
-      "They drink more water"
+      "Young brains get hooked more easily",
+      "Young people can't read ads",
+      "Ads are only shown at night",
+      "Vapes are cheaper for kids"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows Barbara wanted to make peace?",
+     "q": "Which detail BEST shows the disagreement ended peacefully?",
      "a": [
-      "She brought the shop owner flowers",
-      "She cut the flag",
-      "She is a great-grandmother"
+      "The owner dropped the complaint and Barbara brought flowers",
+      "Police gave a warning",
+      "She is 85",
+      "The law changed in 2025"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "Nicotine is ADDICTIVE. This means…",
+     "q": "To ADVOCATE for a cause means to…",
      "a": [
-      "It's very hard to stop once you start",
-      "It's good for you",
-      "It tastes like fruit"
+      "Speak up in support of it",
+      "Argue against it",
+      "Ignore it",
+      "Make money from it"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "Why did police remind people not to take matters into their own hands?",
+     "q": "Why did police remind people not to take matters into their own hands, even though the flag was illegal?",
      "a": [
-      "Damaging property can get you in trouble, even for a good reason",
-      "Because vaping is allowed",
-      "Because scissors are banned"
+      "Damaging someone's property can still break the law",
+      "Vaping ads are allowed",
+      "Scissors are banned",
+      "Barbara was too old"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If Barbara keeps campaigning, what might she ask the government for?",
+     "q": "If the government agreed with Barbara, which change would be most likely?",
      "a": [
-      "Stricter rules on selling vapes",
-      "More vape shops",
-      "Free vapes"
+      "Stricter rules on where vapes can be sold",
+      "More vape flags",
+      "Cheaper vapes",
+      "Vape shops near schools"
      ],
      "c": 0
     }
@@ -4179,7 +4428,14 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5,
+   "summary": {
+    "who": "Who is Barbara?",
+    "what": "What did she do, and what happened next?",
+    "why": "Why does she care so much about vaping?",
+    "start": "An 85-year-old great-grandmother has…",
+    "model": "Barbara Hamilton, an 85-year-old retired nurse, cut up an illegal vape advertising flag outside a shop near her home. Police gave her a warning, the shop owner later dropped his complaint, and Barbara brought him flowers. She is worried because nicotine is very addictive, especially for young people, and she wants stricter rules on vapes."
+   }
   },
   {
    "id": "bunnings",
@@ -4210,27 +4466,30 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "Where will the first cameras go?",
+     "q": "How many threatening or violent incidents did Bunnings record in 2025–26?",
      "a": [
-      "South Australia",
-      "New Zealand",
-      "Tasmania"
+      "More than 8,000",
+      "About 800",
+      "About 161",
+      "More than 80,000"
      ],
-     "c": 0
+     "c": 0,
+     "why": "161 is the percentage rise."
     },
     {
      "k": "fact",
-     "q": "When will they start?",
+     "q": "What happens to an image that does NOT match the watchlist?",
      "a": [
-      "February 2027",
-      "Tomorrow",
-      "2030"
+      "It's deleted within two seconds",
+      "It's kept for a year",
+      "It's sent to the police",
+      "It's shared with other shops"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: Images with no match are deleted within two seconds.",
+     "q": "True or false: In 2026 a tribunal approved Bunnings' use of the technology.",
      "a": [
       "True",
       "False"
@@ -4241,41 +4500,45 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why does Bunnings want the cameras?",
+     "q": "Why does Bunnings delete non-matching images so fast?",
      "a": [
-      "To protect staff from violent repeat offenders",
-      "To count customers",
-      "To sell more paint"
+      "To protect the privacy of ordinary shoppers",
+      "Because storage is full",
+      "Because cameras overheat",
+      "Because police ask for it"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows the problem has grown?",
+     "q": "Which detail BEST shows the plan has been controversial?",
      "a": [
-      "Incidents rose 161 per cent since 2021–22",
-      "The cameras start in February",
-      "Bunnings sells hardware"
+      "The privacy watchdog ruled an earlier plan broke the law",
+      "Cameras start in February",
+      "Bunnings sells hardware",
+      "Incidents rose 161%"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "A WATCHDOG organisation…",
+     "q": "A BIOMETRIC pattern is based on…",
      "a": [
-      "Checks that rules are followed",
-      "Trains guard dogs",
-      "Sells watches"
+      "A person's body features, like their face",
+      "Their shopping list",
+      "Their bank account",
+      "Their voice on the phone"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If the cameras spot a match, what happens next?",
+     "q": "If a camera finds a match, what happens before any action is taken?",
      "a": [
-      "A special team checks it before taking action",
-      "The shopper is arrested automatically",
-      "The store closes"
+      "A special team checks the alert",
+      "The shopper is banned automatically",
+      "The store locks its doors",
+      "An alarm sounds for everyone"
      ],
      "c": 0
     }
@@ -4313,7 +4576,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   },
   {
    "id": "caine",
@@ -4340,53 +4603,57 @@ window.EDITION = {
    "quiz": [
     {
      "k": "fact",
-     "q": "Which Batman character did he play?",
+     "q": "At what age did he leave school?",
      "a": [
-      "Alfred the butler",
-      "The Joker",
-      "Robin"
+      "16",
+      "12",
+      "18",
+      "21"
      ],
      "c": 0
     },
     {
-     "k": "fact",
-     "q": "How many films did he appear in?",
+     "k": "tf",
+     "q": "True or false: He won three Oscars.",
      "a": [
-      "More than 160",
-      "About 6",
-      "Exactly 16"
+      "True",
+      "False"
      ],
-     "c": 0
+     "c": 1,
+     "why": "He won two."
     }
    ],
    "hard": [
     {
      "k": "logic",
-     "q": "He was born in 1933 and knighted in 2000. How old was he then?",
+     "q": "He died in 2026 aged 93. Roughly which year was he born?",
      "a": [
-      "67",
-      "50",
-      "93"
+      "1933",
+      "1943",
+      "1923",
+      "1953"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows he was hugely respected?",
+     "q": "Which detail BEST shows his career was illustrious?",
      "a": [
-      "Prince William called him a true giant of the big screen",
+      "More than 160 films, two Oscars and a knighthood",
       "He left school at 16",
-      "He grew up in London"
+      "He grew up in London",
+      "He played a butler"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "How will people most likely remember him now?",
+     "q": "Which of his films might families watch together this Christmas?",
      "a": [
-      "By watching his films",
-      "By forgetting him",
-      "By banning his movies"
+      "The Muppet Christmas Carol",
+      "Get Carter",
+      "Zulu",
+      "The Ipcress File"
      ],
      "c": 0
     }
@@ -4416,7 +4683,7 @@ window.EDITION = {
      ]
     ]
    },
-   "fv": 0
+   "fv": 5
   }
  ]
 };

@@ -165,6 +165,13 @@
   .tipfloat{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));z-index:30;border:none;border-radius:999px;padding:14px 22px;font-weight:800;font-size:17px;background:var(--sun);color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.25)}
   .read p.hint{background:#fff3c4;border-radius:10px;box-shadow:0 0 0 6px #fff3c4;animation:glow 1.2s ease 2}
   @keyframes glow{50%{box-shadow:0 0 0 10px #ffe48a;background:#ffe48a}}
+  .tips{margin:6px 0 10px;padding-left:22px}.tips li{margin:3px 0}
+  .helpq{background:#e3f4ff;border-radius:12px;padding:10px 14px;margin:8px 0}
+  .helpq div{margin:3px 0;font-weight:700}
+  .sumbox{width:100%;min-height:150px;font-size:17px!important;line-height:1.5}
+  .checks button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-weight:700;margin:4px 4px 0 0}
+  .checks button.on{background:#dcf7e8;border-color:var(--leaf)}
+  .model{background:#fff8e1;border:2px dashed var(--sun);border-radius:12px;padding:12px 14px;margin-top:10px}
   textarea{width:100%;border:2px solid var(--line);border-radius:12px;padding:10px;font:inherit;font-size:13px}
   .row{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
 </style>
@@ -435,6 +442,7 @@ function openStory(id, opt){
     <div class="panel"><h3>🧠 Quiz <span id="qBadge"></span></h3><div id="quiz"></div></div>
     <div class="panel" id="thPanel"><h3>💭 What do you think? <span id="thBadge"></span></h3>
       <p style="margin:0 0 8px;font-weight:800;font-size:18px">${esc(s.think.q)}</p><div id="think"></div></div>
+    ${s.summary?`<div class="panel" id="sumPanel"><h3>✍️ Summary practice <span id="sumBadge"></span></h3><div id="summary"></div></div>`:""}
     ${nextId?`<button class="nextbtn" id="nextBtn"><small>Next story →</small>${BY[nextId].emoji} ${esc(BY[nextId].title)}</button>`:
       `<button class="nextbtn" id="nextBtn"><small>That was story 5 of 5</small>📈 See my daily chart</button>`}`;
   document.getElementById("home").style.display="none";
@@ -455,7 +463,7 @@ function openStory(id, opt){
   }
   document.getElementById("nextBtn").onclick = ()=>{ if(nextId) openStory(nextId); else { current="progress"; showHome(); } };
   el.querySelectorAll(".word").forEach(b=>b.onclick=()=>showWord(b.dataset.w, s.words[b.dataset.w]));
-  renderWW(s); renderQuiz(s); renderThink(s);
+  renderWW(s); renderQuiz(s); renderThink(s); if (s.summary) renderSummary(s);
   renderTabs(); refreshStars();
 }
 function updateBadges(s){
@@ -603,6 +611,42 @@ function renderThink(s){
     <div class="row"><button class="btn alt" id="thAgain">Choose again</button></div>`;
   document.getElementById("thAgain").onclick = ()=>{ th.picked=[]; th.matched=[]; save(); renderThink(s); };
   updateBadges(s);
+}
+
+/* ---------- 4. summary practice (long stories) ---------- */
+function renderSummary(s){
+  const r = rec(s.id), box = document.getElementById("summary"), S = s.summary;
+  r.sum = r.sum || {text:"", checks:[], shown:false};
+  const CHECKS = ["Main idea first","My own words","3–4 sentences","Only the important facts","No opinions"];
+  box.innerHTML = `
+    <p class="note" style="margin:0 0 4px">A summary tells the <b>main idea</b> of a story in a few sentences, in <b>your own words</b>.</p>
+    <b>How to write a great summary</b>
+    <ol class="tips">
+      <li><b>Start with the main idea</b>: who did what?</li>
+      <li>Add <b>2 or 3 key details</b>: where, when, why or how.</li>
+      <li><b>Use your own words</b>, and don't copy whole sentences.</li>
+      <li><b>Keep it short</b>, about 3–4 sentences (40–80 words).</li>
+      <li><b>Leave out</b> small details, quotes and your own opinion.</li>
+    </ol>
+    <div class="helpq"><b>💡 Answer these in your summary:</b>
+      <div>🧑 Who? ${esc(S.who)}</div><div>📌 What? ${esc(S.what)}</div><div>❓ Why? ${esc(S.why)}</div></div>
+    <p class="note" style="margin:8px 0 4px">Need a start? Try: <i>"${esc(S.start)}"</i></p>
+    <textarea class="sumbox" id="sumText" placeholder="Write your summary here… (or in your notebook!)">${esc(r.sum.text)}</textarea>
+    <div class="note" id="sumCount"></div>
+    <p style="margin:10px 0 2px;font-weight:800">Check your summary, then tap each one you did:</p>
+    <div class="checks">${CHECKS.map((c,i)=>`<button data-i="${i}" class="${r.sum.checks.includes(i)?"on":""}">${r.sum.checks.includes(i)?"✅":"⬜"} ${c}</button>`).join("")}</div>
+    <div class="row"><button class="btn alt" id="sumShow">${r.sum.shown?"🙈 Hide":"👀 Compare with"} an example summary</button></div>
+    <div class="model" id="sumModel" style="display:${r.sum.shown?"block":"none"}"><b>Example summary</b><p style="margin:6px 0">${esc(S.model)}</p>
+      <p class="note" style="margin:0">Yours doesn't have to match! Check: did you include <b>who</b>, <b>what</b> and <b>why</b>? Did you use your own words?</p></div>`;
+  const ta = document.getElementById("sumText"), cnt = document.getElementById("sumCount");
+  const upd = ()=>{ const n = ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0;
+    cnt.textContent = n ? `${n} words ${n<40?"· keep going!":n<=80?"· great length 👍":"· try to make it shorter ✂️"}` : "";
+    document.getElementById("sumBadge").innerHTML = r.sum.checks.length===CHECKS.length ? `<span class="badge">✅ checked</span>` : ""; };
+  ta.addEventListener("input", ()=>{ r.sum.text = ta.value; save(); upd(); });
+  box.querySelectorAll(".checks button").forEach(b=>b.onclick=()=>{ const i=+b.dataset.i;
+    r.sum.checks = r.sum.checks.includes(i) ? r.sum.checks.filter(x=>x!==i) : [...r.sum.checks, i]; save(); renderSummary(s); });
+  document.getElementById("sumShow").onclick = ()=>{ r.sum.shown = !r.sum.shown; save(); renderSummary(s); };
+  upd();
 }
 
 /* ---------- popups ---------- */
