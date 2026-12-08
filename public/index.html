@@ -223,6 +223,10 @@ function longDay(s){ const d=parseISO(s); return DN[d.getDay()]+" "+d.getDate()+
 function todayISO(){ return localISO(new Date()); }
 function lenOf(s){ const w=s.body.join(" ").split(/\s+/).length, m=Math.max(1,Math.round(w/110)); return s.size==="short"?`📗 Short · ${m} min`:s.size==="medium"?`📘 Medium · ${m} min`:`📙 Long · ${m} min`; }
 function needOf(s){ return s.size==="long"||!s.size ? 5 : 3; }
+// Show answer choices in a mixed-up order (same order every time for the same question), so the right answer isn't always first.
+// Answers are saved by the choice itself, not its position, so this never affects saved progress.
+function optOrder(s,q,i){ const idx=q.a.map((_,k)=>k); if(q.k==="tf") return idx; let h=2166136261; for(const c of s.id+"|"+i+"|"+q.q){ h^=c.charCodeAt(0); h=Math.imul(h,16777619)>>>0; }
+  for(let j=idx.length-1;j>0;j--){ h=Math.imul(h^(h>>>15),2246822507)>>>0; const r=h%(j+1); [idx[j],idx[r]]=[idx[r],idx[j]]; } return idx; }
 function allQ(s){ return [...s.quiz, ...(s.hard||[])]; }
 
 /* ---------- progress logic ---------- */
@@ -526,7 +530,7 @@ function renderQuiz(s){
   const r = rec(s.id), box = document.getElementById("quiz"), qs = allQ(s);
   const block = (from,to,title,sub)=>`<h4>${title}</h4><p class="note" style="margin:0 0 6px">${sub}</p>` +
     qs.slice(from,to).map((q,j)=>{ const i=from+j; return `<div class="q"><span class="kind k-${q.k}">${KINDS[q.k]||q.k}</span><p>${i+1}. ${esc(q.q)}</p>
-      ${q.a.map((a,k)=>`<button class="opt" data-q="${i}" data-a="${k}">${esc(a)}</button>`).join("")}<div class="note fb" data-q="${i}"></div></div>`; }).join("");
+      ${optOrder(s,q,i).map(k=>`<button class="opt" data-q="${i}" data-a="${k}">${esc(q.a[k])}</button>`).join("")}<div class="note fb" data-q="${i}"></div></div>`; }).join("");
   const ne = s.quiz.length;
   box.innerHTML = block(0,ne,"⭐ Warm-up","Quick questions about the story.") +
                   (qs.length>ne ? block(ne,qs.length,"🚀 Thinking harder","Read carefully — the answer might not be written word for word!") : "") +
