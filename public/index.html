@@ -214,7 +214,7 @@ try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e) { 
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e){} }
 // stories changed size (long/medium/short): reset answers that no longer fit
 EDITION.stories.forEach(s=>{ const r=saved[s.id]; const f=s.size+(s.fv||""); if(!r || r.fmt===f) return;
-  if (s.size!=="long"){ r.answers={}; r.think={picked:[],matched:[]}; }
+  r.answers={}; if (s.size!=="long") r.think={picked:[],matched:[]};
   r.words=(r.words||[]).filter(w=>w in s.words); r.fmt=f; });
 save();
 function rec(id){ const r = saved[id] || (saved[id] = {}); r.answers = r.answers || {}; r.words = r.words || []; r.think = r.think || {picked:[], matched:[]}; r.fmt = BY[id] ? BY[id].size+(BY[id].fv||"") : r.fmt; return r; }

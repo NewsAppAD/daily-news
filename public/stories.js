@@ -64,67 +64,72 @@ window.EDITION = {
     "url": "https://www.rnz.co.nz/news/regions/2930417/waipoua-forest-s-living-taonga-accessible-again-as-8m-boardwalk-opens"
    },
    "body": [
-    "Waipoua Forest in Northland is home to some of the biggest and oldest trees in New Zealand. The most famous is Tāne Mahuta, the tallest known kauri in the country. Nearby is Te Matua Ngahere, which is not as tall but is much wider — its trunk is about 16 metres around!",
-    "On Monday 30 November, a new boardwalk opened in the forest after an eight-month upgrade costing $8 million. It replaces the old Kauri Walks track, which closed in March. The new 1.5 km loop has been given the name Rākau Rangatira, which means 'Chiefly Trees'. The name was gifted by Te Roroa, the local iwi, who worked on the project in [[partnership]] with the Department of Conservation.",
-    "The walkway was opened after a dawn karakia. It lets visitors see Te Matua Ngahere and a cluster of trees called the Four Sisters, which had been closed to the public for many years. It also takes people into wetlands and rare heathland that nobody could reach before. Te Roroa Kauri [[Ambassadors]] will be there to welcome visitors and share knowledge.",
-    "Why build a boardwalk instead of a normal path? Kauri are under threat from kauri dieback, a [[disease]] spread through soil. Even a few crumbs of dirt on a shoe can carry it to a healthy tree. Kauri also have very shallow, delicate roots that can be hurt when people walk over them. A raised boardwalk keeps feet — and soil — away from the roots.",
-    "Some kauri are thought to be over a thousand years old. Protecting them means every visitor has a part to play: clean your shoes, stay on the track, and treat the forest with [[respect]]. That way, these living [[taonga]] can stand tall for centuries to come."
+    "Waipoua Forest in Northland is home to some of the biggest and oldest trees in New Zealand. The most famous is Tāne Mahuta, the tallest known kauri in the country. Nearby is Te Matua Ngahere, which is not as tall but is much wider — its trunk has a [[circumference]] of about 16 metres!",
+    "On Monday 30 November, a new boardwalk opened in the forest after an eight-month upgrade costing $8 million. It replaces the old Kauri Walks track, which closed in March. The new 1.5 km loop has been given the name Rākau Rangatira, which means 'Chiefly Trees'. The name was gifted by Te Roroa, the local iwi, who worked on the project in [[collaboration]] with the Department of Conservation.",
+    "The walkway was opened after a dawn karakia. It lets visitors see Te Matua Ngahere and a cluster of trees called the Four Sisters, which had been closed to the public for many years. It also takes people into wetlands and rare heathland that nobody could reach before. Te Roroa Kauri Ambassadors will be there to welcome visitors and share knowledge.",
+    "Why build a boardwalk instead of a normal path? Kauri are under threat from kauri dieback, a [[devastating]] disease spread through soil. Even a few crumbs of dirt on a shoe can carry it to a healthy tree. Kauri also have very shallow, delicate roots that can be hurt when people walk over them. A raised boardwalk keeps feet — and soil — away from the roots.",
+    "Some kauri are thought to be over a thousand years old. Protecting them means every visitor has a part to play: clean your shoes, stay on the track, and treat the forest with [[reverence]]. That way, these living [[taonga]] can stand tall for centuries to come."
    ],
    "words": {
-    "partnership": "When two or more groups work together as partners.",
-    "Ambassadors": "People who represent a group and welcome or guide others.",
-    "disease": "An illness that harms a living thing.",
-    "respect": "Treating someone or something with care because they matter.",
+    "circumference": "The distance all the way around a circle or round object.",
+    "collaboration": "Working together to create or achieve something.",
+    "devastating": "Causing terrible damage.",
+    "reverence": "Deep respect, almost like awe.",
     "taonga": "A Māori word for a treasure — something very precious."
    },
    "quiz": [
     {
      "k": "fact",
-     "q": "Where is Waipoua Forest?",
+     "q": "What is the name of the cluster of trees the walkway now reaches?",
      "a": [
-      "Northland",
-      "Otago",
-      "Waikato"
+      "The Four Sisters",
+      "The Three Chiefs",
+      "Te Matua Ngahere",
+      "The Kauri Circle"
+     ],
+     "c": 0,
+     "why": "Te Matua Ngahere is a single tree."
+    },
+    {
+     "k": "fact",
+     "q": "How long did the upgrade take?",
+     "a": [
+      "Eight months",
+      "Eight weeks",
+      "Two years",
+      "Eighteen months"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "What does 'Rākau Rangatira' mean?",
+     "q": "Which tree is the tallest known kauri?",
      "a": [
-      "Chiefly Trees",
-      "Big Forest",
-      "New Path"
+      "Tāne Mahuta",
+      "Te Matua Ngahere",
+      "Rākau Rangatira",
+      "The Four Sisters"
      ],
-     "c": 0
-    },
-    {
-     "k": "fact",
-     "q": "How long is the new loop?",
-     "a": [
-      "1.5 km",
-      "15 km",
-      "150 m"
-     ],
-     "c": 0
+     "c": 0,
+     "why": "Rākau Rangatira is the name of the walkway."
     },
     {
      "k": "tf",
-     "q": "True or false: Tāne Mahuta is the widest kauri.",
+     "q": "True or false: The new walkway also takes people into wetlands and rare heathland.",
      "a": [
       "True",
       "False"
      ],
-     "c": 1,
-     "why": "Tāne Mahuta is the tallest; Te Matua Ngahere is wider."
+     "c": 0
     },
     {
      "k": "fact",
-     "q": "What disease threatens kauri?",
+     "q": "How did the opening day begin?",
      "a": [
-      "Kauri dieback",
-      "Bird flu",
-      "Measles"
+      "With a dawn karakia",
+      "With a ribbon-cutting at noon",
+      "With a fun run",
+      "With fireworks"
      ],
      "c": 0
     }
@@ -132,51 +137,56 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why is a raised boardwalk better than a dirt path?",
+     "q": "Why are kauri roots so easily harmed?",
      "a": [
-      "It keeps feet and soil away from delicate kauri roots",
-      "It's faster to walk on",
-      "It's cheaper"
+      "They are very shallow and delicate",
+      "They grow above the ground",
+      "They are made of soft bark",
+      "They are full of water"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows how easily kauri dieback spreads?",
+     "q": "Which detail BEST explains why shoe-cleaning matters?",
      "a": [
-      "A few crumbs of dirt on a shoe can carry it",
-      "The boardwalk cost $8 million",
-      "It opened after a karakia"
+      "Even a few crumbs of dirt can carry kauri dieback",
+      "The trees are a thousand years old",
+      "The track is 1.5 km long",
+      "The walkway cost $8 million"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "Te Roroa worked in PARTNERSHIP with DOC. This means they…",
+     "q": "Te Matua Ngahere has a CIRCUMFERENCE of about 16 m. This measures its…",
      "a": [
-      "Worked together as partners",
-      "Competed against each other",
-      "Ignored each other"
+      "Distance all the way around the trunk",
+      "Height from root to tip",
+      "Age in centuries",
+      "Distance from Tāne Mahuta"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "The track closed in March and the upgrade took eight months. Roughly when did it finish?",
+     "q": "If the old track closed in March and reopened 30 November, roughly how long was it closed?",
      "a": [
-      "Around November",
-      "Around April",
-      "Around January"
+      "About 8 months",
+      "About 3 months",
+      "About 1 year",
+      "About 11 months"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "What should you do before walking into a kauri forest?",
+     "q": "With the Four Sisters open again, what might rangers watch closely this summer?",
      "a": [
-      "Clean your shoes at the cleaning station",
-      "Take some soil home",
-      "Walk off the track for a closer look"
+      "Whether visitors stay on the boardwalk and clean their shoes",
+      "How many birds sing at dawn",
+      "Whether the trees grow taller",
+      "How much rain falls in Auckland"
      ],
      "c": 0
     }
@@ -232,7 +242,8 @@ window.EDITION = {
     "why": "Why is it a boardwalk and not a dirt path?",
     "start": "A new boardwalk has opened in Waipoua Forest…",
     "model": "A new $8 million boardwalk called Rākau Rangatira has opened in Waipoua Forest in Northland. It lets visitors see giant kauri like Te Matua Ngahere and the Four Sisters, which were closed for years. Te Roroa and the Department of Conservation built it together. It is raised off the ground to protect the kauri's shallow roots from damage and from kauri dieback, which spreads through soil."
-   }
+   },
+   "fv": 6
   },
   {
    "id": "slopaganda",
@@ -250,86 +261,93 @@ window.EDITION = {
    },
    "body": [
     "Every year, the team behind the Oxford dictionaries chooses a Word of the Year — a word that sums up what people were talking about. For 2026, the winner is 'slopaganda'.",
-    "It's a mash-up of two words: 'AI slop' and 'propaganda'. AI slop means low-quality pictures, videos and posts made quickly by artificial intelligence. [[Propaganda]] is information made to push people towards a certain opinion. So slopaganda means AI-made content churned out in huge amounts to [[persuade]] people, often using silly or strange pictures to stir up their feelings.",
+    "It's a mash-up of two words: 'AI slop' and 'propaganda'. AI slop means low-quality pictures, videos and posts made quickly by artificial intelligence. [[Propaganda]] is information made to push people towards a certain opinion. So slopaganda means AI-made content churned out in huge amounts to [[manipulate]] people, often using silly or strange pictures to stir up their feelings.",
     "Oxford chose the word by studying how often words were used, holding a public vote, and looking at what people said online. Use of 'slopaganda' rose about 1,300 per cent compared with the year before!",
     "Other shortlisted words included 'microdrama' (very short, dramatic shows made for phones). Past winners include 'rizz' in 2023.",
-    "So how can you spot slopaganda? Ask questions: Who made this? Is it trying to make me angry or scared? Is there a [[reliable]] source? Thinking before sharing is a great digital skill — and it makes you much harder to [[fool]]."
+    "So how can you spot slopaganda? Ask questions: Who made this? Is it trying to make me angry or scared? Is there a [[credible]] source? Thinking before sharing is a great digital skill — and it makes you much harder to [[deceive]]."
    ],
    "words": {
     "Propaganda": "Information made to push people towards a certain opinion.",
-    "persuade": "To try to make someone believe or do something.",
-    "reliable": "Able to be trusted.",
-    "fool": "To trick someone."
+    "manipulate": "To influence someone cleverly or unfairly, often without them noticing.",
+    "credible": "Able to be believed and trusted.",
+    "deceive": "To make someone believe something that isn't true."
    },
    "quiz": [
     {
      "k": "fact",
-     "q": "What is Oxford's 2026 Word of the Year?",
+     "q": "By about how much did use of 'slopaganda' rise?",
      "a": [
-      "Slopaganda",
-      "Rizz",
-      "Microdrama"
+      "1,300 per cent",
+      "130 per cent",
+      "13 per cent",
+      "13,000 per cent"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "Which two words make 'slopaganda'?",
+     "q": "What does 'microdrama' mean?",
      "a": [
-      "AI slop and propaganda",
-      "Slope and pagoda",
-      "Slow and agenda"
+      "Very short, dramatic shows made for phones",
+      "A tiny theatre",
+      "A short argument",
+      "A drama about insects"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: The public got to vote as part of choosing the word.",
+     "q": "True or false: Oxford used only a public vote to pick the winner.",
      "a": [
       "True",
       "False"
      ],
-     "c": 0
+     "c": 1,
+     "why": "It also studied word use and what people said online."
     }
    ],
    "hard": [
     {
      "k": "why",
-     "q": "Why do people make slopaganda?",
+     "q": "Why is slopaganda different from a simple fake news story?",
      "a": [
-      "To persuade people and stir up their feelings",
-      "To teach maths",
-      "To sell shoes only"
+      "It often uses silly or strange AI pictures to stir up feelings",
+      "It's always written by journalists",
+      "It's only on TV",
+      "It's always true"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows the word suddenly became popular?",
+     "q": "Which detail BEST shows slopaganda is made in large amounts?",
      "a": [
-      "Its use rose about 1,300 per cent",
-      "It was chosen by Oxford",
-      "It has two parts"
+      "It's 'churned out in huge amounts'",
+      "It won Word of the Year",
+      "It mixes two words",
+      "Rizz won in 2023"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "A RELIABLE source is one you can…",
+     "q": "A CREDIBLE source is one that…",
      "a": [
-      "Trust",
-      "Never find",
-      "Only read at night"
+      "Can be believed and trusted",
+      "Posts the most often",
+      "Has the funniest pictures",
+      "Is the newest"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "You see a strange AI picture that makes you really angry. What's the smartest next step?",
+     "q": "A video shows a famous person saying something shocking, but no news site reports it. What's the BEST next step?",
      "a": [
-      "Check who made it before sharing",
-      "Share it straight away",
-      "Send it to everyone you know"
+      "Treat it as possibly fake and check credible sources",
+      "Share it because it's shocking",
+      "Comment angrily",
+      "Assume it's true because it has many views"
      ],
      "c": 0
     }
@@ -366,7 +384,8 @@ window.EDITION = {
       "because understanding it makes it easier to spot."
      ]
     ]
-   }
+   },
+   "fv": 6
   },
   {
    "id": "gaia",
@@ -384,65 +403,70 @@ window.EDITION = {
    },
    "body": [
     "Our home galaxy is called the Milky Way. It's a giant spiral of stars, gas and dust — and our Sun is just one of its stars. But mapping the Milky Way is tricky, because we live inside it. Imagine trying to draw a map of a forest while standing in the middle of the trees!",
-    "That's where Gaia comes in. Gaia is a space [[telescope]] run by the European Space Agency. It launched in 2013, and its job was to measure exactly where stars are and how they move. Its mission has now finished, but scientists are still unpacking everything it saw.",
-    "This week, astronomers released a huge new batch of Gaia's [[data]], covering its first five and a half years of watching. It includes information about roughly 2.8 billion stars and other objects, from more than a trillion [[observations]]. All together, it's more than 400 terabytes of information — more than you could fit on thousands of laptops.",
-    "Hidden in the data are some exciting [[discoveries]]. There are thousands of possible new planets around other stars, and 23 'dormant' black holes — quiet black holes that aren't gobbling up nearby material. That's the most of this kind ever found.",
-    "One space scientist said the data would have a profound impact on astronomy. Because Gaia tracks how objects move over time, it can even show the paths of planets around their stars in 3D. Other powerful telescopes will now use Gaia's map as a guide. The next big batch of data isn't expected until 2030, so astronomers have plenty to [[investigate]] until then!"
+    "That's where Gaia comes in. Gaia is a space telescope run by the European Space Agency. It launched in 2013, and its job was to measure [[precisely]] where stars are and how they move. Its mission has now finished, but scientists are still unpacking everything it saw.",
+    "This week, astronomers released a huge new batch of Gaia's data, covering its first five and a half years of watching. It includes information about roughly 2.8 billion stars and other objects, from more than a trillion [[observations]]. All together, it's more than 400 terabytes of information — more than you could fit on thousands of laptops.",
+    "Hidden in the data are some exciting discoveries. There are thousands of possible new planets around other stars, and 23 '[[dormant]]' black holes — quiet black holes that aren't gobbling up nearby material. That's the most of this kind ever found.",
+    "One space scientist said the data would have a [[profound]] impact on astronomy. Because Gaia tracks how objects move over time, it can even show the paths of planets around their stars in 3D. Other powerful telescopes will now use Gaia's map as a guide. The next big batch of data isn't expected until 2030, so astronomers have plenty to [[analyse]] until then!"
    ],
    "words": {
-    "telescope": "An instrument that makes faraway objects look closer and clearer.",
-    "data": "Facts and information collected to be studied.",
+    "precisely": "Exactly and accurately.",
     "observations": "Things noticed or measured by watching carefully.",
-    "discoveries": "Things found or learned for the first time.",
-    "investigate": "To study something carefully to find out the truth."
+    "dormant": "Inactive or asleep for now, but not gone.",
+    "profound": "Very great or deep.",
+    "analyse": "To study something in detail to understand it."
    },
    "quiz": [
     {
      "k": "fact",
-     "q": "What is the name of our galaxy?",
+     "q": "Which organisation runs Gaia?",
      "a": [
-      "The Milky Way",
-      "Andromeda",
-      "The Big Dipper"
+      "The European Space Agency",
+      "NASA",
+      "The University of Tasmania",
+      "China's space agency"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "About how many stars and objects are in the new data?",
+     "q": "How many years of Gaia's watching does the new data cover?",
      "a": [
-      "2.8 billion",
-      "2.8 thousand",
-      "28"
+      "Five and a half",
+      "Thirteen",
+      "Two",
+      "Twenty"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "When did Gaia launch?",
+     "q": "How much information is in the new release?",
      "a": [
-      "2013",
-      "1969",
-      "2025"
+      "More than 400 terabytes",
+      "About 400 gigabytes",
+      "About 2.8 terabytes",
+      "Exactly one trillion bytes"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: Gaia found 23 'dormant' black holes.",
+     "q": "True or false: Gaia is still collecting new data today.",
      "a": [
       "True",
       "False"
      ],
-     "c": 0
+     "c": 1,
+     "why": "Its mission has finished; scientists are studying what it saw."
     },
     {
      "k": "fact",
-     "q": "When is the next big batch of data expected?",
+     "q": "What can Gaia's data show about planets around other stars?",
      "a": [
-      "2030",
-      "Next week",
-      "2100"
+      "Their paths in 3D",
+      "Whether they have oceans",
+      "What colour they are",
+      "How hot their cores are"
      ],
      "c": 0
     }
@@ -450,51 +474,56 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why is it hard to map the Milky Way?",
+     "q": "Why does the forest comparison help explain the problem?",
      "a": [
-      "We live inside it",
-      "It's too small",
-      "It moves too fast to see"
+      "Like a forest, it's hard to see the whole galaxy from inside it",
+      "Forests and galaxies are both green",
+      "Both have trees",
+      "Maps of forests are made from space"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows how huge the data is?",
+     "q": "Which detail BEST shows the black hole finding is special?",
      "a": [
-      "More than a trillion observations and 400 terabytes",
-      "Gaia launched in 2013",
-      "The mission has finished"
+      "It's the most of this kind ever found",
+      "There are 23 of them",
+      "They are quiet",
+      "Gaia launched in 2013"
      ],
      "c": 0
     },
     {
      "k": "word",
-     "q": "A DORMANT black hole is one that is…",
+     "q": "A DORMANT black hole is…",
      "a": [
-      "Quiet and not gobbling up material",
-      "Exploding",
-      "Brand new"
+      "Inactive for now, not pulling in material",
+      "One that has exploded",
+      "Brand new and growing",
+      "Moving towards Earth"
      ],
      "c": 0
     },
     {
      "k": "logic",
-     "q": "Gaia launched in 2013 and the next data comes in 2030. How many years apart is that?",
+     "q": "Gaia launched in 2013 and the data covers its first 5½ years. Roughly when does that data end?",
      "a": [
-      "17",
-      "7",
-      "27"
+      "Mid-2019",
+      "2026",
+      "2015",
+      "2030"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "What will other telescopes most likely do with Gaia's map?",
+     "q": "How will other powerful telescopes most likely use Gaia's map?",
      "a": [
-      "Use it as a guide to study stars and planets",
-      "Throw it away",
-      "Repaint it"
+      "As a guide to find and study objects",
+      "To replace Gaia in space",
+      "To repaint the Milky Way",
+      "To count how many astronauts there are"
      ],
      "c": 0
     }
@@ -550,7 +579,8 @@ window.EDITION = {
     "why": "Why does the map matter to scientists?",
     "start": "Scientists have released the biggest ever map of…",
     "model": "The European Space Agency has released a huge new batch of data from its Gaia space telescope. It maps about 2.8 billion stars and other objects in the Milky Way, using more than a trillion observations. The data includes thousands of possible new planets and 23 quiet black holes. Scientists say it will change astronomy, because it shows where objects are and how they move."
-   }
+   },
+   "fv": 6
   },
   {
    "id": "lifesavers",
@@ -567,87 +597,92 @@ window.EDITION = {
     "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/well-above-their-pay-grade-young-lifesavers-praised-after-omanu-rescue/GCBRDO27KVEZNOKAZB3PPHZX2A/"
    },
    "body": [
-    "On Friday evening 27 November, seven people got caught in a dangerous [[rip]] at Ōmanu Beach near Mount Maunganui. The lifeguard patrols for the day had finished — but five young members of the Ōmanu Beach Surf Life Saving Club were close by.",
-    "Willa (12), Hudson (14), Austin (13), Thomas (14) and Cohen (13) had just finished a training session. They paddled out on rescue boards and were the first to reach the swimmers, helping them onto their boards. Their coach and older club members joined the [[rescue]] too.",
-    "The young lifesavers were praised for their quick thinking and [[bravery]]. One club leader said that without them and their coach, there could have been a loss of life.",
-    "A rip is a strong current that pulls water away from the beach. If you are ever caught in one, stay calm, float, and raise your hand to signal for help. And always swim between the red and yellow flags, where lifeguards are [[patrolling]]."
+    "On Friday evening 27 November, seven people got caught in a [[treacherous]] rip at Ōmanu Beach near Mount Maunganui. The lifeguard patrols for the day had finished — but five young members of the Ōmanu Beach Surf Life Saving Club were close by.",
+    "Willa (12), Hudson (14), Austin (13), Thomas (14) and Cohen (13) had just finished a training session. They paddled out on rescue boards and were the first to reach the swimmers, helping them onto their boards. Their coach and older club members joined the rescue too.",
+    "The young lifesavers were [[commended]] for their quick thinking and [[composure]]. One club leader said that without them and their coach, there could have been a loss of life.",
+    "A [[rip]] is a strong current that pulls water away from the beach. If you are ever caught in one, stay calm, float, and raise your hand to signal for help. And always swim between the red and yellow flags, where lifeguards are patrolling."
    ],
    "words": {
-    "rip": "A strong current that flows away from the shore.",
-    "rescue": "Saving someone from danger.",
-    "bravery": "Being brave even when something is scary.",
-    "patrolling": "Watching over an area to keep people safe."
+    "treacherous": "Very dangerous, often in a hidden way.",
+    "commended": "Praised officially.",
+    "composure": "Staying calm and in control under pressure.",
+    "rip": "A strong current that flows away from the shore."
    },
    "quiz": [
     {
      "k": "fact",
-     "q": "Where did the rescue happen?",
+     "q": "Which surf club do the young lifesavers belong to?",
      "a": [
-      "Ōmanu Beach, near Mount Maunganui",
-      "Piha Beach",
-      "Bondi Beach"
+      "Ōmanu Beach",
+      "Mount Maunganui",
+      "Piha",
+      "Papamoa"
      ],
      "c": 0
     },
     {
      "k": "fact",
-     "q": "How many people were rescued?",
+     "q": "What had they just finished when the rescue began?",
      "a": [
-      "Seven",
-      "Two",
-      "Twenty"
+      "A training session",
+      "School",
+      "A surf competition",
+      "A barbecue"
      ],
      "c": 0
     },
     {
      "k": "tf",
-     "q": "True or false: Lifeguard patrols were still running when it happened.",
+     "q": "True or false: The youngest lifesaver was 12.",
      "a": [
       "True",
       "False"
      ],
-     "c": 1,
-     "why": "The patrols had finished for the day."
+     "c": 0
     }
    ],
    "hard": [
     {
      "k": "why",
-     "q": "Why were the young lifesavers able to get there so quickly?",
+     "q": "Why does the story stress that patrols had finished?",
      "a": [
-      "They had just finished training nearby",
-      "They lived on the beach",
-      "They were driving past"
+      "There were no lifeguards on duty, so the young lifesavers were the first help",
+      "The beach was closed",
+      "It was too dark to swim",
+      "The flags had blown away"
      ],
      "c": 0
     },
     {
      "k": "evidence",
-     "q": "Which detail BEST shows how serious the situation was?",
+     "q": "Which detail BEST shows the young lifesavers were well trained?",
      "a": [
-      "A leader said there could have been a loss of life",
-      "They used rescue boards",
-      "It was a Friday"
+      "They paddled out on rescue boards and reached the swimmers first",
+      "They are aged 12 to 14",
+      "It was a Friday",
+      "Their coach joined later"
      ],
      "c": 0
     },
     {
-     "k": "logic",
-     "q": "The five lifesavers were 12, 14, 13, 14 and 13. What's their total age?",
+     "k": "word",
+     "q": "Showing COMPOSURE in a rescue means…",
      "a": [
-      "66",
-      "60",
-      "70"
+      "Staying calm and in control",
+      "Swimming very fast",
+      "Shouting for help",
+      "Writing a report"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "If you got caught in a rip, what should you do?",
+     "q": "You're caught in a rip. Which plan matches the story's advice?",
      "a": [
-      "Stay calm, float and raise your hand",
-      "Swim hard straight back to shore",
-      "Dive under the water"
+      "Stay calm, float, and raise your hand",
+      "Swim hard straight towards the shore",
+      "Dive under and swim along the bottom",
+      "Take off your togs to swim faster"
      ],
      "c": 0
     }
@@ -684,7 +719,8 @@ window.EDITION = {
       "because they know the beach best."
      ]
     ]
-   }
+   },
+   "fv": 6
   },
   {
    "id": "jacobsmith",
@@ -702,31 +738,32 @@ window.EDITION = {
    },
    "body": [
     "Black Sticks hockey player Jacob Smith has retired after 12 years playing for New Zealand. The 35-year-old played 132 games, making him a hockey '[[centurion]]' — someone who has played more than 100 games for their country.",
-    "Jacob grew up in Hawke's Bay and went to Wellington College. He missed out on the 2016 Olympics, which he said showed he wasn't yet the player he needed to be. So he went to play club hockey in Belgium and the Netherlands to get better. That [[determination]] paid off: he went on to play at the Tokyo and Paris Olympics, a Commonwealth Games and a World Cup, and he often captained the team.",
+    "Jacob grew up in Hawke's Bay and went to Wellington College. He missed out on the 2016 Olympics, which he said showed he wasn't yet the player he needed to be. So he went to play club hockey in Belgium and the Netherlands to get better. That [[resilience]] paid off: he went on to play at the Tokyo and Paris Olympics, a Commonwealth Games and a World Cup, and he often captained the team.",
     "He says hockey gave him lifelong friendships with his teammates."
    ],
    "words": {
     "centurion": "In sport, someone who has played 100 or more games for their team or country.",
-    "determination": "Not giving up, even when something is hard."
+    "resilience": "The ability to bounce back after setbacks."
    },
    "quiz": [
     {
      "k": "fact",
-     "q": "How many games did Jacob play for the Black Sticks?",
+     "q": "Which region did Jacob grow up in?",
      "a": [
-      "132",
-      "32",
-      "1,032"
+      "Hawke's Bay",
+      "Wellington",
+      "Waikato",
+      "Canterbury"
      ],
-     "c": 0
+     "c": 0,
+     "why": "He moved to Wellington for school."
     },
     {
-     "k": "fact",
-     "q": "Which Olympics did he miss out on?",
+     "k": "tf",
+     "q": "True or false: Jacob played club hockey in Belgium and the Netherlands.",
      "a": [
-      "2016",
-      "2020",
-      "2024"
+      "True",
+      "False"
      ],
      "c": 0
     }
@@ -734,31 +771,34 @@ window.EDITION = {
    "hard": [
     {
      "k": "why",
-     "q": "Why did Jacob go to play hockey in Europe?",
+     "q": "Why did missing the 2016 Olympics turn out to be important?",
      "a": [
-      "To get better after missing the Olympics",
-      "Because he was on holiday",
-      "Because NZ has no hockey"
+      "It pushed him to improve overseas and come back stronger",
+      "It made him quit hockey",
+      "It made him captain straight away",
+      "It meant he never played again"
      ],
      "c": 0
     },
     {
-     "k": "evidence",
-     "q": "Which detail BEST shows his hard work paid off?",
+     "k": "logic",
+     "q": "He played 132 games over 12 years. About how many games a year is that?",
      "a": [
-      "He played at two Olympics and often captained the team",
-      "He went to Wellington College",
-      "He is 35"
+      "About 11",
+      "About 20",
+      "About 5",
+      "About 132"
      ],
      "c": 0
     },
     {
      "k": "next",
-     "q": "Now that Jacob has retired, what will the Black Sticks most likely do?",
+     "q": "Which young players are most likely to benefit from Jacob's retirement?",
      "a": [
-      "Give younger players a chance to step up",
-      "Stop playing hockey",
-      "Cancel every game"
+      "Black Sticks hopefuls waiting for a spot",
+      "Rugby players",
+      "Retired hockey players",
+      "Netball coaches"
      ],
      "c": 0
     }
@@ -787,7 +827,8 @@ window.EDITION = {
       "because others follow what you do."
      ]
     ]
-   }
+   },
+   "fv": 6
   },
   {
    "id": "sealion",

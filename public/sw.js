@@ -1,6 +1,6 @@
 // Daily News — offline support.
 // Network first (so a refresh shows new stories straight away), cached copy when offline.
-const CACHE = "daily-news-v6";
+const CACHE = "daily-news-v7";
 const CORE = ["./", "index.html", "stories.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
