@@ -791,17 +791,17 @@ window.EDITION = {
    },
    "body": [
     "Customers at the Starfish Cafe and Bar at St Clair Beach in Dunedin got a big surprise last Sunday afternoon. A sea lion came in through the door, flopped down in the middle of the cafe — and went to sleep!",
-    "Her name is Tui, and she is a pregnant sea lion who is well known around St Clair. For weeks she had been hanging around the area, even resting in the sandpit at a playground across the road. The cafe owners, Sarah and Riki Flutey, said they had half expected her to come inside one day. They described her as very [[sociable]].",
+    "Her name is Tui, and she is a pregnant sea lion who is well known around St Clair. For weeks she had been hanging around the area, even resting in the sandpit at a playground across the road. The cafe owners, Sarah and Riki Flutey, said they had half expected her to come inside one day. They described her as very [[gregarious]].",
     "It was a warm weekend, and Tui seemed to be looking for somewhere to cool down. She got in so quickly that staff couldn't close the door in time, and one customer even climbed out through a window! A Department of Conservation worker later gently guided her back to the beach. One newspaper joked that she was the first customer ever asked to leave.",
-    "New Zealand sea lions, or rāpoka, are one of the rarest sea lions in the world, and they are a [[protected]] species. Mother sea lions often come ashore to find quiet places, and sometimes that means visiting towns, roads or gardens.",
-    "If you see a sea lion, enjoy it from a safe [[distance]] — at least 20 metres away, the length of about four cars. Never get between a sea lion and the sea, keep dogs on a lead, and don't try to touch or feed it. They may look slow and sleepy, but they can move surprisingly fast and may bite if they feel [[threatened]]. If one is in a dangerous place, call DOC so trained staff can [[assist]]."
+    "New Zealand sea lions, or rāpoka, are one of the rarest sea lions in the world, and they are a [[vulnerable]] species, protected by law. Mother sea lions often [[venture]] ashore to find quiet places, and sometimes that means visiting towns, roads or gardens.",
+    "If you see a sea lion, enjoy it from a safe distance — at least 20 metres away, the length of about four cars. Never get between a sea lion and the sea, keep dogs on a lead, and don't try to touch or feed it. They may look slow and sleepy, but they can move surprisingly fast and may bite if they feel [[provoked]]. If one is in a dangerous place, call DOC so trained staff can [[intervene]]."
    ],
    "words": {
-    "sociable": "Friendly and happy to be around others.",
-    "protected": "Kept safe by law so it can't be harmed.",
-    "distance": "The amount of space between two things.",
-    "threatened": "Feeling in danger.",
-    "assist": "To help."
+    "gregarious": "Enjoying the company of others; very friendly and outgoing.",
+    "vulnerable": "At risk of being harmed or of dying out.",
+    "venture": "To go somewhere new, unknown or a little risky.",
+    "provoked": "Annoyed or disturbed enough to react.",
+    "intervene": "To step in to help or change what is happening."
    },
    "quiz": [
     {
@@ -876,10 +876,9 @@ window.EDITION = {
      "c": 0
     },
     {
-     "k": "word",
-     "q": "Sea lions may bite if they feel THREATENED. This means they feel…",
+     "q": "Sea lions may bite if they feel PROVOKED. This means they feel…",
      "a": [
-      "In danger",
+      "Annoyed or disturbed enough to react",
       "Hungry",
       "Sleepy"
      ],
@@ -950,7 +949,8 @@ window.EDITION = {
       "because it helps others learn to care."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "nzelection",
@@ -967,16 +967,16 @@ window.EDITION = {
     "url": "https://www.abc.net.au/news/2026-11-27/official-results-of-new-zealand-s-national-election-announced/107434326"
    },
    "body": [
-    "New Zealand held a general [[election]] on 7 November. Voters chose who will represent them in Parliament. Because about 400,000 special votes had to be counted, the official results took three weeks.",
-    "There are 130 seats in Parliament this time. National won 40, Labour 36, the Greens 17, ACT 13, NZ First 12, Opportunity 7 and Te Pāti Māori 5. To govern, a group of parties needs a [[majority]] — more than half of the seats, which means at least 66.",
-    "The current government is a [[coalition]] of National, ACT and NZ First. Together they have 65 seats — one short! So Prime Minister Christopher Luxon is holding talks with Opportunity, led by Qiulae Wong. Opportunity has set some conditions before it will agree.",
-    "New Zealand uses a voting system called MMP. Each party gets seats based on its share of the party vote, which often means parties must work together. While the talks go on, everyone waits to see what the next government will look like. If no deal can be made, another election is possible — and the Electoral Commission says it's ready if needed. Talking and [[compromise]] are a big part of how MMP works."
+    "New Zealand held a general election on 7 November. Voters chose who will represent them in Parliament. Because about 400,000 special votes had to be counted, the official results took three weeks.",
+    "There are 130 seats in Parliament this time. National won 40, Labour 36, the Greens 17, ACT 13, NZ First 12, Opportunity 7 and Te Pāti Māori 5. To govern, a group of parties needs a majority — more than half of the seats, which means at least 66.",
+    "The current government is a [[coalition]] of National, ACT and NZ First. Together they have 65 seats — one short! So Prime Minister Christopher Luxon is holding [[negotiations]] with Opportunity, led by Qiulae Wong. Opportunity has set some [[preconditions]] before it will agree.",
+    "New Zealand uses a voting system called MMP. Each party gets seats in [[proportion]] to its share of the party vote, which often means parties must work together. While the talks go on, everyone waits to see what the next government will look like. If no deal can be made, another election is possible — and the Electoral Commission says it's ready if needed. Talking and compromise are a big part of how MMP works."
    ],
    "words": {
-    "election": "When people vote to choose their leaders.",
-    "majority": "More than half.",
     "coalition": "A group of parties that agree to work together to govern.",
-    "compromise": "When each side gives up a little to reach an agreement."
+    "proportion": "How big one part is compared with the whole.",
+    "negotiations": "Formal discussions to try to reach an agreement.",
+    "preconditions": "Things that must happen before something else can."
    },
    "quiz": [
     {
@@ -1084,7 +1084,8 @@ window.EDITION = {
       "because big decisions need clear thinking."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "escooter",
@@ -1104,15 +1105,15 @@ window.EDITION = {
     "E-scooters are everywhere these days — zooming along footpaths, cycle lanes and roads. They're quick and fun, but new figures show more and more young people are getting hurt on them.",
     "ACC, the organisation that helps pay for injuries in New Zealand, recorded 1,478 e-scooter injury claims from people aged 10 to 19 between January and September this year. Back in 2021, the same age group made 324 claims. That means injuries have more than [[quadrupled]]. The injuries include [[concussion]], broken bones, damaged teeth and cuts.",
     "Right now, helmets are not required by law for e-scooter riders in New Zealand — they're only strongly recommended. Now government safety officials say they want to investigate making helmets [[compulsory]]. A coroner has recommended this in the past, and a brain injury charity called Headway has also asked the government to review e-scooter safety.",
-    "Why do helmets matter so much? Your brain controls everything you do — moving, talking, learning and remembering. A fall from an e-scooter can be at quite a high speed, and a hard knock to the head can cause an injury that affects learning at school and everyday life. A helmet absorbs much of the [[impact]] and protects your brain.",
-    "Other countries have rules such as a minimum age, speed limits, and bans on using phones or riding two people on one scooter. Whatever the rules end up being, the safest [[habits]] are the same: always wear a helmet, slow down near people, and keep both hands on the handlebars."
+    "Why do helmets matter so much? Your brain controls everything you do — moving, talking, learning and remembering. A fall from an e-scooter can be at quite a high speed, and a hard knock to the head can cause an injury that affects learning at school and everyday life. A helmet [[dissipates]] much of the force and protects your brain.",
+    "Other countries have rules such as a minimum age, speed limits, and bans on using phones or riding two people on one scooter. Whatever the rules end up being, the most [[prudent]] habits are the same: always wear a helmet, slow down near people, and keep both hands on the handlebars."
    ],
    "words": {
     "quadrupled": "Become four times as big.",
     "concussion": "An injury to the brain caused by a hard knock to the head.",
     "compulsory": "Required by a rule or law.",
-    "impact": "The force when one thing hits another.",
-    "habits": "Things you do regularly, often without thinking."
+    "dissipates": "Spreads out and weakens.",
+    "prudent": "Careful and sensible; thinking ahead."
    },
    "quiz": [
     {
@@ -1199,12 +1200,11 @@ window.EDITION = {
      "c": 0
     },
     {
-     "k": "word",
-     "q": "A helmet absorbs the IMPACT. Impact means…",
+     "q": "A helmet DISSIPATES the force of a fall. This means it…",
      "a": [
-      "The force of a hit",
-      "The colour of a helmet",
-      "The price of a scooter"
+      "Spreads it out and weakens it",
+      "Doubles it",
+      "Paints it"
      ],
      "c": 0
     },
@@ -1263,7 +1263,8 @@ window.EDITION = {
       "because you don't need a law to be safe."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "grinch",
@@ -1281,15 +1282,15 @@ window.EDITION = {
    },
    "body": [
     "Grinch is an Alaskan Malamute — a big, fluffy, strong dog. In October, he was in a car crash in the Wheatbelt area of Western Australia. Sadly, his owner, a tourist from Italy, died, and Grinch was badly hurt.",
-    "Police Sergeant David Worcester took Grinch in and looked after him in the small town of Kulin. For about a month, Grinch had treats, pats and [[rehabilitation]] to help his body heal. The two became best mates.",
-    "Now Grinch is well enough to go home to his family in Italy. The sergeant drove him more than 270 kilometres to Perth for a final vet check. Then Grinch caught an overnight flight to Dubai, followed by a [[connecting]] flight to Rome.",
-    "The sergeant said, 'It's all about him and it's not about me.' A paramedic described the goodbye as sad, but a 'warm and fuzzy' kind of sad. It's a reminder that small acts of [[kindness]] can make a big difference — even across the [[globe]]."
+    "Police Sergeant David Worcester took Grinch in and looked after him in the small town of Kulin. For about a month, Grinch had treats, pats and [[rehabilitation]] to help his body heal. The two became [[inseparable]].",
+    "Now Grinch is well enough to go home to his family in Italy. The sergeant drove him more than 270 kilometres to Perth for a final vet check. Then Grinch caught an overnight flight to Dubai, followed by a connecting flight to Rome.",
+    "The sergeant said, 'It's all about him and it's not about me.' A paramedic described the goodbye as sad, but a 'warm and fuzzy' kind of sad. It's a reminder that small acts of [[compassion]] can make a big difference — even across [[vast]] distances."
    ],
    "words": {
     "rehabilitation": "Care and exercises that help someone recover after an injury.",
-    "connecting": "Joining one trip to the next.",
-    "kindness": "Being friendly, caring and helpful.",
-    "globe": "The whole world."
+    "inseparable": "Always together; impossible to separate.",
+    "compassion": "Caring about others' suffering and wanting to help.",
+    "vast": "Extremely large."
    },
    "quiz": [
     {
@@ -1396,7 +1397,8 @@ window.EDITION = {
       "because they comfort sad people."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "heatwave",
@@ -1413,13 +1415,13 @@ window.EDITION = {
     "url": "https://www.abc.net.au/news/2026-12-02/severe-summer-heatwave-hot-weather-hits-australia/107447628"
    },
    "body": [
-    "Summer has only just begun, but Australia is already sizzling. A [[heatwave]] is expected to push every mainland state above 40°C, and some outback places, like Birdsville in Queensland, could reach 46°C. Sydney's western suburbs may top 40°C too.",
-    "In some outback towns, the temperature may stay above 30°C even at night. That matters, because cool nights help our bodies [[recover]] from hot days.",
+    "Summer has only just begun, but Australia is already [[sweltering]]. A heatwave is expected to push every mainland state above 40°C, and some outback places, like Birdsville in Queensland, could reach 46°C. Sydney's western suburbs may top 40°C too.",
+    "In some outback towns, the temperature may stay above 30°C even at night. That matters, because cool nights help our bodies [[recuperate]] from hot days.",
     "In hot weather, drink plenty of water, wear a hat, stay in the shade and check on older neighbours."
    ],
    "words": {
-    "heatwave": "At least three days in a row of unusually hot weather.",
-    "recover": "To get back to normal after something hard."
+    "sweltering": "Uncomfortably hot.",
+    "recuperate": "To recover strength after something tiring or difficult."
    },
    "quiz": [
     {
@@ -1498,7 +1500,8 @@ window.EDITION = {
       "because that's when heat is most dangerous."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "frog",
@@ -1515,18 +1518,18 @@ window.EDITION = {
     "url": "https://www.abc.net.au/news/2026-12-01/southern-bell-frog-returns-to-lower-murray/107401024"
    },
    "body": [
-    "The southern bell frog is a [[threatened]] species. It used to live in the Lower Murray region of South Australia, but it disappeared from there during a long drought in the early 2000s, called the Millennium Drought. That means it has been missing for more than 20 years.",
+    "The southern bell frog is a threatened species. It used to live in the Lower Murray region of South Australia, but it disappeared from there during a long drought in the early 2000s, called the Millennium Drought. That means it has been missing for more than 20 years.",
     "Now about 40 southern bell frogs have been released near Currency Creek, to bring the species back. The frogs were collected in New South Wales and carefully checked before they were let go.",
-    "One big worry was chytrid fungus, a disease that has harmed frogs and other [[amphibians]] all around the world. To make sure the frogs were healthy, they were given a gentle heat treatment that removed the fungus without hurting them.",
-    "Before the release, the wetland had to be ready. Conservationists, Indigenous community leaders and students from Investigator College worked together to [[restore]] the site. Students there grow about 10,000 trees a year! Early checks show the frogs are healthy and moving around their new home.",
-    "Frogs need help: Australia has already lost at least four frog species, and about one in five of its frog species are threatened. The team hopes the frogs will [[breed]], and more frogs, tadpoles and spawn will be released in the coming years. You can help too — an app called FrogID lets people record frog calls, and it has received more than 1.5 million [[recordings]]!"
+    "One big worry was chytrid fungus, a disease that has harmed frogs and other [[amphibians]] all around the world. To make sure the frogs were healthy, they were given a gentle heat treatment that [[eradicated]] the fungus without hurting them.",
+    "Before the release, the wetland had to be ready. Conservationists, Indigenous community leaders and students from Investigator College worked together to [[rehabilitate]] the site. Students there grow about 10,000 trees a year! Early checks show the frogs are healthy and moving around their new home.",
+    "Frogs need help: Australia has already lost at least four frog species to [[extinction]], and about one in five of its frog species are threatened. The team hopes the frogs will breed, and more frogs, tadpoles and spawn will be released in the coming years. You can help too — an app called FrogID lets people record frog calls, and it has received more than 1.5 million [[submissions]]!"
    ],
    "words": {
-    "threatened": "At risk of dying out.",
     "amphibians": "Animals like frogs that live both in water and on land.",
-    "restore": "To bring something back to how it was before.",
-    "breed": "To have babies.",
-    "recordings": "Sounds or videos that have been saved."
+    "eradicated": "Got rid of completely.",
+    "rehabilitate": "To bring something back to a healthy condition.",
+    "extinction": "When a species dies out completely.",
+    "submissions": "Things sent in to be checked or counted."
    },
    "quiz": [
     {
@@ -1611,10 +1614,9 @@ window.EDITION = {
      "c": 0
     },
     {
-     "k": "word",
-     "q": "To RESTORE a wetland means to…",
+     "q": "To REHABILITATE a wetland means to…",
      "a": [
-      "Bring it back to how it was",
+      "Bring it back to a healthy condition",
       "Build a shop on it",
       "Drain all the water"
      ],
@@ -1675,7 +1677,8 @@ window.EDITION = {
       "because rubbish pollutes their homes."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "bougainville",
@@ -1694,14 +1697,14 @@ window.EDITION = {
    "body": [
     "Bougainville is an island region in the Pacific that belongs to Papua New Guinea (PNG). Many people there want it to become its own country — which is called [[independence]].",
     "Bougainville has a difficult history. It had a civil war that lasted about ten years and ended in 1998. A peace agreement in 2001 gave it its own regional government. In 2019, Bougainville held a [[referendum]], and nearly 98 per cent of voters chose independence.",
-    "But the referendum was non-binding, which means PNG's parliament had to approve it. That needed 75 per cent of MPs to agree. This week the vote was 25 in favour and 81 against, so it failed. Some MPs worried other provinces might want to leave too, and some said Bougainville wasn't ready.",
-    "Bougainville's leaders called the result very sad, and say they still plan to become independent. PNG's Prime Minister James Marape has suggested 15 more years of self-government first, then another [[decision]]. What happens next will be watched closely by [[neighbours]] across the Pacific."
+    "But the referendum was [[non-binding]], which means PNG's parliament had to approve it. That needed 75 per cent of MPs to agree. This week the vote was 25 in favour and 81 against, so it failed. Some MPs worried other provinces might want to leave too, and some said Bougainville wasn't ready.",
+    "Bougainville's leaders called the result very sad, and say they still plan to become independent. PNG's Prime Minister James Marape has suggested 15 more years of self-government, with further [[consultation]], before another decision. What happens next will be watched closely by neighbours across the Pacific."
    ],
    "words": {
     "independence": "When a place rules itself as its own country.",
     "referendum": "A vote by the people on one important question.",
-    "decision": "A choice made after thinking.",
-    "neighbours": "People or countries that live nearby."
+    "non-binding": "Not forcing anyone to follow the result.",
+    "consultation": "Asking people for their views before deciding."
    },
    "quiz": [
     {
@@ -1809,7 +1812,8 @@ window.EDITION = {
       "because promises on paper last."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "additives",
@@ -1829,15 +1833,15 @@ window.EDITION = {
     "Have you ever read the ingredients list on a packet of food? Sometimes there are words that don't sound like food at all. Many of these are [[additives]] — things added to food to change its taste, colour, texture or how long it lasts.",
     "Foods with lots of additives are often called [[ultra-processed]] foods. Think of things like packaged snacks, lollies, some breakfast cereals, fizzy drinks and processed meats. Australian nutrition experts have explained three additives they think we should know more about.",
     "The first is artificial sweeteners, which make things taste sweet without sugar. One expert said research has linked them to a higher risk of type 2 diabetes. She explained that your body tastes the sweetness and expects sugar — and when it doesn't arrive, you may feel even hungrier.",
-    "The second is nitrates, which are found in processed meats like ham, bacon and salami. Eating a lot of processed meat every day has been linked to a higher risk of bowel cancer. The third is emulsifiers, which help oil and water mix together. They're in almost every ultra-processed food. Scientists think they may harm the good [[bacteria]] in your gut, which help keep you healthy.",
-    "Does this mean you can never eat a treat again? No! One doctor said she still has a corn chip now and then. The advice is about [[moderation]]: fill up mostly on whole foods like fruit, vegetables, eggs, beans and grains, and enjoy packaged treats sometimes. Reading labels is a great habit — it helps you make [[informed]] choices."
+    "The second is nitrates, which are found in processed meats like ham, bacon and salami. Eating a lot of processed meat every day has been linked to a higher risk of bowel cancer. The third is emulsifiers, which help oil and water mix together. They're in almost every ultra-processed food. Scientists think they may [[disrupt]] the good bacteria in your gut, which help keep you healthy.",
+    "Does this mean you can never eat a treat again? No! One doctor said she still has a corn chip now and then. The advice is about [[moderation]]: fill up mostly on whole foods like fruit, vegetables, eggs, beans and grains, and enjoy packaged treats sometimes. Reading labels is a great habit — it helps you make [[discerning]] choices."
    ],
    "words": {
     "additives": "Things added to food to change its taste, colour, texture or shelf life.",
     "ultra-processed": "Made in factories with many added ingredients you wouldn't use at home.",
-    "bacteria": "Tiny living things — some are helpful and live in your gut.",
+    "disrupt": "To interrupt or upset how something normally works.",
     "moderation": "Having something in small, sensible amounts.",
-    "informed": "Knowing the facts before deciding."
+    "discerning": "Showing good judgement."
    },
    "quiz": [
     {
@@ -1987,7 +1991,8 @@ window.EDITION = {
       "because it tells you when you're full."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "mfat",
@@ -2004,16 +2009,16 @@ window.EDITION = {
     "url": "https://www.rnz.co.nz/news/politics/2957174/mfat-hit-by-cyber-attack"
    },
    "body": [
-    "The Ministry of Foreign Affairs and Trade, called MFAT, looks after New Zealand's relationships with other countries. This week it said one of its computer systems had been hit by a [[cyber attack]].",
-    "MFAT was upgrading a system used to work with partners on its overseas aid projects. While testing it on 22 November, staff discovered someone had got in without permission. This is called [[unauthorised]] access.",
+    "The Ministry of Foreign Affairs and Trade, called MFAT, looks after New Zealand's relationships with other countries. This week it said one of its computer systems had been hit by a cyber attack.",
+    "MFAT was upgrading a system used to work with partners on its overseas aid projects. While testing it on 22 November, staff discovered someone had got in without permission. This [[breach]] is called [[unauthorised]] access.",
     "MFAT says it stopped any further access straight away. The system is run by an outside company, and the ministry says it was an [[isolated]] incident that didn't affect its other computers. However, some partners' contract information and bank details may have been seen, and those partners have been contacted.",
-    "Even big organisations can be targeted by hackers, so everyone needs good online habits. Use strong, different passwords, never share them, be careful with links in messages, and tell a grown-up if something looks [[suspicious]]."
+    "Even big organisations can be targeted by hackers, so everyone needs good online habits. Use strong, different passwords, never share them, be careful with links in messages, and tell a grown-up if something looks [[dubious]]."
    ],
    "words": {
-    "cyber attack": "When someone breaks into computers or networks to steal or damage things.",
+    "breach": "When someone breaks through security or breaks a rule.",
     "unauthorised": "Without permission.",
     "isolated": "Happening only once, or in only one place.",
-    "suspicious": "Seeming strange or possibly not safe."
+    "dubious": "Doubtful; possibly not honest or safe."
    },
    "quiz": [
     {
@@ -2121,7 +2126,8 @@ window.EDITION = {
       "because one leak won't open everything."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "xmaspark",
@@ -2138,13 +2144,13 @@ window.EDITION = {
     "url": "https://www.thepress.co.nz/culture/361119317/christmas-park-ash-grunwald-and-two-santa-parades-14-unmissable-events-otautahi-christchurch"
    },
    "body": [
-    "Last Saturday, Christchurch's Christmas in the Park filled North Hagley Park with music, dancing and a [[spectacular]] fireworks show. Organisers thought the crowd could be more than 60,000 people!",
-    "The free concert started in 1994 and this was its 32nd year in Christchurch. Families brought picnic blankets, bought dinner from food trucks and watched Kiwi performers, from well-known stars to rising new talent. It's now New Zealand's biggest free Christmas [[celebration]].",
+    "Last Saturday, Christchurch's Christmas in the Park filled North Hagley Park with music, dancing and a spectacular fireworks [[extravaganza]]. Organisers thought the crowd could be more than 60,000 people!",
+    "The free concert started in 1994 and this was its 32nd year in Christchurch. Families brought picnic blankets, bought dinner from food trucks and watched Kiwi performers, from well-known stars to rising new talent. It's now New Zealand's biggest free Christmas celebration, and a [[cherished]] family tradition.",
     "Auckland's Christmas in the Park is on Saturday 12 December at the Auckland Domain."
    ],
    "words": {
-    "spectacular": "Amazing and exciting to watch.",
-    "celebration": "A happy event to mark something special."
+    "extravaganza": "A big, exciting, showy event.",
+    "cherished": "Deeply loved and valued."
    },
    "quiz": [
     {
@@ -2225,7 +2231,8 @@ window.EDITION = {
       "because they bloom red at Christmas."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "naplan",
@@ -2243,17 +2250,17 @@ window.EDITION = {
    },
    "body": [
     "In Australia, around 1.3 million students in Years 3, 5, 7 and 9 sit national tests called NAPLAN. They cover reading, writing, spelling, grammar and maths. This week, results for about 10,000 schools were published on a website called My School.",
-    "One school getting lots of attention is Campsie Public School in western Sydney. It's a free public school. About 60 per cent of its students come from families with less money, and about 98 per cent speak a language other than English at home.",
+    "One school getting lots of attention is Campsie Public School in western Sydney. It's a free public school. About 60 per cent of its students come from [[disadvantaged]] backgrounds, with less money, and about 98 per cent speak a language other than English at home.",
     "Yet in four out of five Year 3 test areas, Campsie scored above or well above schools with similar students. By comparison, one of Australia's most expensive private schools, Geelong Grammar, spent more than twice as much money per student — but its Year 3 results in those same areas were below similar schools. (Its Year 5 results were closer.)",
-    "So what does Campsie do? Every student has their own learning goals. Teachers use [[explicit]] teaching, which means explaining things clearly, step by step. Students who are struggling get extra help. There's a breakfast club, and the school works closely with parents and the [[community]]. The principal says success comes when the whole community is invested in the students.",
-    "Experts warn that one set of test scores doesn't tell you everything about a school, and they say it's fairer to compare schools with similar students rather than make [[rankings]]. But Campsie's story shows that [[effort]], good teaching and [[support]] can help every child shine."
+    "So what does Campsie do? Every student has their own learning goals. Teachers use [[explicit]] teaching, which means explaining things clearly, step by step. Students who are struggling get extra help. There's a breakfast club, and the school works closely with parents and the community. The principal says success comes when the whole community is [[invested]] in the students.",
+    "Experts warn that one set of test scores doesn't tell you everything about a school, and they say it's fairer to compare schools with similar students rather than make [[rankings]]. But Campsie's story shows that [[perseverance]], good teaching and support can help every child shine."
    ],
    "words": {
+    "disadvantaged": "Having fewer resources, like money, than most people.",
     "explicit": "Clear and direct, with nothing left unexplained.",
-    "community": "The people who live, work and learn together in an area.",
+    "invested": "Deeply involved and caring about the result.",
     "rankings": "Lists that put things in order from best to worst.",
-    "effort": "Hard work and trying your best.",
-    "support": "Help and encouragement."
+    "perseverance": "Keeping going even when something is difficult."
    },
    "quiz": [
     {
@@ -2403,7 +2410,8 @@ window.EDITION = {
       "because explaining ideas helps you remember."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "kawhia",
@@ -2422,13 +2430,13 @@ window.EDITION = {
    "body": [
     "Kāwhia is a small coastal town on the west coast of the Waikato. Over Labour Weekend, a local group called the Onepū Charitable Trust put lines of wooden poles across Kāwhia Beach to stop vehicles driving on it. People and dogs can still walk there.",
     "The trust says years of cars driving over the sand have damaged pipi beds, fish spawning grounds and seabird nests. One kaumātua said they used to gather about a dozen sacks of pipi for the marae, but now the shellfish are dying. Since the poles went up, the trust says the [[kaimoana]] has started to grow back.",
-    "Not everyone agrees with the [[blockade]]. Some locals want vehicle access, and the local council says the poles break the rules. The mayor suggested a [[compromise]], like removing some poles or allowing only quad bikes, but the trust said no.",
+    "Not everyone agrees with the [[blockade]]. Some locals want vehicle access, and the local council says the poles [[contravene]] its rules. The mayor suggested a compromise, like removing some poles or allowing only quad bikes, but the trust said no.",
     "Talks have reached a [[deadlock]], so the poles will stay for summer. The next meeting isn't until February. It's a tricky question: how do we share beaches fairly while protecting nature for the future?"
    ],
    "words": {
     "kaimoana": "A Māori word for seafood, like pipi and fish.",
     "blockade": "Something put in the way to stop people or vehicles getting through.",
-    "compromise": "When each side gives up a little to reach an agreement.",
+    "contravene": "To go against a rule or law.",
     "deadlock": "When two sides are stuck and can't agree."
    },
    "quiz": [
@@ -2536,7 +2544,8 @@ window.EDITION = {
       "because nature needs time to recover."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "meteorite",
@@ -2553,18 +2562,18 @@ window.EDITION = {
     "url": "https://www.rnz.co.nz/news/science-and-technology/2955738/meteorite-fever-enthusiast-astronomers-donate-4-point-5-billion-year-old-fragment-to-auckland-museum"
    },
    "body": [
-    "In July, a bright fireball streaked across the night sky over New Zealand. People reported seeing it from as far away as Auckland and Christchurch. It was a rock from space burning up as it rushed into Earth's atmosphere — and some pieces made it all the way to the ground near Masterton.",
-    "A space rock that lands on Earth is called a [[meteorite]]. A group of volunteer sky-watchers called Fireballs Aotearoa set out to find the pieces. They use special cameras that film the night sky. Because they know which stars are in view at any time, they can work out the exact direction of the fireball in every frame of video. By combining several cameras, they can [[calculate]] roughly where the pieces fell.",
-    "Over 21 days of searching, they found seven pieces. The largest weighs 39 grams — about the same as a few sheets of chocolate. It was found by a university student, and this week it was [[donated]] to Auckland War Memorial Museum for safekeeping.",
+    "In July, a bright fireball streaked across the night sky over New Zealand. People reported seeing it from as far away as Auckland and Christchurch. It was a rock from space burning up as it rushed into Earth's [[atmosphere]] — and some pieces made it all the way to the ground near Masterton.",
+    "A space rock that lands on Earth is called a [[meteorite]]. A group of volunteer sky-watchers called Fireballs Aotearoa set out to find the [[fragments]]. They use special cameras that film the night sky. Because they know which stars are in view at any time, they can work out the exact direction of the fireball in every frame of video. By combining several cameras, they can [[triangulate]] roughly where the pieces fell.",
+    "Over 21 days of searching, they found seven pieces. The largest weighs 39 grams — about the same as a few sheets of chocolate. It was found by a university student, and this week it was donated to Auckland War Memorial Museum for safekeeping.",
     "Scientists say it's an 'ordinary chondrite', the most common type of meteorite. It comes from the asteroid belt between Mars and Jupiter. One expert explained that asteroids there are basically parts of a planet that never formed.",
-    "Best of all, it's about 4.5 billion years old — as old as our Solar System itself! Inside are tiny particles from when the planets were first forming. That makes this little rock a precious clue to how Earth was made, and one of very few meteorites ever [[recovered]] in New Zealand. Volunteers and the museum working together made the find possible — a great example of citizen [[science]]."
+    "Best of all, it's about 4.5 billion years old — as old as our Solar System itself! Inside are tiny particles from when the planets were first forming. That makes this little rock a precious clue to how Earth was made, and one of very few meteorites ever [[retrieved]] in New Zealand. Volunteers and the museum working together made the find possible — a great example of citizen science."
    ],
    "words": {
+    "atmosphere": "The layer of gases around a planet.",
     "meteorite": "A rock from space that lands on Earth.",
-    "calculate": "To work something out using maths.",
-    "donated": "Given as a gift, without being paid.",
-    "recovered": "Found and brought back.",
-    "science": "Studying the world by observing, testing and measuring."
+    "fragments": "Small pieces broken off something bigger.",
+    "triangulate": "To work out a location using measurements from different places.",
+    "retrieved": "Found and brought back."
    },
    "quiz": [
     {
@@ -2713,7 +2722,8 @@ window.EDITION = {
       "because it travelled for billions of years."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "smartglasses",
@@ -2730,16 +2740,16 @@ window.EDITION = {
     "url": "https://www.abc.net.au/news/2026-11-18/nsw-local-sydney-councils-crack-down-on-smart-glasses-on-beaches/107398950"
    },
    "body": [
-    "Smart glasses look like ordinary sunglasses — but they have a tiny built-in camera that can record video. Because they look so normal, people nearby may not even notice they are being filmed.",
+    "Smart glasses look like ordinary sunglasses — but they have a tiny built-in camera that can record video. Because they look so normal, people nearby may be filmed [[covertly]] — without even noticing.",
     "Now several councils in Sydney are making new rules. Canterbury-Bankstown Council was the first to bring in a full ban. Many others, including the City of Sydney, have banned them at public pools, mostly with [[exceptions]] for people with disabilities. Waverley Council, which looks after Bondi Beach, has agreed in principle to ban them at its beaches.",
     "Why? Councils are worried about people being filmed without permission, especially in change rooms and pools, where children's safety is important. A University of Sydney study looked at 350 videos filmed with smart glasses and found that 60 per cent showed possible [[harassment]].",
-    "Others point out that smart glasses can help people with vision difficulties and let tourists capture memories. The big question is how to protect people's [[privacy]] while still allowing helpful [[technology]]."
+    "Others point out that smart glasses can help people with vision difficulties and let tourists capture memories. The big question is how to protect people's [[privacy]] while still allowing helpful technology."
    ],
    "words": {
+    "covertly": "Secretly, without others knowing.",
     "exceptions": "Cases where a rule doesn't apply.",
     "harassment": "Behaviour that upsets, bothers or scares someone again and again.",
-    "privacy": "Being free from being watched or shared without permission.",
-    "technology": "Tools and machines made using science, like phones and computers."
+    "privacy": "Being free from being watched or shared without permission."
    },
    "quiz": [
     {
@@ -2847,7 +2857,8 @@ window.EDITION = {
       "because different rules are confusing."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "jordie",
@@ -2864,12 +2875,12 @@ window.EDITION = {
     "url": "https://www.espn.co.uk/rugby/story/_/id/50643609/new-zealand-jordie-barrett-world-rugby"
    },
    "body": [
-    "All Black Jordie Barrett has been named World Rugby's men's Player of the Year for 2026. He beat three other top players from France and South Africa to the [[award]].",
-    "The 29-year-old played 12 tests this year, captained the All Blacks for the first time in their win over England, and led the Hurricanes to the Super Rugby title. He is the seventh All Black to win — and his older brother Beauden won it in 2016 and 2017. What a [[family]] of rugby stars!"
+    "All Black Jordie Barrett has been named World Rugby's men's Player of the Year for 2026. He beat three other top players from France and South Africa to the [[prestigious]] award.",
+    "The 29-year-old played 12 tests this year, captained the All Blacks for the first time in their win over England, and led the Hurricanes to the Super Rugby title. He is the seventh All Black to receive this [[accolade]] — and his older brother Beauden won it in 2016 and 2017. What a family of rugby stars!"
    ],
    "words": {
-    "award": "A prize given for doing something very well.",
-    "family": "A group of people related to each other."
+    "prestigious": "Very respected and admired.",
+    "accolade": "A special award or praise for an achievement."
    },
    "quiz": [
     {
@@ -2949,7 +2960,8 @@ window.EDITION = {
       "because respect matters win or lose."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "helicopter",
@@ -2967,17 +2979,17 @@ window.EDITION = {
    },
    "body": [
     "When someone is badly hurt in an accident far from a hospital, every minute counts. If they have lost a lot of blood, their body may not get enough oxygen. That's why rescue helicopters carry blood on board.",
-    "Northern Rescue runs the Auckland and Northland Westpac Rescue Helicopters from its base at Ardmore, in south Auckland. Until now, only doctors flying with the service could start a blood [[transfusion]] — that's when donated blood is put into a patient's body. From 1 December, specially trained critical care [[paramedics]] can do it too. It's the first time this has happened in New Zealand.",
+    "Northern Rescue runs the Auckland and Northland Westpac Rescue Helicopters from its base at Ardmore, in south Auckland. Until now, only doctors flying with the service could [[administer]] a blood [[transfusion]] — that's when donated blood is put into a patient's body. From 1 December, specially trained critical care [[paramedics]] can do it too. It's the first time this has happened in New Zealand.",
     "The paramedics will use whole blood. This is donated blood that contains everything — red blood cells, which carry oxygen; plasma, the liquid part; and platelets, which help blood clot and stop bleeding. The blood comes from the New Zealand Blood Service, and it can be kept at the base for up to 48 hours.",
     "This is a 12-month [[pilot]], which means it's a trial run. If it goes well, Northern Rescue hopes to bring it to its Whangārei base and help other air ambulances around the country do the same.",
-    "One paramedic explained that getting blood to a patient early is [[vital]], especially when they are a long way from hospital. And remember — all of this blood comes from ordinary people who [[donate]]. When you're older, giving blood could help save a life."
+    "One paramedic explained that getting blood to a patient early is [[imperative]], especially when they are a long way from hospital. And remember — all of this blood comes from ordinary people who donate. When you're older, giving blood could help save a life."
    ],
    "words": {
+    "administer": "To give a medicine or medical treatment.",
     "transfusion": "Putting donated blood into a patient's body.",
     "paramedics": "Trained medical workers who give emergency care.",
     "pilot": "A trial run to test whether something works.",
-    "vital": "Extremely important.",
-    "donate": "To give something freely to help others."
+    "imperative": "Extremely important; it must be done."
    },
    "quiz": [
     {
@@ -3126,7 +3138,8 @@ window.EDITION = {
       "because adults can get help fast."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "harbour",
@@ -3143,16 +3156,16 @@ window.EDITION = {
     "url": "https://www.rnz.co.nz/news/regions/2928325/advisers-say-second-auckland-harbour-crossing-should-be-a-tunnel"
    },
    "body": [
-    "The Auckland Harbour Bridge carries huge numbers of cars, buses and trucks every day. But it's getting old, and over the next 20 years it will need big repairs. Closing lanes for those repairs could cause [[disruption]] costing millions of dollars a day.",
+    "The Auckland Harbour Bridge carries huge numbers of cars, buses and trucks every day. But it's [[deteriorating]] with age, and over the next 20 years it will need big repairs. Closing lanes for those repairs could cause [[disruption]] costing millions of dollars a day.",
     "So planners are looking at building a second harbour crossing. A newly released plan from the NZ Transport Agency looked at two options. A second bridge would be 1.8 kilometres long, next to the old one. A tunnel would run 5.7 kilometres under the harbour, with three car lanes each way.",
-    "The bridge would cost less, but transport advisers still [[recommended]] the tunnel. Under their plan, the old bridge would also be changed to include a two-way busway. Some groups have criticised a car-only tunnel, saying more should be done for walking, cycling and public transport.",
-    "The government hasn't made a final choice yet, and any crossing would take many years to build. Big [[infrastructure]] projects like this need careful planning, because they'll be used for generations and cost a lot of [[taxpayers']] money."
+    "The bridge would cost less, but transport advisers still recommended the tunnel. Under their plan, the old bridge would also be changed to include a two-way busway. Some groups have criticised a car-only tunnel, saying more should be done for walking, cycling and public transport.",
+    "The government hasn't made a final choice yet, and any crossing would take many years to build. Big [[infrastructure]] projects like this need careful planning and [[scrutiny]], because they'll be used for generations and cost a lot of taxpayers' money."
    ],
    "words": {
+    "deteriorating": "Getting worse over time.",
     "disruption": "Problems that stop things working normally.",
-    "recommended": "Suggested as the best choice.",
     "infrastructure": "Big structures a country needs, like roads, bridges and pipes.",
-    "taxpayers'": "Belonging to the people who pay taxes to the government."
+    "scrutiny": "Close, careful examination."
    },
    "quiz": [
     {
@@ -3259,7 +3272,8 @@ window.EDITION = {
       "because they'll use it every day."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "beetles",
@@ -3276,18 +3290,18 @@ window.EDITION = {
     "url": "https://www.abc.net.au/news/2026-11-28/hope-for-christmas-beetles-after-warm-winter/107421924"
    },
    "body": [
-    "In Australia, Christmas beetles are a sign that summer holidays are near. These beetles are about 2 to 3 centimetres long, and some have shells that shine like gold or metallic green. There are about 36 [[species]], and almost all are found only in Australia. They're mostly seen from October to February, mainly in the eastern states.",
+    "In Australia, Christmas beetles are a sign that summer holidays are near. These beetles are about 2 to 3 centimetres long, and some have shells that shine like gold or metallic green. There are about 36 species, and almost all are [[endemic]] to Australia, meaning they are found nowhere else. They're mostly seen from October to February, mainly in the eastern states.",
     "But in recent years, many people have noticed fewer of them. Scientists aren't sure why yet. Climate change and the loss of their [[habitat]] could be reasons. They aren't officially listed as threatened, because there isn't enough information about how many there are.",
     "This year, though, there's hope. An insect scientist called Tanya Latty says a warmer winter may have helped young beetles grow faster and survive. Another scientist says rain in late winter and spring softened the soil, making it easier for adult beetles to dig their way out. In some places, beetles have appeared about a month early!",
-    "Christmas beetles are important. Young beetles live in soil and leaf litter, where they help [[recycle]] nutrients. Adults are food for birds, reptiles and mammals. In fact, the gold Christmas beetle was named the ABC's 2026 Australian Insect of the Year.",
-    "Scientists need help to count them. People can upload photos to a website called iNaturalist, or join workshops to learn how to [[monitor]] beetles using a special light trap. Even an empty trap is useful — it tells scientists where beetles are missing. That's what makes citizen science so [[valuable]]!"
+    "Christmas beetles are important. Young beetles live in soil and leaf litter, where they help [[replenish]] nutrients. Adults are food for birds, reptiles and mammals. In fact, the gold Christmas beetle was named the ABC's 2026 Australian Insect of the Year.",
+    "Scientists need help to count them. People can upload photos to a website called iNaturalist, or join workshops to learn how to [[monitor]] beetles using a special light trap. Even an empty trap is useful — it tells scientists where beetles are missing. That's what makes citizen science so [[invaluable]]!"
    ],
    "words": {
-    "species": "A group of living things of the same kind.",
+    "endemic": "Found naturally in only one place in the world.",
     "habitat": "The natural home of an animal or plant.",
-    "recycle": "To use again or turn into something useful.",
+    "replenish": "To fill up again or restore.",
     "monitor": "To watch and check something over time.",
-    "valuable": "Very useful or important."
+    "invaluable": "Extremely useful — so useful you can't put a value on it."
    },
    "quiz": [
     {
@@ -3437,7 +3451,8 @@ window.EDITION = {
       "because they're survivors."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "lowerhutt",
@@ -3457,13 +3472,13 @@ window.EDITION = {
     "Councils look after many things we use every day — like swimming pools, libraries, parks, roads and rubbish collection. They pay for them partly through [[rates]], which is money homeowners pay to the council.",
     "Hutt City Council, near Wellington, needed to save money. One idea was to close three suburban libraries and three outdoor pools. But many locals didn't like that idea at all. At a long meeting last Friday, more than 100 people packed the room, and the council listened to two hours of speeches against the closures.",
     "In the end, councillors voted to drop those plans. Instead, they agreed to a 7 per cent rates increase in the draft budget and will look at other ways to save, like changing fees or opening hours. The mayor called the crowd a 'wonderful expression of [[democracy]]'.",
-    "This story shows how local people can have a say. When people turn up, share their views [[respectfully]] and explain why something matters, decision-makers listen. Council officials will report back with new plans on 15 December, so the [[debate]] isn't over yet."
+    "This story shows how local people can have a say. When people turn up, [[articulate]] their views respectfully and explain why something matters, decision-makers listen. Council officials will report back with new plans on 15 December, so the [[deliberations]] aren't over yet."
    ],
    "words": {
     "rates": "Money homeowners pay to their local council for services.",
     "democracy": "A system where people have a say in decisions, often by voting.",
-    "respectfully": "In a polite and caring way.",
-    "debate": "A discussion where people share different opinions."
+    "articulate": "To express ideas clearly.",
+    "deliberations": "Long, careful discussions before deciding."
    },
    "quiz": [
     {
@@ -3570,7 +3585,8 @@ window.EDITION = {
       "because everyone can enjoy them for free."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "elnino",
@@ -3587,12 +3603,12 @@ window.EDITION = {
     "url": "https://www.rnz.co.nz/news/weather/2915151/el-nino-event-to-dry-out-north-island-soil-bring-stormier-weather-to-south"
    },
    "body": [
-    "Scientists warn this summer's El Niño could be the strongest on record. It's expected to dry out the North Island and bring stormier weather to parts of the South Island.",
-    "In Northland, the [[drought]] is already causing problems for wildlife. Two kiwi drowned after falling into water troughs while searching for water. A conservation group is asking people to put rocks or bricks in troughs and ponds, like a little staircase, so kiwi can [[escape]]."
+    "Scientists warn this summer's El Niño could be the strongest on record. It's expected to leave the North Island [[parched]] and bring stormier weather to parts of the South Island.",
+    "In Northland, the drought is already causing problems for wildlife. Two kiwi drowned after falling into water troughs while searching for water. A conservation group is asking people to put rocks or bricks in troughs and ponds, like a little staircase, so kiwi can [[clamber]] out."
    ],
    "words": {
-    "drought": "A long time with little or no rain.",
-    "escape": "To get away or out of something."
+    "parched": "Very dry, especially from heat.",
+    "clamber": "To climb with effort, using hands and feet."
    },
    "quiz": [
     {
@@ -3672,7 +3688,8 @@ window.EDITION = {
       "because small leaks add up."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "kimtrain",
@@ -3689,18 +3706,18 @@ window.EDITION = {
     "url": "https://www.abc.net.au/news/2026-12-02/inside-kim-jong-un-armoured-bulletproof-green-train/107451650"
    },
    "body": [
-    "North Korea is a country in East Asia, next to China and South Korea. Its leader, Kim Jong Un, rarely travels overseas, and when he does, he usually goes by train. This week he travelled to Beijing, the capital of China, after being invited by China's President Xi Jinping. It was described as the first [[state visit]] by a North Korean leader to China in four decades.",
-    "Kim's train is called Taeyang, which means 'the sun' in Korean. It is dark green and heavily armoured, so it is [[bulletproof]]. People often call it a 'rolling fortress'. Each train usually has 10 to 15 carriages, with offices, meeting rooms, bedrooms and dining areas. It can even carry Kim's armoured car. For extra [[security]], several trains often travel together.",
+    "North Korea is a country in East Asia, next to China and South Korea. Its leader, Kim Jong Un, [[seldom]] travels overseas, and when he does, he usually goes by train. This week he travelled to Beijing, the capital of China, after being invited by China's President Xi Jinping. It was described as the first [[state visit]] by a North Korean leader to China in four decades.",
+    "Kim's train is called Taeyang, which means 'the sun' in Korean. It is dark green and heavily armoured, so it is [[bulletproof]]. People often call it a 'rolling fortress'. Each train usually has 10 to 15 carriages, with offices, meeting rooms, bedrooms and dining areas. It can even carry Kim's armoured car. For extra security, several trains often travel together.",
     "All that armour makes the train very heavy, so it travels at only about 60 kilometres per hour — much slower than modern passenger trains.",
     "Travelling by train is a family [[tradition]]. Kim's father and grandfather, who both led North Korea before him, also made long train journeys. In 2001, his father spent 10 days travelling by train to Moscow in Russia. In 2019, Kim spent nearly 66 hours on his train to reach Vietnam for a meeting with the US president.",
-    "Here's an interesting fact: China and North Korea use railway tracks of the same width, so a Chinese engine can pull the train across the border. In Russia, the tracks are a different width, so the train's wheels have to be changed! Trips like this are watched closely around the world, because meetings between leaders can affect [[relations]] between countries."
+    "Here's an interesting fact: China and North Korea use railway tracks of the same width, so a Chinese engine can pull the train across the border. In Russia, the tracks are a different width, so the train's wheels have to be changed! Trips like this are watched closely around the world, because meetings between leaders can affect [[diplomatic]] relations between countries."
    ],
    "words": {
+    "seldom": "Not often.",
     "state visit": "An official trip by a country's leader to another country.",
     "bulletproof": "Strong enough that bullets can't get through.",
-    "security": "Things done to keep people safe.",
     "tradition": "Something done the same way for many years, often in a family.",
-    "relations": "The way countries or people get along with each other."
+    "diplomatic": "About the way countries deal with each other."
    },
    "quiz": [
     {
@@ -3849,7 +3866,8 @@ window.EDITION = {
       "because it's taxpayers' money."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "screentime",
@@ -3866,16 +3884,16 @@ window.EDITION = {
     "url": "https://www.abc.net.au/news/2026-12-02/motion-to-limit-screen-time-schools-early-learning-centres/107450580"
    },
    "body": [
-    "The Australian Capital Territory (ACT) is the area around Canberra, Australia's capital city. Its politicians meet in the ACT Legislative Assembly. This week, an independent politician named Thomas Emerson put forward a [[motion]] about children and screens — and it passed with every member agreeing.",
+    "The Australian Capital Territory (ACT) is the area around Canberra, Australia's capital city. Its politicians meet in the ACT Legislative Assembly. This week, an independent politician named Thomas Emerson put forward a [[motion]] about children and screens — and it passed [[unanimously]], with every member agreeing.",
     "The plan includes a health campaign to help families understand screen use, removing devices for children from early learning centres, and ending 'bring your own device' rules in primary schools. It also suggests [[restrictions]] on generative AI in classrooms, including banning primary school students from using it.",
-    "Mr Emerson said screens can replace the face-to-face time children need. The education minister agreed there is growing [[evidence]] that too much sitting in front of screens can affect young children's development. She said technology should be used only when it truly helps learning.",
-    "The government will now talk to experts and teachers, then report back by June 2027. Australian education ministers have also agreed to set up a 'digital detox' taskforce for schools. It's a big conversation about finding the right [[balance]] between screens and real-world learning."
+    "Mr Emerson said screens can replace the face-to-face time children need. The education minister agreed there is growing evidence that too much [[sedentary]] screen time — sitting still in front of screens — can affect young children's development. She said technology should be used only when it truly helps learning.",
+    "The government will now talk to experts and teachers, then report back by June 2027. Australian education ministers have also agreed to set up a 'digital detox' taskforce for schools. It's a big conversation about finding the right balance between screens and real-world learning."
    ],
    "words": {
     "motion": "A formal idea put forward for politicians to vote on.",
+    "unanimously": "With everyone agreeing.",
     "restrictions": "Rules that limit what people can do.",
-    "evidence": "Facts or information that show something is true.",
-    "balance": "Having the right amount of different things."
+    "sedentary": "Sitting still a lot, without moving much."
    },
    "quiz": [
     {
@@ -3982,7 +4000,8 @@ window.EDITION = {
       "because reading on paper helps focus."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "barbara",
@@ -4000,17 +4019,17 @@ window.EDITION = {
    },
    "body": [
     "Barbara Hamilton is 85 years old, a great-grandmother and a retired nurse from Algies Bay, north of Auckland. She is worried about vaping — and she decided to do something about it.",
-    "In October, Barbara noticed a flag advertising vapes outside a shop in Snells Beach, a small coastal town near her home. Since a law change in 2025, [[advertisements]] for vaping have not been allowed. So the next time she drove into town, she took a pair of scissors and cut the middle out of the flag!",
-    "The shop owner was angry at first and made a complaint, and Barbara faced a possible fine. Police gave her a [[warning]] and reminded people not to take matters into their own hands. Later, the shop owner dropped the complaint — and Barbara brought him flowers.",
+    "In October, Barbara noticed a flag advertising vapes outside a shop in Snells Beach, a small coastal town near her home. Since a law change in 2025, advertisements for vaping have been [[prohibited]]. So the next time she drove into town, she took a pair of scissors and cut the middle out of the flag!",
+    "The shop owner was angry at first and made a complaint, and Barbara faced a possible fine. Police gave her a warning and reminded people not to take matters into their own hands. Later, the shop owner dropped the complaint — and Barbara brought him flowers.",
     "Why does Barbara care so much? Vapes usually contain nicotine, a chemical that is very [[addictive]], which means once someone starts, it can be very hard to stop. Young people's brains are still developing, which makes them more easily hooked. That's why New Zealand has rules about selling and advertising vapes, especially near schools.",
-    "Barbara says it is far too easy for people to buy vapes, and she wants the country to go further in [[restricting]] them. Not everyone would choose to use scissors like she did, but her story shows that people of any age can speak up for what they believe in — and that kindness, like a bunch of flowers, can help mend a [[disagreement]]."
+    "Barbara says it is far too easy for people to buy vapes, and she wants the country to go further in [[curbing]] them. Not everyone would choose to use scissors like she did, but her story shows that people of any age can [[advocate]] for what they believe in — and that kindness, like a bunch of flowers, can help bring about [[reconciliation]]."
    ],
    "words": {
-    "advertisements": "Signs, posters or videos made to get people to buy something.",
-    "warning": "A message telling someone they did wrong and shouldn't do it again.",
+    "prohibited": "Not allowed, by a rule or law.",
     "addictive": "Very hard to stop once you start.",
-    "restricting": "Putting limits on something.",
-    "disagreement": "When people have different opinions and argue."
+    "curbing": "Limiting or controlling something.",
+    "advocate": "To speak up in support of a cause.",
+    "reconciliation": "Becoming friendly again after a disagreement."
    },
    "quiz": [
     {
@@ -4159,7 +4178,8 @@ window.EDITION = {
       "because change can take time."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "bunnings",
@@ -4178,14 +4198,14 @@ window.EDITION = {
    "body": [
     "Bunnings, Australia's biggest hardware store, says it will start using [[facial recognition]] cameras. The first cameras will go into stores in South Australia from February 2027, then spread across the country.",
     "Bunnings says its staff often face threatening or violent behaviour. It recorded more than 8,000 such incidents in the past year — a 161 per cent rise since 2021–22. Many involve people who have done it before.",
-    "Here's how it works: cameras capture images of shoppers' faces and turn them into a digital pattern. That pattern is compared with a [[watchlist]] of people who have offended in its stores before. If there's no match, the image is deleted within two seconds. If there is a match, a special team checks it before taking any action.",
-    "In 2024, Australia's privacy [[watchdog]] ruled that an earlier Bunnings plan broke privacy law, but in 2026 a tribunal approved it. Bunnings admits some people have 'hesitations'. It's another big question about balancing safety with [[privacy]]."
+    "Here's how it works: cameras capture images of shoppers' faces and turn them into a [[biometric]] pattern — a digital map of facial features. That pattern is compared with a watchlist of people who have offended in its stores before. If there's no match, the image is deleted within two seconds. If there is a match, a special team checks it before taking any action.",
+    "In 2024, Australia's privacy [[watchdog]] ruled that an earlier Bunnings plan broke privacy law, but in 2026 a tribunal approved it. Bunnings admits some people have [[reservations]], or 'hesitations'. It's another big question about balancing safety with privacy."
    ],
    "words": {
     "facial recognition": "Technology that identifies people by scanning their faces.",
-    "watchlist": "A list of people to keep an eye out for.",
+    "biometric": "Measuring a person's body features, like their face or fingerprints.",
     "watchdog": "An organisation that checks that rules are being followed.",
-    "privacy": "Being free from being watched or shared without permission."
+    "reservations": "Doubts or worries about something."
    },
    "quiz": [
     {
@@ -4292,7 +4312,8 @@ window.EDITION = {
       "because independent checks build trust."
      ]
     ]
-   }
+   },
+   "fv": 0
   },
   {
    "id": "caine",
@@ -4309,12 +4330,12 @@ window.EDITION = {
     "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550"
    },
    "body": [
-    "Sir Michael Caine, one of Britain's most famous actors, has died peacefully at home, aged 93. He appeared in more than 160 films over his long [[career]], including playing Batman's butler Alfred and Scrooge in The Muppet Christmas Carol.",
-    "He grew up in London, left school at 16, and went on to win two Oscars. He was knighted in 2000. Prince William called him 'a true giant of the big screen', and people remember him as a kind and cheerful man who brought heart and [[humour]] to his films."
+    "Sir Michael Caine, one of Britain's most famous actors, has died peacefully at home, aged 93. He appeared in more than 160 films over his long and [[illustrious]] career, including playing Batman's butler Alfred and Scrooge in The Muppet Christmas Carol.",
+    "He grew up in London, left school at 16, and went on to win two Oscars. He was [[knighted]] in 2000. Prince William called him 'a true giant of the big screen', and people remember him as a kind and cheerful man who brought heart and humour to his films."
    ],
    "words": {
-    "career": "The work someone does over many years of their life.",
-    "humour": "Being funny or seeing the funny side of things."
+    "illustrious": "Famous and greatly admired for great achievements.",
+    "knighted": "Given the title 'Sir' by the King or Queen."
    },
    "quiz": [
     {
@@ -4394,7 +4415,8 @@ window.EDITION = {
       "because some films teach history and lessons."
      ]
     ]
-   }
+   },
+   "fv": 0
   }
  ]
 };
